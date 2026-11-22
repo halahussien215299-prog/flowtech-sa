@@ -15,9 +15,9 @@ import {
 
 export default function AdminLoginPage() {
   const router = useRouter();
-  const [email, setEmail] = useState('admin@flowtech.sa');
-  const [password, setPassword] = useState('admin123');
-  const [remember, setRemember] = useState(true);
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [remember, setRemember] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -94,6 +94,7 @@ export default function AdminLoginPage() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="admin@flowtech.sa"
+                  autoComplete="username"
                   className="w-full pr-10 pl-4 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#0284C7] focus:ring-2 focus:ring-[#0284C7]/20 outline-none transition font-mono"
                 />
               </div>
@@ -102,7 +103,6 @@ export default function AdminLoginPage() {
             <div>
               <div className="flex justify-between items-center mb-1.5">
                 <label className="block text-xs font-bold text-slate-700">كلمة المرور</label>
-                <span className="text-[11px] text-slate-400">افتراضية: admin123</span>
               </div>
               <div className="relative">
                 <Lock className="w-4 h-4 text-slate-400 absolute right-3.5 top-3 stroke-[2]" />
@@ -112,6 +112,7 @@ export default function AdminLoginPage() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="••••••••"
+                  autoComplete="current-password"
                   className="w-full pr-10 pl-4 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#0284C7] focus:ring-2 focus:ring-[#0284C7]/20 outline-none transition font-mono"
                 />
               </div>

@@ -23,7 +23,7 @@ export async function POST(req: NextRequest) {
     }
 
     return NextResponse.json(
-      { success: false, error: 'بيانات الدخول غير صحيحة. يرجى استخدام البريد: admin@flowtech.sa وكلمة المرور: admin123' },
+      { success: false, error: 'بيانات الدخول غير صحيحة، يرجى التأكد من البريد الإلكتروني وكلمة المرور' },
       { status: 401 }
     );
   } catch (error) {

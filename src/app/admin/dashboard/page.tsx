@@ -121,16 +121,17 @@ export default function AdminDashboardPage() {
   return (
     <div className="space-y-6 sm:space-y-8 max-w-7xl">
       {/* Top Welcome Banner */}
-      <div className="bg-gradient-to-r from-[#0D2137] via-[#0D2137] to-[#0A192F] text-white rounded-2xl p-6 sm:p-8 relative overflow-hidden pattern-blueprint-dark shadow-xl">
+      <div className="bg-[#0D2137] bg-gradient-to-r from-[#0D2137] via-[#0A1E34] to-[#0A192F] text-white rounded-2xl p-6 sm:p-8 relative overflow-hidden shadow-xl border border-white/10">
+        <div className="absolute inset-0 pattern-blueprint-dark opacity-35 pointer-events-none"></div>
         <div className="relative z-10 max-w-3xl space-y-2">
           <div className="inline-flex items-center gap-2 bg-[#0284C7]/20 border border-[#0284C7]/40 px-3 py-1 rounded-full text-[11px] font-semibold text-[#5bb8fe]">
             <span className="w-2 h-2 rounded-full bg-[#0284C7] animate-pulse"></span>
             غرفة العمليات المركزية بالرياض • متصل 100%
           </div>
-          <h1 className="text-xl sm:text-3xl font-bold tracking-tight">
+          <h1 className="text-xl sm:text-3xl font-bold tracking-tight text-white drop-shadow-sm">
             مرحباً بك في لوحة الإدارة والتحكم الشاملة
           </h1>
-          <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+          <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
             تحكم كامل في كافة صفحات الموقع، الخدمات التشغيلية، الشعار والصور، وأكواد البكسل ومحركات البحث.
           </p>
         </div>
@@ -139,28 +140,28 @@ export default function AdminDashboardPage() {
         <div className="relative z-10 pt-5 flex flex-wrap gap-2.5">
           <Link
             href="/admin/services"
-            className="px-3.5 py-2 bg-white/10 hover:bg-white/20 text-white rounded-xl text-xs font-bold border border-white/15 transition flex items-center gap-1.5"
+            className="px-3.5 py-2 bg-white/10 hover:bg-white/20 text-white rounded-xl text-xs font-bold border border-white/20 transition flex items-center gap-1.5 shadow-sm"
           >
-            <Wrench className="w-3.5 h-3.5 text-[#0EA5E9]" />
+            <Wrench className="w-3.5 h-3.5 text-[#38BDF8]" />
             إدارة الخدمات ({servicesCount})
           </Link>
           <Link
             href="/admin/site-settings"
-            className="px-3.5 py-2 bg-white/10 hover:bg-white/20 text-white rounded-xl text-xs font-bold border border-white/15 transition flex items-center gap-1.5"
+            className="px-3.5 py-2 bg-white/10 hover:bg-white/20 text-white rounded-xl text-xs font-bold border border-white/20 transition flex items-center gap-1.5 shadow-sm"
           >
-            <ImageIcon className="w-3.5 h-3.5 text-amber-400" />
+            <ImageIcon className="w-3.5 h-3.5 text-amber-300" />
             الشعار والصور وبيانات التواصل
           </Link>
           <Link
             href="/admin/seo"
-            className="px-3.5 py-2 bg-white/10 hover:bg-white/20 text-white rounded-xl text-xs font-bold border border-white/15 transition flex items-center gap-1.5"
+            className="px-3.5 py-2 bg-white/10 hover:bg-white/20 text-white rounded-xl text-xs font-bold border border-white/20 transition flex items-center gap-1.5 shadow-sm"
           >
-            <Globe className="w-3.5 h-3.5 text-emerald-400" />
+            <Globe className="w-3.5 h-3.5 text-emerald-300" />
             الـ SEO وأكواد البكسل
           </Link>
           <Link
             href="/admin/cms"
-            className="px-3.5 py-2 bg-[#0284C7] hover:bg-[#0EA5E9] text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-sm"
+            className="px-3.5 py-2 bg-[#0284C7] hover:bg-[#0EA5E9] text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-md border border-[#0284C7]/50"
           >
             <FileEdit className="w-3.5 h-3.5" />
             محرر المحتوى (CMS)
