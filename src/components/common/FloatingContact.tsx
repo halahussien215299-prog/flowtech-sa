@@ -13,7 +13,7 @@ export default function FloatingContact() {
 
   useEffect(() => {
     setMounted(true);
-    fetch('/api/settings')
+    fetch('/api/settings', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data) {

@@ -164,7 +164,7 @@ export default function HomePage() {
   });
 
   useEffect(() => {
-    fetch('/api/cms')
+    fetch('/api/cms', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data?.home) {
@@ -177,7 +177,7 @@ export default function HomePage() {
       })
       .catch(() => { });
 
-    fetch('/api/settings')
+    fetch('/api/settings', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data) {
@@ -195,7 +195,7 @@ export default function HomePage() {
       })
       .catch(() => { });
 
-    fetch('/api/services')
+    fetch('/api/services', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success && Array.isArray(data.data) && data.data.length > 0) {
@@ -204,7 +204,7 @@ export default function HomePage() {
       })
       .catch(() => { });
 
-    fetch('/api/projects')
+    fetch('/api/projects', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success) {

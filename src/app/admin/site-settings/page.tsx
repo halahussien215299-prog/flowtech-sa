@@ -10,6 +10,7 @@ import {
   Share2,
   Save,
   CheckCircle2,
+  AlertCircle,
   UploadCloud,
   Eye,
   RefreshCw,
@@ -27,10 +28,11 @@ export default function AdminSiteSettingsPage() {
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [savedSuccess, setSavedSuccess] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [activeTab, setActiveTab] = useState<'branding' | 'heroSlider' | 'media' | 'contact' | 'social'>('heroSlider');
 
   useEffect(() => {
-    fetch('/api/settings')
+    fetch('/api/settings', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success) {
@@ -55,6 +57,7 @@ export default function AdminSiteSettingsPage() {
     if (!settings) return;
     setSaving(true);
     setSavedSuccess(false);
+    setError(null);
 
     try {
       const res = await fetch('/api/settings', {
@@ -63,12 +66,18 @@ export default function AdminSiteSettingsPage() {
         body: JSON.stringify(settings),
       });
       const data = await res.json();
-      if (data.success) {
+      if (res.ok && data.success) {
         setSavedSuccess(true);
-        setTimeout(() => setSavedSuccess(false), 3500);
+        if (data.data) {
+          setSettings(data.data);
+        }
+        setTimeout(() => setSavedSuccess(false), 4000);
+      } else {
+        setError(data.error || 'تعذر حفظ التعديلات، يرجى المحاولة مرة أخرى');
       }
-    } catch (err) {
+    } catch (err: any) {
       console.error(err);
+      setError('حدث خطأ في الاتصال بالخادم أثناء الحفظ');
     } finally {
       setSaving(false);
     }
@@ -128,6 +137,12 @@ export default function AdminSiteSettingsPage() {
             <span className="text-xs font-bold text-emerald-600 bg-emerald-50 px-3 py-1.5 rounded-xl border border-emerald-200 flex items-center gap-1 animate-fadeIn">
               <CheckCircle2 className="w-4 h-4 stroke-[2]" />
               تم حفظ التعديلات ونشرها بنجاح!
+            </span>
+          )}
+          {error && (
+            <span className="text-xs font-bold text-red-600 bg-red-50 px-3 py-1.5 rounded-xl border border-red-200 flex items-center gap-1 animate-fadeIn">
+              <AlertCircle className="w-4 h-4 stroke-[2]" />
+              {error}
             </span>
           )}
           <button
@@ -631,6 +646,36 @@ export default function AdminSiteSettingsPage() {
           </div>
         </div>
       )}
+
+      {/* Sticky Bottom Save Action Bar */}
+      <div className="sticky bottom-4 z-40 bg-[#0D2137]/95 backdrop-blur-md text-white p-4 rounded-2xl shadow-2xl border border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div className="flex items-center gap-2">
+          <Sparkles className="w-4 h-4 text-[#0EA5E9]" />
+          <span className="text-xs font-semibold">هل قمت بتعديل أرقام الهواتف أو الصور؟ اضغط حفظ لتطبيق التغييرات فورياً</span>
+        </div>
+        <div className="flex items-center gap-3">
+          {savedSuccess && (
+            <span className="text-xs font-bold text-emerald-400 flex items-center gap-1 animate-fadeIn">
+              <CheckCircle2 className="w-4 h-4" />
+              تم حفظ ونشر التعديلات بنجاح!
+            </span>
+          )}
+          {error && (
+            <span className="text-xs font-bold text-red-400 flex items-center gap-1 animate-fadeIn">
+              <AlertCircle className="w-4 h-4" />
+              {error}
+            </span>
+          )}
+          <button
+            onClick={handleSave}
+            disabled={saving}
+            className="px-6 py-2.5 bg-[#0284C7] hover:bg-[#0EA5E9] text-white text-xs font-bold rounded-xl shadow-lg transition flex items-center gap-2 disabled:opacity-50"
+          >
+            <Save className="w-4 h-4 stroke-[2]" />
+            {saving ? 'جارٍ الحفظ الفوري...' : 'حفظ ونشر التعديلات الآن'}
+          </button>
+        </div>
+      </div>
     </div>
   );
 }

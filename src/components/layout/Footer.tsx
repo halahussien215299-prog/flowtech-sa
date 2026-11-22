@@ -69,21 +69,21 @@ export default function Footer() {
   const [services, setServices] = useState<ServiceItem[]>([]);
 
   useEffect(() => {
-    fetch('/api/settings')
+    fetch('/api/settings', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data) setSettings(data.data);
       })
       .catch(() => {});
 
-    fetch('/api/services')
+    fetch('/api/services', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data) setServices(data.data);
       })
       .catch(() => {});
 
-    fetch('/api/projects')
+    fetch('/api/projects', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.settings) {

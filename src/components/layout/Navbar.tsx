@@ -56,7 +56,7 @@ export default function Navbar() {
   });
 
   useEffect(() => {
-    fetch('/api/settings')
+    fetch('/api/settings', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data) {
@@ -65,7 +65,7 @@ export default function Navbar() {
       })
       .catch((err) => console.error('Failed to load settings:', err));
 
-    fetch('/api/projects')
+    fetch('/api/projects', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.settings) {

@@ -614,72 +614,92 @@ const INITIAL_DATA: StoreData = {
   projectsSettings: INITIAL_PROJECTS_SETTINGS,
 };
 
-function ensureDataFile(): void {
-  const dir = path.dirname(DATA_FILE);
-  if (!fs.existsSync(dir)) {
-    fs.mkdirSync(dir, { recursive: true });
+export function safeWriteFile(filePath: string, content: string): boolean {
+  try {
+    const dir = path.dirname(filePath);
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
+    fs.writeFileSync(filePath, content, 'utf-8');
+    return true;
+  } catch (err) {
+    // Gracefully handle read-only file systems (e.g. Vercel serverless functions)
+    return false;
   }
-  if (!fs.existsSync(DATA_FILE)) {
-    fs.writeFileSync(DATA_FILE, JSON.stringify(INITIAL_DATA, null, 2), 'utf-8');
+}
+
+function ensureDataFile(): void {
+  try {
+    const dir = path.dirname(DATA_FILE);
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
+    if (!fs.existsSync(DATA_FILE)) {
+      safeWriteFile(DATA_FILE, JSON.stringify(INITIAL_DATA, null, 2));
+    }
+  } catch (e) {
+    // Ignore read-only errors
   }
 }
 
 export function getStore(): StoreData {
   ensureDataFile();
   try {
-    const raw = fs.readFileSync(DATA_FILE, 'utf-8');
-    const data = JSON.parse(raw);
+    if (fs.existsSync(DATA_FILE)) {
+      const raw = fs.readFileSync(DATA_FILE, 'utf-8');
+      const data = JSON.parse(raw);
 
-    // Auto-migrate missing top-level keys
-    let modified = false;
-    if (!data.settings) {
-      data.settings = INITIAL_SETTINGS;
-      modified = true;
-    }
-    if (!data.settings.images?.heroSlides || !Array.isArray(data.settings.images.heroSlides)) {
-      data.settings.images = {
-        ...data.settings.images,
-        heroSlides: INITIAL_SETTINGS.images.heroSlides,
-      };
-      modified = true;
-    }
-    if (!data.tracking) {
-      data.tracking = INITIAL_TRACKING;
-      modified = true;
-    }
-    if (!data.projects || !Array.isArray(data.projects)) {
-      data.projects = INITIAL_PROJECTS;
-      modified = true;
-    }
-    if (!data.projectsSettings) {
-      data.projectsSettings = INITIAL_PROJECTS_SETTINGS;
-      modified = true;
-    }
-    if (!data.services || !Array.isArray(data.services) || data.services.length === 0) {
-      data.services = INITIAL_SERVICES;
-      modified = true;
-    } else {
-      // Ensure each service has an imageUrl
-      data.services.forEach((s: ServiceItem, idx: number) => {
-        if (!s.imageUrl) {
-          const fallbackImages = [
-            '/images/engineers-team.png',
-            '/images/saudi-facilities.png',
-            '/images/spare-parts-supply.jpg',
-            '/images/hero-architectural.png',
-          ];
-          s.imageUrl = fallbackImages[idx % fallbackImages.length];
-          modified = true;
-        }
-      });
-    }
+      // Auto-migrate missing top-level keys
+      let modified = false;
+      if (!data.settings) {
+        data.settings = INITIAL_SETTINGS;
+        modified = true;
+      }
+      if (!data.settings.images?.heroSlides || !Array.isArray(data.settings.images.heroSlides)) {
+        data.settings.images = {
+          ...data.settings.images,
+          heroSlides: INITIAL_SETTINGS.images.heroSlides,
+        };
+        modified = true;
+      }
+      if (!data.tracking) {
+        data.tracking = INITIAL_TRACKING;
+        modified = true;
+      }
+      if (!data.projects || !Array.isArray(data.projects)) {
+        data.projects = INITIAL_PROJECTS;
+        modified = true;
+      }
+      if (!data.projectsSettings) {
+        data.projectsSettings = INITIAL_PROJECTS_SETTINGS;
+        modified = true;
+      }
+      if (!data.services || !Array.isArray(data.services) || data.services.length === 0) {
+        data.services = INITIAL_SERVICES;
+        modified = true;
+      } else {
+        data.services.forEach((s: ServiceItem, idx: number) => {
+          if (!s.imageUrl) {
+            const fallbackImages = [
+              '/images/engineers-team.png',
+              '/images/saudi-facilities.png',
+              '/images/spare-parts-supply.jpg',
+              '/images/hero-architectural.png',
+            ];
+            s.imageUrl = fallbackImages[idx % fallbackImages.length];
+            modified = true;
+          }
+        });
+      }
 
-    if (modified) {
-      saveStore(data);
+      if (modified) {
+        safeWriteFile(DATA_FILE, JSON.stringify(data, null, 2));
+      }
+      return data;
     }
-    return data;
+    return INITIAL_DATA;
   } catch (err) {
-    console.error("Error reading store, returning initial:", err);
+    console.warn("Local store read fallback to initial:", err);
     return INITIAL_DATA;
   }
 }
@@ -693,9 +713,12 @@ export async function syncStoreToMongo(data: StoreData): Promise<void> {
       promises.push(
         db.collection('requests').deleteMany({}).then(() => {
           if (data.requests.length > 0) {
-            return db.collection('requests').insertMany(data.requests.map(r => ({ ...r })));
+            return db.collection('requests').insertMany(data.requests.map(r => {
+              const { _id, ...rest } = r as any;
+              return rest;
+            }));
           }
-        })
+        }).catch(err => console.warn('Sync requests warning:', err))
       );
     }
 
@@ -703,9 +726,12 @@ export async function syncStoreToMongo(data: StoreData): Promise<void> {
       promises.push(
         db.collection('services').deleteMany({}).then(() => {
           if (data.services.length > 0) {
-            return db.collection('services').insertMany(data.services.map(s => ({ ...s })));
+            return db.collection('services').insertMany(data.services.map(s => {
+              const { _id, ...rest } = s as any;
+              return rest;
+            }));
           }
-        })
+        }).catch(err => console.warn('Sync services warning:', err))
       );
     }
 
@@ -713,9 +739,12 @@ export async function syncStoreToMongo(data: StoreData): Promise<void> {
       promises.push(
         db.collection('projects').deleteMany({}).then(() => {
           if (data.projects.length > 0) {
-            return db.collection('projects').insertMany(data.projects.map(p => ({ ...p })));
+            return db.collection('projects').insertMany(data.projects.map(p => {
+              const { _id, ...rest } = p as any;
+              return rest;
+            }));
           }
-        })
+        }).catch(err => console.warn('Sync projects warning:', err))
       );
     }
 
@@ -723,59 +752,67 @@ export async function syncStoreToMongo(data: StoreData): Promise<void> {
       promises.push(
         db.collection('seo').deleteMany({}).then(() => {
           if (data.seo.length > 0) {
-            return db.collection('seo').insertMany(data.seo.map(s => ({ ...s })));
+            return db.collection('seo').insertMany(data.seo.map(s => {
+              const { _id, ...rest } = s as any;
+              return rest;
+            }));
           }
-        })
+        }).catch(err => console.warn('Sync seo warning:', err))
       );
     }
 
     if (data.settings) {
+      const { _id, ...cleanSettings } = data.settings as any;
       promises.push(
         db.collection('settings').updateOne(
           { _id: 'site_settings' as any },
-          { $set: { ...data.settings, _id: 'site_settings' } },
+          { $set: { ...cleanSettings, _id: 'site_settings' } },
           { upsert: true }
-        )
+        ).catch(err => console.warn('Sync settings warning:', err))
       );
     }
 
     if (data.cms) {
+      const { _id, ...cleanCMS } = data.cms as any;
       promises.push(
         db.collection('cms').updateOne(
           { _id: 'site_cms' as any },
-          { $set: { ...data.cms, _id: 'site_cms' } },
+          { $set: { ...cleanCMS, _id: 'site_cms' } },
           { upsert: true }
-        )
+        ).catch(err => console.warn('Sync cms warning:', err))
       );
     }
 
     if (data.tracking) {
+      const { _id, ...cleanTracking } = data.tracking as any;
       promises.push(
         db.collection('tracking').updateOne(
           { _id: 'site_tracking' as any },
-          { $set: { ...data.tracking, _id: 'site_tracking' } },
+          { $set: { ...cleanTracking, _id: 'site_tracking' } },
           { upsert: true }
-        )
+        ).catch(err => console.warn('Sync tracking warning:', err))
       );
     }
 
     if (data.user) {
+      const { _id, ...cleanUser } = data.user as any;
       promises.push(
         db.collection('users').updateOne(
           { _id: 'admin_user' as any },
-          { $set: { ...data.user, _id: 'admin_user' } },
+          { $set: { ...cleanUser, _id: 'admin_user' } },
           { upsert: true }
-        )
+        ).catch(err => console.warn('Sync users warning:', err))
       );
     }
 
     if (data.projectsSettings) {
+      const { _id, ...cleanProjSet } = data.projectsSettings as any;
       promises.push(
         db.collection('projects_settings').updateOne(
           { _id: 'projects_settings' as any },
-          { $set: { ...data.projectsSettings, _id: 'projects_settings' } },
+          { $set: { ...cleanProjSet, _id: 'projects_settings' } },
           { upsert: true }
-        )
+        ).catch(err => console.warn('Sync projects_settings warning:', err))
       );
     }
 
@@ -829,16 +866,15 @@ export async function getStoreAsync(): Promise<StoreData> {
       services: services && services.length > 0 ? (cleanList(services) as any) : currentLocal.services,
       projects: projects && projects.length > 0 ? (cleanList(projects) as any) : currentLocal.projects,
       seo: seo && seo.length > 0 ? (cleanList(seo) as any) : currentLocal.seo,
-      settings: (cleanDoc(settingsDoc) as any) || currentLocal.settings,
-      cms: (cleanDoc(cmsDoc) as any) || currentLocal.cms,
-      tracking: (cleanDoc(trackingDoc) as any) || currentLocal.tracking,
-      user: (cleanDoc(userDoc) as any) || currentLocal.user,
-      projectsSettings: (cleanDoc(projectsSettingsDoc) as any) || currentLocal.projectsSettings,
+      settings: { ...currentLocal.settings, ...(cleanDoc(settingsDoc) as any) },
+      cms: { ...currentLocal.cms, ...(cleanDoc(cmsDoc) as any) },
+      tracking: { ...currentLocal.tracking, ...(cleanDoc(trackingDoc) as any) },
+      user: { ...currentLocal.user, ...(cleanDoc(userDoc) as any) },
+      projectsSettings: { ...currentLocal.projectsSettings, ...(cleanDoc(projectsSettingsDoc) as any) },
     };
 
-    // Update local file cache as mirror
-    ensureDataFile();
-    fs.writeFileSync(DATA_FILE, JSON.stringify(data, null, 2), 'utf-8');
+    // Update local file cache as mirror if environment allows writing
+    safeWriteFile(DATA_FILE, JSON.stringify(data, null, 2));
     return data;
   } catch (err) {
     console.warn('MongoDB Atlas read failed, falling back to local store:', err);
@@ -848,13 +884,13 @@ export async function getStoreAsync(): Promise<StoreData> {
 
 export function saveStore(data: StoreData): void {
   ensureDataFile();
-  fs.writeFileSync(DATA_FILE, JSON.stringify(data, null, 2), 'utf-8');
+  safeWriteFile(DATA_FILE, JSON.stringify(data, null, 2));
   syncStoreToMongo(data).catch(() => {});
 }
 
 export async function saveStoreAsync(data: StoreData): Promise<void> {
   ensureDataFile();
-  fs.writeFileSync(DATA_FILE, JSON.stringify(data, null, 2), 'utf-8');
+  safeWriteFile(DATA_FILE, JSON.stringify(data, null, 2));
   await syncStoreToMongo(data);
 }
 
@@ -1071,8 +1107,33 @@ export function getSiteSettings(): SiteSettings {
 }
 
 export async function getSiteSettingsAsync(): Promise<SiteSettings> {
-  const store = await getStoreAsync();
-  return store.settings;
+  try {
+    const db = await getDb();
+    const doc = await db.collection('settings').findOne({ _id: 'site_settings' as any });
+    if (doc) {
+      const { _id, ...rest } = doc;
+      const currentLocal = getStore();
+      const merged: SiteSettings = {
+        ...currentLocal.settings,
+        ...rest,
+        images: {
+          ...currentLocal.settings.images,
+          ...(rest.images || {}),
+        },
+        socialLinks: {
+          ...currentLocal.settings.socialLinks,
+          ...(rest.socialLinks || {}),
+        },
+      };
+      if (!merged.images.heroSlides || !Array.isArray(merged.images.heroSlides) || merged.images.heroSlides.length === 0) {
+        merged.images.heroSlides = INITIAL_SETTINGS.images.heroSlides;
+      }
+      return merged;
+    }
+  } catch (err) {
+    console.warn('MongoDB getSiteSettingsAsync fallback:', err);
+  }
+  return getSiteSettings();
 }
 
 export function updateSiteSettings(settings: Partial<SiteSettings>): SiteSettings {
@@ -1083,10 +1144,39 @@ export function updateSiteSettings(settings: Partial<SiteSettings>): SiteSetting
 }
 
 export async function updateSiteSettingsAsync(settings: Partial<SiteSettings>): Promise<SiteSettings> {
-  const store = await getStoreAsync();
-  store.settings = { ...store.settings, ...settings };
-  await saveStoreAsync(store);
-  return store.settings;
+  const current = await getSiteSettingsAsync();
+  const updated: SiteSettings = {
+    ...current,
+    ...settings,
+    images: {
+      ...current.images,
+      ...(settings.images || {}),
+    },
+    socialLinks: {
+      ...current.socialLinks,
+      ...(settings.socialLinks || {}),
+    },
+  };
+
+  try {
+    const db = await getDb();
+    const { _id, ...clean } = updated as any;
+    await db.collection('settings').updateOne(
+      { _id: 'site_settings' as any },
+      { $set: { ...clean, _id: 'site_settings' } },
+      { upsert: true }
+    );
+  } catch (mongoErr) {
+    console.warn('Direct MongoDB settings update warning:', mongoErr);
+  }
+
+  try {
+    const local = getStore();
+    local.settings = updated;
+    safeWriteFile(DATA_FILE, JSON.stringify(local, null, 2));
+  } catch (e) {}
+
+  return updated;
 }
 
 // Tracking helpers

@@ -74,7 +74,7 @@ export default function ContactPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   useEffect(() => {
-    fetch('/api/settings')
+    fetch('/api/settings', { cache: 'no-store' })
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data) setSettings(data.data);
@@ -129,7 +129,7 @@ export default function ContactPage() {
         setSubmittedId(data.data.id);
 
         // Build WhatsApp text and automatically open WhatsApp with the request details
-        const targetPhone = '966568514702';
+        const targetPhone = (settings.whatsapp || settings.phone || '966568514702').replace(/[^0-9]/g, '');
         const waMsg = `*طلب معاينة فنية جديد من الموقع الإلكتروني* 🏢
 ━━━━━━━━━━━━━━━━━━━━
 📌 *رقم التذكرة:* ${data.data.id}
