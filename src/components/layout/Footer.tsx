@@ -36,10 +36,10 @@ export default function Footer() {
   const [settings, setSettings] = useState<SiteSettings>({
     brandName: 'فلو تيك | Flow Tech',
     brandTagline: 'الحلول التشغيلية وإدارة المرافق المعتمدة',
-    logoUrl: '',
-    phone: '011 800 2400',
+    logoUrl: '/images/logo.png',
+    phone: '056 851 4702',
     hotline: '920000000',
-    whatsapp: '+966118002400',
+    whatsapp: '+966568514702',
     email: 'info@flowtech.sa',
     address: 'طريق الملك فهد، حي العليا، برج الأعمال المركزي',
     city: 'الرياض',
@@ -50,7 +50,7 @@ export default function Footer() {
       twitter: 'https://x.com/flowtech_sa',
       linkedin: 'https://linkedin.com/company/flowtech-sa',
       instagram: 'https://instagram.com/flowtech.sa',
-      whatsapp: 'https://wa.me/966118002400',
+      whatsapp: 'https://wa.me/966568514702',
       youtube: 'https://youtube.com/@flowtech_sa',
       facebook: '',
       tiktok: '',
@@ -62,7 +62,7 @@ export default function Footer() {
       engineersPhoto: '/images/engineers-team.png',
       boardroomPhoto: '/images/executive-boardroom.png',
       facilitiesPhoto: '/images/saudi-facilities.png',
-      logoImage: '',
+      logoImage: '/images/logo.png',
     },
   });
 

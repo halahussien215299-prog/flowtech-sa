@@ -330,11 +330,11 @@ export default function HowWeWorkPage() {
                   احصل على التغطية التشغيلية لمنشأتك
                 </Link>
                 <a
-                  href="tel:0118002400"
+                  href="tel:0568514702"
                   className="px-5 sm:px-6 py-2.5 sm:py-3 bg-white/10 hover:bg-white/15 text-white font-semibold rounded-xl text-xs sm:text-sm border border-white/20 transition flex items-center gap-2"
                 >
                   <Phone className="w-4 h-4 stroke-[2]" />
-                  الخط الموحد بالرياض: 011 800 2400
+                  الخط الموحد بالرياض: 056 851 4702
                 </a>
               </div>
             </div>

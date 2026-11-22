@@ -57,16 +57,16 @@ export default function HomePage() {
     certifiedEngineers: '100%',
     responseTime: '15 - 30 دقيقة',
     guaranteeText: 'ضمان 14 يوماً معتمد على كافة أعمال الصيانة وقطع الغيار',
-    emergencyHotline: '011 800 2400',
+    emergencyHotline: '056 851 4702',
   });
 
   const [settings, setSettings] = useState<SiteSettings>({
     brandName: 'فلو تيك | Flow Tech',
     brandTagline: 'الحلول التشغيلية وإدارة المرافق المعتمدة',
-    logoUrl: '',
-    phone: '011 800 2400',
+    logoUrl: '/images/logo.png',
+    phone: '056 851 4702',
     hotline: '920000000',
-    whatsapp: '+966118002400',
+    whatsapp: '+966568514702',
     email: 'info@flowtech.sa',
     address: 'طريق الملك فهد، حي العليا، برج الأعمال المركزي',
     city: 'الرياض',
@@ -332,20 +332,20 @@ export default function HomePage() {
                 <span>استجابة طارئة: {cms.responseTime}</span>
               </div>
               <a
-                href="https://wa.me/966501204400"
+                href="https://wa.me/966568514702"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 bg-emerald-950/40 hover:bg-emerald-600/70 backdrop-blur-xs px-3 py-1.5 rounded-lg border border-emerald-500/30 hover:border-emerald-400 transition text-emerald-200 hover:text-white"
               >
                 <WhatsAppIcon className="w-4 h-4 text-emerald-400" size={16} />
-                <span>واتساب المهندس: <strong className="font-mono dir-ltr text-emerald-300">050 120 4400</strong></span>
+                <span>واتساب المهندس: <strong className="font-mono dir-ltr text-emerald-300">056 851 4702</strong></span>
               </a>
               <a
-                href="tel:0118002400"
+                href="tel:0568514702"
                 className="flex items-center gap-2 bg-black/30 hover:bg-[#0284C7]/40 backdrop-blur-xs px-3 py-1.5 rounded-lg border border-white/15 hover:border-[#0EA5E9] transition text-white"
               >
                 <Phone className="w-3.5 h-3.5 text-[#0EA5E9] stroke-[2]" />
-                <span>هاتف العمليات: <strong className="font-mono dir-ltr text-[#5bb8fe]">011 800 2400</strong></span>
+                <span>هاتف العمليات: <strong className="font-mono dir-ltr text-[#5bb8fe]">056 851 4702</strong></span>
               </a>
             </div>
 

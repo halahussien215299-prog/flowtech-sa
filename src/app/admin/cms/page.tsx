@@ -201,7 +201,7 @@ export default function AdminCmsEditorPage() {
               <label className="block text-xs font-bold text-slate-700 mb-1">هاتف الطوارئ المعروض</label>
               <input
                 type="text"
-                value={cms.home.emergencyHotline || '011 800 2400'}
+                value={cms.home.emergencyHotline || '056 851 4702'}
                 onChange={(e) =>
                   setCms({
                     ...cms,

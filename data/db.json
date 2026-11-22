@@ -1,6 +1,23 @@
 {
   "requests": [
     {
+      "facilityName": "مجمع واحة الرياض المكتبي",
+      "clientName": "م. فهد السديري",
+      "company": "مجموعة السديري القابضة",
+      "phone": "0568514702",
+      "email": "fahad@sudairy.sa",
+      "facilityType": "مجمع مكتبي / برج إداري",
+      "city": "الرياض",
+      "area": "35,000 م²",
+      "preferredDate": "2026-11-25",
+      "notes": "طلب فحص شامل لمحطة التكييف المركزي Chillers وأنظمة الإنذار ومضخات الحريق",
+      "id": "REQ-2026-113",
+      "status": "new",
+      "createdAt": "2026-11-21T23:50:12.401Z",
+      "assignedEngineer": "فريق الاستجابة الهندسية السريعة (الرياض)",
+      "priority": "high"
+    },
+    {
       "facilityName": "برج التجربة السحابية مونجو",
       "clientName": "م. أحمد تجربة",
       "company": "شركة فلوتيك التجريبية",
@@ -411,10 +428,10 @@
   "settings": {
     "brandName": "فلو تيك | Flow Tech",
     "brandTagline": "الحلول التشغيلية وإدارة المرافق المعتمدة",
-    "logoUrl": "",
-    "phone": "011 800 2400",
+    "logoUrl": "/images/logo.png",
+    "phone": "056 851 4702",
     "hotline": "920000000",
-    "whatsapp": "+966 50 120 4400",
+    "whatsapp": "+966568514702",
     "email": "info@flowtech.sa",
     "address": "طريق الملك فهد، حي العليا، برج الأعمال المركزي",
     "city": "الرياض",
@@ -425,7 +442,7 @@
       "twitter": "https://x.com/flowtech_sa",
       "linkedin": "https://linkedin.com/company/flowtech-sa",
       "instagram": "https://instagram.com/flowtech.sa",
-      "whatsapp": "https://wa.me/966501204400",
+      "whatsapp": "https://wa.me/966568514702",
       "youtube": "https://youtube.com/@flowtech_sa",
       "facebook": "https://facebook.com/flowtech.sa",
       "tiktok": "https://tiktok.com/@flowtech.sa",
@@ -436,7 +453,7 @@
       "engineersPhoto": "/images/engineers-team.png",
       "boardroomPhoto": "/images/executive-boardroom.png",
       "facilitiesPhoto": "/images/saudi-facilities.png",
-      "logoImage": "",
+      "logoImage": "/images/logo.png",
       "heroSlides": [
         "/images/hero-architectural.png",
         "/images/saudi-facilities.png",
@@ -458,7 +475,7 @@
       "certifiedEngineers": "85+",
       "responseTime": "15 - 30 دقيقة",
       "guaranteeText": "ضمان 14 يوماً معتمد على كافة أعمال الصيانة وقطع الغيار",
-      "emergencyHotline": "011 800 2400"
+      "emergencyHotline": "056 851 4702"
     },
     "about": {
       "heroBadge": "ريادة تشغيلية في قلب العاصمة الرياض",

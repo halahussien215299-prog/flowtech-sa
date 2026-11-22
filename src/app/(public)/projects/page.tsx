@@ -272,11 +272,11 @@ export default function ProjectsPage() {
               <span>حجز موعد فحص فوري بالرياض</span>
             </Link>
             <a
-              href="tel:0118002400"
+              href="tel:0568514702"
               className="px-5 py-3 bg-white border border-slate-300 text-slate-800 text-xs font-bold rounded-xl hover:bg-slate-50 transition flex items-center gap-2"
             >
               <Phone className="w-4 h-4 text-[#0284C7]" />
-              <span className="font-mono dir-ltr">011 800 2400</span>
+              <span className="font-mono dir-ltr">056 851 4702</span>
             </a>
           </div>
         </div>

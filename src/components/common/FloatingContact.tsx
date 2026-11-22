@@ -7,8 +7,8 @@ import { WhatsAppIcon } from './SocialIcons';
 export default function FloatingContact() {
   const [mounted, setMounted] = useState(false);
   const [settings, setSettings] = useState({
-    phone: '011 800 2400',
-    whatsapp: '966501204400',
+    phone: '056 851 4702',
+    whatsapp: '966568514702',
   });
 
   useEffect(() => {
@@ -18,8 +18,8 @@ export default function FloatingContact() {
       .then((data) => {
         if (data.success && data.data) {
           setSettings({
-            phone: data.data.phone || '011 800 2400',
-            whatsapp: data.data.whatsapp || '966501204400',
+            phone: data.data.phone || '056 851 4702',
+            whatsapp: data.data.whatsapp || '966568514702',
           });
         }
       })
@@ -66,7 +66,7 @@ export default function FloatingContact() {
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
           <div className="text-right">
             <span className="font-bold block text-white text-[11px]">واتساب المهندس المناوب</span>
-            <span className="text-[10px] text-emerald-300 font-mono dir-ltr">+966 50 120 4400</span>
+            <span className="text-[10px] text-emerald-300 font-mono dir-ltr">+966 56 851 4702</span>
           </div>
         </div>
       </div>

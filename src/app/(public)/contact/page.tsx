@@ -37,10 +37,10 @@ export default function ContactPage() {
   const [settings, setSettings] = useState<SiteSettings>({
     brandName: 'فلو تيك | Flow Tech',
     brandTagline: 'الحلول التشغيلية وإدارة المرافق المعتمدة',
-    logoUrl: '',
-    phone: '011 800 2400',
+    logoUrl: '/images/logo.png',
+    phone: '056 851 4702',
     hotline: '920000000',
-    whatsapp: '+966118002400',
+    whatsapp: '+966568514702',
     email: 'info@flowtech.sa',
     address: 'طريق الملك فهد، حي العليا، برج الأعمال المركزي',
     city: 'الرياض',
@@ -51,7 +51,7 @@ export default function ContactPage() {
       twitter: '',
       linkedin: '',
       instagram: '',
-      whatsapp: '',
+      whatsapp: 'https://wa.me/966568514702',
       youtube: '',
       facebook: '',
       tiktok: '',
@@ -63,12 +63,13 @@ export default function ContactPage() {
       engineersPhoto: '/images/engineers-team.png',
       boardroomPhoto: '/images/executive-boardroom.png',
       facilitiesPhoto: '/images/saudi-facilities.png',
-      logoImage: '',
+      logoImage: '/images/logo.png',
     },
   });
 
   const [loading, setLoading] = useState(false);
   const [submittedId, setSubmittedId] = useState<string | null>(null);
+  const [lastWaUrl, setLastWaUrl] = useState<string | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
@@ -126,6 +127,28 @@ export default function ContactPage() {
       const data = await res.json();
       if (data.success && data.data?.id) {
         setSubmittedId(data.data.id);
+
+        // Build WhatsApp text and automatically open WhatsApp with the request details
+        const targetPhone = '966568514702';
+        const waMsg = `*طلب معاينة فنية جديد من الموقع الإلكتروني* 🏢
+━━━━━━━━━━━━━━━━━━━━
+📌 *رقم التذكرة:* ${data.data.id}
+🏢 *المنشأة:* ${formData.company || 'غير محدد'}
+👤 *المسؤول:* ${formData.clientName}
+📱 *رقم الجوال:* ${formData.phone}
+${formData.email ? `✉️ *البريد:* ${formData.email}\n` : ''}🏛️ *نوع المنشأة:* ${formData.facilityType}
+📍 *المدينة:* الرياض
+${formData.area ? `📐 *المساحة:* ${formData.area} م²\n` : ''}📅 *تاريخ المعاينة المفضل:* ${formData.preferredDate || 'بأقرب وقت متاح'}
+${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.notes}\n` : ''}
+━━━━━━━━━━━━━━━━━━━━
+✅ تم حفظ الطلب تلقائياً في لوحة تحكم فلو تيك.`;
+
+        const waUrl = `https://wa.me/${targetPhone}?text=${encodeURIComponent(waMsg)}`;
+        setLastWaUrl(waUrl);
+
+        if (typeof window !== 'undefined') {
+          window.open(waUrl, '_blank');
+        }
       } else {
         setErrorMsg(data.error || 'حدث خطأ أثناء إرسال الطلب، يرجى المحاولة ثانية');
       }
@@ -178,15 +201,32 @@ export default function ContactPage() {
             </div>
 
             {submittedId ? (
-              <div className="p-6 bg-emerald-50 rounded-2xl border border-emerald-200 text-center space-y-3 animate-fadeIn">
-                <div className="w-12 h-12 bg-emerald-600 text-white rounded-full flex items-center justify-center mx-auto">
-                  <CheckCircle2 className="w-7 h-7 stroke-[2]" />
+              <div className="p-6 sm:p-8 bg-emerald-50 rounded-2xl border border-emerald-200 text-center space-y-4 animate-fadeIn">
+                <div className="w-14 h-14 bg-emerald-600 text-white rounded-full flex items-center justify-center mx-auto shadow-md">
+                  <CheckCircle2 className="w-8 h-8 stroke-[2]" />
                 </div>
-                <h3 className="text-lg font-bold text-emerald-900">تم تسجيل طلب المعاينة بنجاح!</h3>
-                <p className="text-xs text-emerald-700 max-w-md mx-auto">
-                  تم قيد طلبكم برقم المتابعة: <strong className="font-mono text-sm underline">{submittedId}</strong>. سيتواصل معكم مهندس العمليات الميدانية بالرياض خلال ساعات العمل القادمة لتأكيد موعد الزيارة.
+                <div className="space-y-1">
+                  <h3 className="text-xl font-bold text-emerald-900">تم تسجيل طلب المعاينة بنجاح!</h3>
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold">
+                    <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span>تم الحفظ تلقائياً في لوحة التحكم الإدارية</span>
+                  </div>
+                </div>
+                <p className="text-xs sm:text-sm text-emerald-700 max-w-md mx-auto leading-relaxed">
+                  تم قيد طلبكم برقم المتابعة: <strong className="font-mono text-sm sm:text-base underline">{submittedId}</strong>. تم توجيه بيانات المعاينة لغرفة العمليات وواتساب الإدارة الفنية (+966 56 851 4702) للمتابعة الفورية.
                 </p>
-                <div className="pt-3">
+                <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
+                  {lastWaUrl && (
+                    <a
+                      href={lastWaUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full sm:w-auto px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition shadow flex items-center justify-center gap-2"
+                    >
+                      <MessageCircle className="w-4 h-4" />
+                      <span>فتح تفاصيل الطلب في واتساب (+966568514702)</span>
+                    </a>
+                  )}
                   <button
                     onClick={() => {
                       setSubmittedId(null);
@@ -202,7 +242,7 @@ export default function ContactPage() {
                         notes: '',
                       });
                     }}
-                    className="px-5 py-2 bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold rounded-xl transition"
+                    className="w-full sm:w-auto px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold rounded-xl transition"
                   >
                     تقديم طلب معاينة آخر
                   </button>
@@ -257,7 +297,7 @@ export default function ContactPage() {
                       required
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      placeholder="0500000000"
+                      placeholder="0568514702"
                       className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:border-[#0284C7] focus:ring-2 focus:ring-[#0284C7]/20 outline-none transition font-mono dir-ltr text-right"
                     />
                   </div>

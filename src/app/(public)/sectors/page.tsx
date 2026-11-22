@@ -529,7 +529,7 @@ export default function SectorsPage() {
                     {/* 3. Direct Quick Action Cards (Call + WhatsApp) */}
                     <div className="flex flex-col gap-3">
                       <a
-                        href="tel:0118002400"
+                        href="tel:0568514702"
                         className="flex items-center justify-between p-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 backdrop-blur-md transition group shadow-sm"
                       >
                         <div className="flex items-center gap-3">
@@ -539,7 +539,7 @@ export default function SectorsPage() {
                           <div>
                             <span className="text-[11px] text-slate-300 block font-semibold">اتصال هاتفي مباشر (غرفة العمليات)</span>
                             <span className="text-sm sm:text-base text-white font-bold font-mono dir-ltr group-hover:text-[#5bb8fe] transition">
-                              011 800 2400
+                              056 851 4702
                             </span>
                           </div>
                         </div>
@@ -547,7 +547,7 @@ export default function SectorsPage() {
                       </a>
 
                       <a
-                        href="https://wa.me/966501204400"
+                        href="https://wa.me/966568514702"
                         target="_blank"
                         rel="noreferrer"
                         className="flex items-center justify-between p-3.5 rounded-xl bg-emerald-950/40 hover:bg-emerald-900/50 border border-emerald-500/30 backdrop-blur-md transition group shadow-sm"
@@ -559,7 +559,7 @@ export default function SectorsPage() {
                           <div>
                             <span className="text-[11px] text-emerald-200 block font-semibold">واتساب المهندس المناوب الفوري</span>
                             <span className="text-sm sm:text-base text-emerald-400 font-bold font-mono dir-ltr group-hover:text-emerald-300 transition">
-                              +966 50 120 4400
+                              +966 56 851 4702
                             </span>
                           </div>
                         </div>

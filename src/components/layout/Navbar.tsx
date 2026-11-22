@@ -25,10 +25,10 @@ export default function Navbar() {
   const [settings, setSettings] = useState<SiteSettings>({
     brandName: 'فلو تيك',
     brandTagline: 'الحلول التشغيلية وإدارة المرافق المعتمدة',
-    logoUrl: '',
-    phone: '011 800 2400',
+    logoUrl: '/images/logo.png',
+    phone: '056 851 4702',
     hotline: '920000000',
-    whatsapp: '+966118002400',
+    whatsapp: '+966568514702',
     email: 'info@flowtech.sa',
     address: 'طريق الملك فهد، حي العليا، برج الأعمال المركزي',
     city: 'الرياض',
@@ -39,7 +39,7 @@ export default function Navbar() {
       twitter: '',
       linkedin: '',
       instagram: '',
-      whatsapp: '',
+      whatsapp: 'https://wa.me/966568514702',
       youtube: '',
       facebook: '',
       tiktok: '',
@@ -51,7 +51,7 @@ export default function Navbar() {
       engineersPhoto: '/images/engineers-team.png',
       boardroomPhoto: '/images/executive-boardroom.png',
       facilitiesPhoto: '/images/saudi-facilities.png',
-      logoImage: '',
+      logoImage: '/images/logo.png',
     },
   });
 
@@ -119,10 +119,10 @@ export default function Navbar() {
               <Phone className="w-3.5 h-3.5 text-emerald-400 stroke-[2]" />
               طوارئ المهندسين:
               <a
-                href="tel:0501204400"
+                href="tel:0568514702"
                 className="text-emerald-400 font-bold hover:text-white font-mono dir-ltr transition"
               >
-                050 120 4400
+                056 851 4702
               </a>
             </span>
             <span className="text-white/30">|</span>
@@ -189,7 +189,7 @@ export default function Navbar() {
           {/* Action CTAs Desktop */}
           <div className="hidden sm:flex items-center gap-2 xl:gap-2.5 shrink-0 whitespace-nowrap">
             <a
-              href="https://wa.me/966501204400"
+              href="https://wa.me/966568514702"
               target="_blank"
               rel="noopener noreferrer"
               className="px-2.5 xl:px-3 py-2 text-xs font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-600 hover:text-white border border-emerald-200 rounded-lg transition shadow-2xs flex items-center gap-1.5 shrink-0"
@@ -234,7 +234,7 @@ export default function Navbar() {
               <Phone className="w-4 h-4 stroke-[2]" />
             </a>
             <a
-              href="https://wa.me/966501204400"
+              href="https://wa.me/966568514702"
               target="_blank"
               rel="noopener noreferrer"
               className="p-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-600 hover:text-white text-emerald-600 transition"
@@ -279,7 +279,7 @@ export default function Navbar() {
 
             <div className="pt-3 border-t border-slate-100 grid grid-cols-2 gap-2">
               <a
-                href="https://wa.me/966501204400"
+                href="https://wa.me/966568514702"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center justify-center gap-1.5 shadow-sm transition"

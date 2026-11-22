@@ -219,10 +219,10 @@ const INITIAL_SERVICES: ServiceItem[] = [
 const INITIAL_SETTINGS: SiteSettings = {
   brandName: 'فلو تيك | Flow Tech',
   brandTagline: 'الحلول التشغيلية وإدارة المرافق المعتمدة',
-  logoUrl: '',
-  phone: '011 800 2400',
+  logoUrl: '/images/logo.png',
+  phone: '056 851 4702',
   hotline: '920000000',
-  whatsapp: '+966 50 120 4400',
+  whatsapp: '+966568514702',
   email: 'info@flowtech.sa',
   address: 'طريق الملك فهد، حي العليا، برج الأعمال المركزي',
   city: 'الرياض',
@@ -233,7 +233,7 @@ const INITIAL_SETTINGS: SiteSettings = {
     twitter: 'https://x.com/flowtech_sa',
     linkedin: 'https://linkedin.com/company/flowtech-sa',
     instagram: 'https://instagram.com/flowtech.sa',
-    whatsapp: 'https://wa.me/966501204400',
+    whatsapp: 'https://wa.me/966568514702',
     youtube: 'https://youtube.com/@flowtech_sa',
     facebook: 'https://facebook.com/flowtech.sa',
     tiktok: 'https://tiktok.com/@flowtech.sa',
@@ -252,7 +252,7 @@ const INITIAL_SETTINGS: SiteSettings = {
     engineersPhoto: '/images/engineers-team.png',
     boardroomPhoto: '/images/executive-boardroom.png',
     facilitiesPhoto: '/images/saudi-facilities.png',
-    logoImage: '',
+    logoImage: '/images/logo.png',
   },
 };
 
@@ -278,7 +278,7 @@ const INITIAL_CMS: CMSContent = {
     certifiedEngineers: '100%',
     responseTime: '15 - 30 دقيقة',
     guaranteeText: 'ضمان 14 يوماً معتمد على كافة أعمال الصيانة وقطع الغيار',
-    emergencyHotline: '011 800 2400',
+    emergencyHotline: '056 851 4702',
   },
   about: {
     heroBadge: 'ريادة تشغيلية في قلب العاصمة الرياض',
