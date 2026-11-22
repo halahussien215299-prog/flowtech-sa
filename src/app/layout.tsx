@@ -2,36 +2,62 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import { getSiteSettings, getTrackingSettings, getSEOSettings } from '@/lib/store';
 import CustomScripts from '@/components/common/CustomScripts';
+import JsonLd from '@/components/common/JsonLd';
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
+  themeColor: '#0D2137',
 };
 
 export async function generateMetadata(): Promise<Metadata> {
   const settings = getSiteSettings();
   const seoList = getSEOSettings();
+  const tracking = getTrackingSettings();
   const homeSeo = seoList.find((s) => s.path === '/') || seoList[0];
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || homeSeo?.canonicalUrl || 'https://www.flow-sd.com';
+
+  const title = homeSeo?.metaTitle || `${settings.brandName} | ${settings.brandTagline}`;
+  const description = homeSeo?.metaDescription || settings.brandTagline;
+  const canonical = homeSeo?.canonicalUrl || `${siteUrl}/`;
 
   return {
-    title: homeSeo?.metaTitle || `${settings.brandName} | ${settings.brandTagline}`,
-    description: homeSeo?.metaDescription || settings.brandTagline,
+    title: {
+      default: title,
+      template: `%s | ${settings.brandName}`,
+    },
+    description,
     keywords: homeSeo?.keywords?.split(',').map((k) => k.trim()),
     authors: [{ name: settings.brandName }],
     creator: settings.brandName,
-    metadataBase: new URL(homeSeo?.canonicalUrl || 'https://flowtech.sa'),
+    metadataBase: new URL(siteUrl),
     alternates: {
-      canonical: homeSeo?.canonicalUrl || 'https://flowtech.sa/',
+      canonical,
+      languages: {
+        'ar-SA': canonical,
+        'ar': canonical,
+      },
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-video-preview': -1,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+      },
     },
     openGraph: {
-      title: homeSeo?.metaTitle || settings.brandName,
-      description: homeSeo?.metaDescription || settings.brandTagline,
-      url: homeSeo?.canonicalUrl || 'https://flowtech.sa/',
+      title,
+      description,
+      url: canonical,
       siteName: settings.brandName,
       images: [
         {
-          url: homeSeo?.ogImage || settings.images.heroBackground || '/images/hero-architectural.png',
+          url: homeSeo?.ogImage || settings.images?.heroBackground || '/images/hero-architectural.png',
           width: 1200,
           height: 630,
           alt: settings.brandName,
@@ -40,8 +66,23 @@ export async function generateMetadata(): Promise<Metadata> {
       locale: 'ar_SA',
       type: 'website',
     },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [homeSeo?.ogImage || settings.images?.heroBackground || '/images/hero-architectural.png'],
+      creator: '@flowtech_sa',
+    },
     icons: {
-      icon: settings.logoUrl || '/favicon.ico',
+      icon: [
+        { url: settings.logoUrl || '/favicon.ico' },
+        { url: '/icon.png', sizes: '192x192', type: 'image/png' },
+      ],
+      apple: [{ url: '/icon.png', sizes: '180x180', type: 'image/png' }],
+    },
+    verification: {
+      google: tracking.googleSiteVerification || process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+      other: tracking.bingSiteVerification ? { 'msvalidate.01': tracking.bingSiteVerification } : undefined,
     },
   };
 }
@@ -52,6 +93,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   const tracking = getTrackingSettings();
+  const settings = getSiteSettings();
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.flow-sd.com';
 
   return (
     <html lang="ar" dir="rtl" className="scroll-smooth">
@@ -66,6 +109,10 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
           rel="stylesheet"
         />
+        <meta name="format-detection" content="telephone=no" />
+
+        {/* Schema.org JSON-LD Structured Data */}
+        <JsonLd settings={settings} siteUrl={siteUrl} />
 
         {/* Google Tag Manager Container */}
         {tracking.gtmId && (

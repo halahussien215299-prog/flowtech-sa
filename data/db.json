@@ -379,50 +379,72 @@
     {
       "path": "/",
       "pageName": "الصفحة الرئيسية",
-      "metaTitle": "فلو تيك | الشريك التشغيلي الموثوق لإدارة الأصول والمرافق بالمملكة",
+      "metaTitle": "فلو تيك | الشريك التشغيلي الموثوق لإدارة الأصول والمرافق بالرياض",
       "metaDescription": "شركة سعودية رائدة في تقديم حلول الصيانة الوقائية وإدارة المرافق المتكاملة والمشاريع الكهروميكانيكية وفق أعلى المعايير الهندسية ورؤية 2030.",
       "keywords": "إدارة مرافق, صيانة وقائية, صيانة أبراج, شركات صيانة بالرياض, فلو تيك, تشغيل منشآت, عقود صيانة سنوية",
-      "canonicalUrl": "https://flowtech.sa/"
+      "canonicalUrl": "https://www.flow-sd.com/",
+      "ogImage": "/images/hero-architectural.png",
+      "robots": "index, follow"
     },
     {
       "path": "/about",
-      "pageName": "من نحن",
-      "metaTitle": "عن فلو تيك | ريادة سعودية في الحلول التشغيلية والهندسة الميدانية",
+      "pageName": "من نحن ورؤيتنا",
+      "metaTitle": "عن فلو تيك | ريادة سعودية في الحلول التشغيلية والهندسة الميدانية بالرياض",
       "metaDescription": "تعرف على تاريخ ورؤية فلو تيك في الارتقاء بقطاع إدارة الأصول العقارية والمرافق الحيوية في المملكة العربية السعودية.",
-      "keywords": "عن فلو تيك, رؤية 2030, هندسة تشغيل, فريق هندسي سعودي",
-      "canonicalUrl": "https://flowtech.sa/about"
+      "keywords": "عن فلو تيك, رؤية 2030, هندسة تشغيل, فريق هندسي سعودي, الرياض",
+      "canonicalUrl": "https://www.flow-sd.com/about",
+      "ogImage": "/images/engineers-team.png",
+      "robots": "index, follow"
     },
     {
       "path": "/services",
-      "pageName": "خدماتنا الهندسية",
+      "pageName": "الخدمات الهندسية",
       "metaTitle": "خدمات فلو تيك | الصيانة الوقائية وإدارة المرافق والمشاريع الكهروميكانيكية",
       "metaDescription": "استكشف خدماتنا التخصصية الأربع: الصيانة الدورية والوقائية، إدارة المرافق والتشغيل، التوريد وقطع الغيار، والمشاريع التخصصية.",
-      "keywords": "صيانة تكييف مركزي, شبكات مكافحة حريق, محطات ضخ, قطع غيار معتمدة",
-      "canonicalUrl": "https://flowtech.sa/services"
+      "keywords": "صيانة تكييف مركزي, شبكات مكافحة حريق, محطات ضخ, قطع غيار معتمدة, الرياض",
+      "canonicalUrl": "https://www.flow-sd.com/services",
+      "ogImage": "/images/hero-architectural.png",
+      "robots": "index, follow"
     },
     {
       "path": "/sectors",
       "pageName": "القطاعات المتخصصة",
-      "metaTitle": "القطاعات المخدومة | حلول هندسية للمجمعات، الأبراج، والمستشفيات",
+      "metaTitle": "القطاعات المخدومة | حلول هندسية للأبراج، المستشفيات، والمستودعات بالرياض",
       "metaDescription": "نقدم حلولاً مخصصة لقطاعات الأبراج الإدارية، المستشفيات والعيادات الطبية، المنشآت اللوجستية، المجمعات التعليمية والتجارية.",
-      "keywords": "صيانة مستشفيات, إدارة مرافق أبراج, تشغيل مستودعات لوجستية",
-      "canonicalUrl": "https://flowtech.sa/sectors"
+      "keywords": "صيانة مستشفيات, إدارة مرافق أبراج, تشغيل مستودعات لوجستية, الرياض",
+      "canonicalUrl": "https://www.flow-sd.com/sectors",
+      "ogImage": "/images/saudi-facilities.png",
+      "robots": "index, follow"
+    },
+    {
+      "path": "/projects",
+      "pageName": "أعمالنا ومشاريعنا",
+      "metaTitle": "أعمالنا ومشاريعنا المعتمدة بالرياض | سجل فلو تيك التشغيلي الميداني",
+      "metaDescription": "استعرض سجل مشاريع وعقود فلو تيك في تشغيل وصيانة الأبراج والمستشفيات والمراكز اللوجستية بالعاصمة الرياض.",
+      "keywords": "مشاريع فلو تيك, أعمال صيانة الرياض, عقود تشغيل أبراج, مشاريع كهروميكانيك",
+      "canonicalUrl": "https://www.flow-sd.com/projects",
+      "ogImage": "/images/hero-architectural.png",
+      "robots": "index, follow"
     },
     {
       "path": "/how-we-work",
-      "pageName": "كيف نعمل",
+      "pageName": "كيف نعمل (مراحل التشغيل)",
       "metaTitle": "كيف نعمل | دورة العمليات الهندسية المعتمدة في 5 مراحل دقيقة",
-      "metaDescription": "رحلة تبدأ من الفحص الميداني والتدقيق الهندسي حتى الضمان المعتمد والمراقبة المركزية المستمرة لمنشأتك.",
+      "metaDescription": "رحلة تبدأ من الفحص الميداني والتدقيق الهندسي حتى الضمان المعتمد والمراقبة المركزية المستمرة لمنشأتك بالرياض.",
       "keywords": "مراحل الصيانة, تدقيق هندسي, اتفاقية مستوى الخدمة SLA, مراقبة حية",
-      "canonicalUrl": "https://flowtech.sa/how-we-work"
+      "canonicalUrl": "https://www.flow-sd.com/how-we-work",
+      "ogImage": "/images/executive-boardroom.png",
+      "robots": "index, follow"
     },
     {
       "path": "/contact",
       "pageName": "طلب معاينة وتواصل",
-      "metaTitle": "طلب معاينة هندسية مجانية | مهندسو فلو تيك في خدمتك بالمملكة",
+      "metaTitle": "طلب معاينة هندسية مجانية | مهندسو فلو تيك في خدمتك بالرياض",
       "metaDescription": "احجز زيارة فحص هندسي مجانية لمنشأتك، أو تواصل مباشرة مع غرفة العمليات المركزية ومكتب الدعم الهندسي على مدار الساعة.",
-      "keywords": "طلب معاينة, حجز فحص منشأة, رقم فلو تيك, هاتف طوارئ الصيانة",
-      "canonicalUrl": "https://flowtech.sa/contact"
+      "keywords": "طلب معاينة, حجز فحص منشأة, رقم فلو تيك, هاتف طوارئ الصيانة بالرياض",
+      "canonicalUrl": "https://www.flow-sd.com/contact",
+      "ogImage": "/images/hero-architectural.png",
+      "robots": "index, follow"
     }
   ],
   "settings": {
@@ -623,7 +645,9 @@
     "twitterPixelId": "",
     "snapchatPixelId": "",
     "customHeadScripts": "",
-    "customBodyScripts": ""
+    "customBodyScripts": "",
+    "googleSiteVerification": "",
+    "bingSiteVerification": ""
   },
   "user": {
     "id": "usr_01",

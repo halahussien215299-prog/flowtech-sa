@@ -432,6 +432,46 @@ export default function AdminSeoAndTrackingPage() {
               </p>
             </div>
 
+            {/* Google Search Console Verification */}
+            <div className="p-4 bg-emerald-50/60 rounded-xl border border-emerald-200/80 space-y-2">
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-bold text-[#0D2137]">Google Search Console (إثبات الملكية والأرشفة)</span>
+                <span className="text-[10px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded font-mono font-bold">
+                  google-site-verification
+                </span>
+              </div>
+              <input
+                type="text"
+                placeholder="مثال: رمز التحقق أو القيمة داخل content='...'"
+                value={tracking.googleSiteVerification || ''}
+                onChange={(e) => setTracking({ ...tracking, googleSiteVerification: e.target.value.trim() })}
+                className="w-full px-3.5 py-2 rounded-lg border border-slate-300 text-xs font-mono dir-ltr focus:border-[#0284C7] outline-none"
+              />
+              <p className="text-[10px] text-slate-500">
+                أدخل كود التحقق لإثبات ملكية دومين flow-sd.com في Google Search Console لتسريع أرشفة الصفحات وفحص الفهرسة.
+              </p>
+            </div>
+
+            {/* Bing Webmaster Verification */}
+            <div className="p-4 bg-sky-50/60 rounded-xl border border-sky-200/80 space-y-2">
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-bold text-[#0D2137]">Bing Webmaster Tools</span>
+                <span className="text-[10px] bg-sky-100 text-sky-800 px-2 py-0.5 rounded font-mono font-bold">
+                  msvalidate.01
+                </span>
+              </div>
+              <input
+                type="text"
+                placeholder="مثال: رمز التحقق لمحرك بحث بينج"
+                value={tracking.bingSiteVerification || ''}
+                onChange={(e) => setTracking({ ...tracking, bingSiteVerification: e.target.value.trim() })}
+                className="w-full px-3.5 py-2 rounded-lg border border-slate-300 text-xs font-mono dir-ltr focus:border-[#0284C7] outline-none"
+              />
+              <p className="text-[10px] text-slate-500">
+                رمز إثبات الملكية الخاص بمحرك بحث Bing و Yahoo.
+              </p>
+            </div>
+
             {/* Custom Head Scripts */}
             <div className="sm:col-span-2 border-t border-slate-100 pt-4 space-y-2">
               <label className="block text-xs font-bold text-slate-700">

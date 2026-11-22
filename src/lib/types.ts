@@ -106,6 +106,8 @@ export interface TrackingSettings {
   tiktokPixelId: string;
   twitterPixelId: string;
   snapchatPixelId: string;
+  googleSiteVerification?: string;
+  bingSiteVerification?: string;
   customHeadScripts: string;
   customBodyScripts: string;
 }
