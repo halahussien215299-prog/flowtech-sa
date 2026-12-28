@@ -11,6 +11,13 @@
 ## Key pages
 
 - [Sitemap](https://www.flow-sd.com/sitemap.xml): All indexable pages.
+
+## Service pages (Arabic)
+
+- [صيانة وتشغيل مرافق في الرياض](https://www.flow-sd.com/services/facility-maintenance-riyadh): Facility maintenance and operations in Riyadh by Flow Tech, a Flow Holding company. Phone/WhatsApp 0592351040.
+- [صيانة طارئة في الرياض](https://www.flow-sd.com/services/emergency-maintenance-riyadh): 24/7 emergency maintenance in Riyadh (HVAC, electrical, plumbing) by Flow Tech. Phone/WhatsApp 0592351040.
+- [توريد قطع غيار](https://www.flow-sd.com/services/spare-parts-supply): Genuine and specification-matched spare-parts supply with optional installation by Flow Tech. Phone/WhatsApp 0592351040.
+- [تصميم داخلي وتنفيذ في الرياض](https://www.flow-sd.com/services/interior-design-execution-riyadh): Interior design and execution in Riyadh by Flow Design, a Flow Holding company. Phone/WhatsApp 0592351040.
 - [Privacy](https://www.flow-sd.com/privacy): Privacy policy.
 - [Disclaimer](https://www.flow-sd.com/disclaimer): Disclaimer.
 
