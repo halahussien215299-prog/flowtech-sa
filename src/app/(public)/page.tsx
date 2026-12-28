@@ -701,8 +701,6 @@ export default function HomePage() {
                       {prj.description}
                     </p>
 
-                    </div>
-                    )}
 
                     <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#075985]">
                       <Link href="/projects" className="hover:underline flex items-center gap-1.5">
