@@ -23,23 +23,16 @@ export default function JsonLd({ settings, siteUrl = 'https://www.flow-sd.com' }
     url: siteUrl,
     logo: fullLogoUrl,
     image: heroImageUrl,
-    description:
-      'شركة سعودية رائدة في إدارة المرافق المتكاملة والصيانة الوقائية والتشغيل الكهروميكانيكي للأبراج والمجمعات الطبية واللوجستية بالرياض.',
+    description: 'صيانة وتشغيل وإدارة مرافق في الرياض: صيانة وقائية وطارئة، التوريد وتوريد قطع الغيار والقطع النادرة، مقاولات، تصميم وتنفيذ، استشارات، واجهات، مساحات خضراء وهارد سكيب. استجابة طوارئ 15-30 دقيقة، ضمان 14 يومًا، معاينة أولية مجانية.',
     telephone: settings.phone ? `+966${settings.phone.replace(/[^0-9]/g, '').replace(/^0+/, '')}` : '+966568514702',
-    email: settings.email || 'info@flow-sd.com',
+    email: settings.email || 'ahmed@flow-sd.com',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: settings.address || 'طريق الملك فهد، حي العليا، برج الأعمال المركزي',
+      streetAddress: 'الرياض',
       addressLocality: settings.city || 'الرياض',
       addressRegion: 'منطقة الرياض',
       addressCountry: 'SA',
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 24.7136,
-      longitude: 46.6753,
-    },
-    openingHoursSpecification: [
+    },    openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: [
@@ -58,7 +51,7 @@ export default function JsonLd({ settings, siteUrl = 'https://www.flow-sd.com' }
     priceRange: '$$',
     areaServed: {
       '@type': 'AdministrativeArea',
-      name: 'المملكة العربية السعودية',
+      name: 'الرياض',
     },
     sameAs: [
       settings.socialLinks?.twitter,
@@ -67,7 +60,7 @@ export default function JsonLd({ settings, siteUrl = 'https://www.flow-sd.com' }
       settings.socialLinks?.facebook,
       settings.socialLinks?.youtube,
       settings.socialLinks?.tiktok,
-    ].filter(Boolean),
+    , 'https://www.instagram.com/flowtechsd','https://www.facebook.com/flowtechsd','https://www.youtube.com/@flowtechsd','https://www.tiktok.com/@flowtechsd','https://www.linkedin.com/company/flowtechsd','https://x.com/flowtechsd'].filter(Boolean),
   };
 
   // WebSite Schema with SearchAction
@@ -77,7 +70,7 @@ export default function JsonLd({ settings, siteUrl = 'https://www.flow-sd.com' }
     '@id': `${siteUrl}/#website`,
     url: siteUrl,
     name: settings.brandName || 'فلو تيك | Flow Tech',
-    description: settings.brandTagline || 'الحلول التشغيلية وإدارة المرافق المعتمدة',
+    description: settings.brandTagline || 'صيانة وتشغيل وإدارة مرافق في الرياض',
     inLanguage: 'ar-SA',
     publisher: {
       '@id': `${siteUrl}/#organization`,

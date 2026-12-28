@@ -1,4 +1,7 @@
 import type { Metadata, Viewport } from 'next';
+import { Tajawal } from 'next/font/google';
+
+const tajawal = Tajawal({ subsets: ['arabic', 'latin'], weight: ['400', '500', '700', '800'], display: 'swap', preload: true, adjustFontFallback: true, variable: '--font-tajawal' });
 import './globals.css';
 import { getSiteSettings, getTrackingSettings, getSEOSettings } from '@/lib/store';
 import CustomScripts from '@/components/common/CustomScripts';
@@ -8,7 +11,7 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
-  themeColor: '#0D2137',
+  themeColor: '#071D38',
 };
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -28,7 +31,7 @@ export async function generateMetadata(): Promise<Metadata> {
       template: `%s | ${settings.brandName}`,
     },
     description,
-    keywords: homeSeo?.keywords?.split(',').map((k) => k.trim()),
+    keywords: (homeSeo?.keywords || 'صيانة وتشغيل, إدارة مرافق, التوريد, توريد قطع الغيار, توريد القطع النادرة, مقاولات, تصميم وتنفيذ, استشارات, واجهات, مساحات خضراء, هارد سكيب, الرياض').split(',').map((k) => k.trim()),
     authors: [{ name: settings.brandName }],
     creator: settings.brandName,
     metadataBase: new URL(siteUrl),
@@ -71,7 +74,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title,
       description,
       images: [homeSeo?.ogImage || settings.images?.heroBackground || '/images/hero-architectural.png'],
-      creator: '@flowtech_sa',
+      creator: '@flowtechsd',
     },
     icons: {
       icon: [
@@ -97,14 +100,8 @@ export default function RootLayout({
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.flow-sd.com';
 
   return (
-    <html lang="ar" dir="rtl" className="scroll-smooth">
+    <html lang="ar" dir="rtl" className={`scroll-smooth ${tajawal.variable}`}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap"
-          rel="stylesheet"
-        />
         <link
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
           rel="stylesheet"
@@ -189,7 +186,7 @@ twq('config','${tracking.twitterPixelId}');`,
         )}
       </head>
 
-      <body className="bg-[#F8F9FA] pattern-architectural text-[#191c1d] min-h-screen flex flex-col font-sans antialiased selection:bg-[#0284C7]/20 selection:text-[#0D2137]">
+      <body className="bg-[#F8F9FA] pattern-architectural text-[#191c1d] min-h-screen flex flex-col font-sans antialiased selection:bg-[#075985]/20 selection:text-[#0D2137]">
         {/* Safe Post-Hydration Script Injector */}
         <CustomScripts
           headScripts={tracking.customHeadScripts}

@@ -47,7 +47,7 @@ export default function FloatingContact() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="محادثة مباشرة عبر واتساب"
-          className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-tr from-[#128C7E] via-[#25D366] to-[#25D366] text-white flex items-center justify-center shadow-[0_8px_25px_rgba(37,211,102,0.4)] border-2 border-white/90 hover:scale-110 active:scale-95 transition-all duration-300 group-hover:shadow-[0_10px_30px_rgba(37,211,102,0.6)] shrink-0"
+          className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-tr from-[#128C7E] via-[#25D366] to-[#25D366] text-white flex items-center justify-center shadow-[0_8px_25px_rgba(37,211,102,0.4)] border-2 border-white/90 hover:scale-110 active:scale-95 transition-[transform,opacity] duration-300 group-hover:shadow-[0_10px_30px_rgba(37,211,102,0.6)] shrink-0"
         >
           {/* Subtle Radar Ripple */}
           <span className="absolute -inset-1 rounded-full bg-emerald-400/30 animate-ping opacity-60 pointer-events-none"></span>
@@ -61,7 +61,7 @@ export default function FloatingContact() {
         {/* Desktop Tooltip Badge (appears to the right of the button) */}
         <div
           role="tooltip"
-          className="hidden sm:flex items-center gap-2 bg-[#0D2137]/95 text-white text-xs px-3 py-1.5 rounded-xl shadow-xl border border-white/10 backdrop-blur-md opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all duration-300 pointer-events-none whitespace-nowrap mr-3"
+          className="hidden sm:flex items-center gap-2 bg-[#0D2137]/95 text-white text-xs px-3 py-1.5 rounded-xl shadow-xl border border-white/10 backdrop-blur-md opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-[transform,opacity] duration-300 pointer-events-none whitespace-nowrap mr-3"
         >
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
           <div className="text-right">
@@ -77,7 +77,7 @@ export default function FloatingContact() {
         <a
           href={`tel:${cleanPhone}`}
           aria-label="اتصال هاتفي مباشر بغرفة العمليات"
-          className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-tr from-[#0D2137] via-[#0284C7] to-[#0EA5E9] text-white flex items-center justify-center shadow-[0_8px_25px_rgba(2,132,199,0.4)] border-2 border-white/90 hover:scale-110 active:scale-95 transition-all duration-300 hover:shadow-[0_10px_30px_rgba(2,132,199,0.6)] shrink-0"
+          className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-tr from-[#0D2137] via-[#0284C7] to-[#0EA5E9] text-white flex items-center justify-center shadow-[0_8px_25px_rgba(2,132,199,0.4)] border-2 border-white/90 hover:scale-110 active:scale-95 transition-[transform,opacity] duration-300 hover:shadow-[0_10px_30px_rgba(2,132,199,0.6)] shrink-0"
         >
           <PhoneCall className="w-5 h-5 sm:w-6 sm:h-6 drop-shadow-sm group-hover:animate-bounce" />
           
@@ -90,7 +90,7 @@ export default function FloatingContact() {
         {/* Desktop Tooltip Badge (appears to the right of the button) */}
         <div
           role="tooltip"
-          className="hidden sm:flex items-center gap-2 bg-[#0D2137]/95 text-white text-xs px-3 py-1.5 rounded-xl shadow-xl border border-white/10 backdrop-blur-md opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all duration-300 pointer-events-none whitespace-nowrap mr-3"
+          className="hidden sm:flex items-center gap-2 bg-[#0D2137]/95 text-white text-xs px-3 py-1.5 rounded-xl shadow-xl border border-white/10 backdrop-blur-md opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-[transform,opacity] duration-300 pointer-events-none whitespace-nowrap mr-3"
         >
           <span className="w-2 h-2 rounded-full bg-[#0EA5E9] animate-pulse"></span>
           <div className="text-right">

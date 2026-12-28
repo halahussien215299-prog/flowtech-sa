@@ -55,10 +55,10 @@ export default function MobileTabBar() {
               key={tab.href}
               href={tab.href}
               className={`flex flex-col items-center justify-center py-1 px-2.5 rounded-xl transition-colors ${
-                isActive ? 'text-[#0284C7] font-bold' : 'text-slate-500 hover:text-[#0D2137]'
+                isActive ? 'text-[#075985] font-bold' : 'text-slate-600 hover:text-[#0D2137]'
               }`}
             >
-              <IconComponent className={`w-5 h-5 stroke-[1.75] ${isActive ? 'text-[#0284C7]' : 'text-slate-400'}`} />
+              <IconComponent className={`w-5 h-5 stroke-[1.75] ${isActive ? 'text-[#075985]' : 'text-slate-400'}`} />
               <span className="text-[10px] mt-1">{tab.label}</span>
             </Link>
           );

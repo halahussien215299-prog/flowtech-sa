@@ -70,7 +70,7 @@ export default function ImageUploader({
               src={preview || currentUrl}
               alt="Preview"
               className="w-full h-full object-cover"
-            />
+             width={1200} height={800} loading="lazy" decoding="async" />
             <button
               type="button"
               onClick={() => {
@@ -100,11 +100,11 @@ export default function ImageUploader({
               type="button"
               onClick={() => fileInputRef.current?.click()}
               disabled={uploading}
-              className="px-4 py-2 bg-slate-100 hover:bg-[#0284C7] hover:text-white text-slate-800 text-xs font-bold rounded-xl transition shadow-2xs flex items-center gap-2 disabled:opacity-50"
+              className="px-4 py-2 bg-slate-100 hover:bg-[#075985] hover:text-white text-slate-800 text-xs font-bold rounded-xl transition shadow-2xs flex items-center gap-2 disabled:opacity-50"
             >
               {uploading ? (
                 <>
-                  <Loader2 className="w-4 h-4 animate-spin text-[#0284C7]" />
+                  <Loader2 className="w-4 h-4 animate-spin text-[#075985]" />
                   <span>جارٍ رفع الصورة من جهازك...</span>
                 </>
               ) : (
@@ -116,7 +116,7 @@ export default function ImageUploader({
             </button>
 
             {preview && (
-              <span className="text-[11px] text-emerald-600 font-semibold flex items-center gap-1">
+              <span className="text-[11px] text-emerald-800 font-semibold flex items-center gap-1">
                 <CheckCircle2 className="w-3.5 h-3.5" />
                 تم الرفع
               </span>
