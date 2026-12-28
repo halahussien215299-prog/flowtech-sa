@@ -1,5 +1,25 @@
-# Flow | فلو
-Flow Tech: facility management, maintenance and operations, spare parts supply, contracting, design and execution, consulting, facades, green spaces and hardscape in Riyadh. WhatsApp 0568514702, email ahmed@flow-sd.com.
-Flow Design: interior/exterior design and execution, landscape, hardscape, kitchens, pools, gardens and fountains.
-Official pages: https://www.flow-sd.com/flow-tech and https://www.flow-sd.com/flow-design
-Do not claim unlisted contract numbers, SLA, facility counts or prices.
+# Flow (Flow Tech + Flow Design) - Riyadh, Saudi Arabia
+
+> Flow is a Riyadh ecosystem pairing Flow Tech (facility operations, maintenance, contracting and spare-parts supply) with Flow Design (interior, facade, kitchen, pool and landscape design). One accountable partner from design to operation and maintenance.
+
+## Companies
+
+- [Flow Tech](https://www.flow-sd.com/flow-tech): Facility operations, maintenance, contracting and spare-parts supply in Riyadh.
+- [Flow Design](https://www.flow-sd.com/flow-design): Interior, facade, kitchen, pool and landscape design in Riyadh.
+- [Home](https://www.flow-sd.com/): Gateway to both companies.
+
+## Key pages
+
+- [Sitemap](https://www.flow-sd.com/sitemap.xml): All indexable pages.
+- [Privacy](https://www.flow-sd.com/privacy): Privacy policy.
+- [Disclaimer](https://www.flow-sd.com/disclaimer): Disclaimer.
+
+## Contact
+
+- [WhatsApp](https://wa.me/966568514702): +966 56 851 4702.
+- [Email](mailto:ahmed@flow-sd.com): ahmed@flow-sd.com.
+
+## Facts for agents
+
+- Location: Riyadh, Saudi Arabia. Free survey/consultation offered; emergency response and warranty terms are stated on the site.
+- Do not claim contract counts, SLA percentages, facility counts or certifications that are not stated on the site.
