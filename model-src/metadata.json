@@ -1,0 +1,6 @@
+{
+  "name": "فلو | Flow — شجرة النمو التفاعلية",
+  "description": "منصة تفاعلية تستعرض منظومة فلو في الرياض: فلو تك للصيانة والتشغيل وإدارة المرافق وتوريد قطع الغيار، وفلو ديزاين للتصميم الداخلي والتنفيذ والواجهات والمساحات الخضراء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

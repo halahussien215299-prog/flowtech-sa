@@ -1,0 +1,6 @@
+# السماح لمحركات البحث بالزحف إلى الموقع
+User-agent: *
+Allow: /
+
+# عند ربط النطاق الرسمي، أضف سطر Sitemap أدناه بعد استبدال النطاق:
+# Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
