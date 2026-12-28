@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-const SITE = "https://flow-sd.com";
+const SITE = "https://www.flow-sd.com";
 const PHONE_DISPLAY = "0592351040";
 const PHONE_INTL = "+966592351040";
 
