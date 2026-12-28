@@ -3,4 +3,5 @@ User-agent: *
 Allow: /
 
 # عند ربط النطاق الرسمي، أضف سطر Sitemap أدناه بعد استبدال النطاق:
-# Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+# Sitemap: https://www.flow-sd.com/sitemap.xml
+Agentmap: https://www.flow-sd.com/.well-known/ard.json

@@ -1,0 +1,38 @@
+{
+  "specVersion": "0.91",
+  "entries": [
+    {
+      "identifier": "urn:air:flow-sd.com:website:home",
+      "displayName": "Flow - Flow Tech + Flow Design",
+      "type": "application/xhtml+xml",
+      "url": "https://www.flow-sd.com/",
+      "representativeQueries": [
+        "facility maintenance company Riyadh",
+        "interior design company Riyadh",
+        "Flow Tech Flow Design"
+      ]
+    },
+    {
+      "identifier": "urn:air:flow-sd.com:content:llms",
+      "displayName": "Flow llms.txt",
+      "type": "application/markdown",
+      "url": "https://www.flow-sd.com/llms.txt",
+      "representativeQueries": [
+        "Flow Tech services",
+        "Flow Design services",
+        "Flow contact WhatsApp"
+      ]
+    },
+    {
+      "identifier": "urn:air:flow-sd.com:api:assistant",
+      "displayName": "Flow Assistant API",
+      "type": "application/json",
+      "url": "https://www.flow-sd.com/api/assistant",
+      "representativeQueries": [
+        "ask Flow assistant",
+        "maintenance quote Riyadh",
+        "design consultation Riyadh"
+      ]
+    }
+  ]
+}

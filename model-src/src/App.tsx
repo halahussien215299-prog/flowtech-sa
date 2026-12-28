@@ -8,9 +8,7 @@ import { LANG_META, SUPPORTED_LANGS } from './i18n/config';
 import { useI18n } from './i18n/LanguageContext';
 
 /* تقسيم كود لكل مسار (Code Splitting) حتى لا يحمّل زائر شركة شيفرة الشركة الأخرى */
-const GatewayHome = lazy(() =>
-  import('./pages/GatewayHome').then((m) => ({ default: m.GatewayHome }))
-);
+import { GatewayHome } from './pages/GatewayHome';
 const FlowTechPage = lazy(() =>
   import('./pages/FlowTechPage').then((m) => ({ default: m.FlowTechPage }))
 );
@@ -22,7 +20,7 @@ const LegalPageView = lazy(() =>
 );
 
 function RouteLoadingShell() {
-  return <div aria-hidden="true" className="min-h-[75vh] w-full bg-[#FBECE0]" />;
+  return <div aria-hidden="true" className="min-h-[1500px] sm:min-h-[1200px] w-full bg-[#FBECE0]" />;
 }
 
 function resolvePageFromLocation(): AppPageView {
