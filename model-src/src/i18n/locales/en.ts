@@ -2,7 +2,7 @@ import type { SiteDictionary } from '../types';
 
 export const dictionary: SiteDictionary = {
   meta: {
-    siteName: 'Flow | Flow Tech & Flow Design',
+    siteName: "Flow Holding | فلو القابضة",
     city: 'Riyadh',
     country: 'Saudi Arabia',
     skipToContent: 'Skip to main content',
@@ -11,19 +11,19 @@ export const dictionary: SiteDictionary = {
   },
   routes: {
     gateway: {
-      title: 'Flow — Gateway to Flow Tech & Flow Design in Riyadh',
+      title: "Flow Holding — Flow Tech & Flow Design in Riyadh",
       description:
-        'Choose your path in Riyadh: Flow Tech for facilities management, maintenance, contracting and rare parts supply, or Flow Design for interiors, facades and outdoor spaces.',
+        "Flow Holding (فلو القابضة) is the parent company of Flow Tech and Flow Design in Riyadh: Flow Tech for facility operations, maintenance, contracting and spare-parts supply, and Flow Design for interior, facade, kitchen, pool and landscape design and build.",
       ogImageAlt: 'Contemporary architecture in Riyadh representing Flow Tech and Flow Design',
     },
     tech: {
-      title: 'Flow Tech — Maintenance, Operations, Contracting & Spare Parts in Riyadh',
+      title: "Flow Tech — Maintenance, Operations, Contracting & Spare Parts in Riyadh · a Flow Holding company",
       description:
         'Flow Tech in Riyadh: facilities management, preventive and emergency maintenance, smart operations, technical contracting, and rare spare parts sourcing via WhatsApp.',
       ogImageAlt: 'Flow Tech facilities management, maintenance and contracting in Riyadh',
     },
     design: {
-      title: 'Flow Design — Interiors, Facades, Kitchens & Pools in Riyadh',
+      title: "Flow Design — Interiors, Facades, Kitchens & Pools in Riyadh · a Flow Holding company",
       description:
         'Flow Design in Riyadh: interior and exterior design, facades, landscape, hardscape, kitchens, pools, gardens and fountains built for lasting maintainability.',
       ogImageAlt: 'Flow Design interiors, facades and outdoor spaces in Riyadh',
@@ -42,7 +42,7 @@ export const dictionary: SiteDictionary = {
     },
   },
   header: {
-    brandGateway: 'Flow',
+    brandGateway: "Flow Holding",
     brandTech: 'Flow Tech',
     brandDesign: 'Flow Design',
     navAriaLabel: 'Primary navigation',
@@ -50,8 +50,8 @@ export const dictionary: SiteDictionary = {
     openMenuAria: 'Open menu',
     closeMenuAria: 'Close menu',
     gatewayPortalLink: 'Company Gateway Portal',
-    sisterToDesign: 'Flow Design',
-    sisterToTech: 'Flow Tech',
+    sisterToDesign: "Flow Design — a Flow Holding company",
+    sisterToTech: "Flow Tech — a Flow Holding company",
     techNav: {
       services: 'Services',
       workflow: 'Process',
@@ -78,8 +78,8 @@ export const dictionary: SiteDictionary = {
     gatewayCtaWhatsapp: 'Hello Flow Riyadh, I would like to inquire about Flow Tech and Flow Design.',
   },
   gateway: {
-    eyebrow: 'Riyadh · Two independent companies under one ecosystem',
-    heading: 'Choose the right path for your project today',
+    eyebrow: "Riyadh · Flow Holding companies",
+    heading: "Two companies under Flow Holding.",
     subtitle:
       'In Riyadh, Flow Tech and Flow Design complement each other inside one connected growth tree: crafting interiors, facades, and hardscapes designed to be maintained, while preserving buildings through facilities care, operations, and rare parts sourcing.',
     techSlogan: 'Flow Tech — lasting maintenance, complete peace of mind',
@@ -97,10 +97,10 @@ export const dictionary: SiteDictionary = {
     locationLine: 'Riyadh — serving projects across Riyadh; message us to confirm your area',
     emergencyNote: 'Urgent requests via WhatsApp',
     floatingCtaLabel: 'Request via WhatsApp',
-    floatingCtaAria: 'Request maintenance on WhatsApp at 0568514702',
+    floatingCtaAria: 'Request maintenance on WhatsApp at 0592351040',
     floatingCtaWhatsapp: 'Hello Flow Tech, I would like to request maintenance service in Riyadh.',
     floatingDesignCtaLabel: 'Request Design via WhatsApp',
-    floatingDesignCtaAria: 'Request design and execution from Flow Design on WhatsApp at 0568514702',
+    floatingDesignCtaAria: 'Request design and execution from Flow Design on WhatsApp at 0592351040',
     floatingDesignCtaWhatsapp:
       'Hello Flow Design team in Riyadh, I would like to request a design and execution service.',
     defaultWhatsappMessage:
@@ -468,7 +468,7 @@ export const dictionary: SiteDictionary = {
   previousWork: {
     eyebrow: 'Contracting · Maintenance & Operations',
     title: 'Previous Work',
-    subtitle: 'Organizations referenced within prior contracting, maintenance, and operations work.',
+    subtitle: "Flow Holding is the parent company of Flow Tech and Flow Design. Choose the company that fits your need: operations, maintenance, contracting and spare parts, or design, build, facades and outdoor spaces.",
     marqueeHint: 'Pauses automatically on hover, touch, or keyboard focus.',
     filterAria: 'Filter previous work by category',
     countLabel: 'Showing in "{tab}": {count}',
@@ -622,7 +622,7 @@ export const dictionary: SiteDictionary = {
           'The starting point of the Flow ecosystem in Riyadh: uniting thoughtful engineering design with long-term operational care so every property gains enduring value.',
         highlights: [
           'Unified philosophy: maintainable design + maintenance that protects design value',
-          'Single direct point of contact in Riyadh via WhatsApp 0568514702',
+          'Single direct point of contact in Riyadh via WhatsApp 0592351040',
           'Integrated planning that lowers future repair disruption',
         ],
         keywords: ['Flow', 'maintenance', 'design & build', 'Riyadh'],
@@ -1060,7 +1060,7 @@ export const dictionary: SiteDictionary = {
         id: 'faq-how-to-start',
         question: 'How do I request a quote or site inspection?',
         answer:
-          'The fastest way is WhatsApp at 0568514702. Share your project type (maintenance, spare parts, design & build, facades, or hardscape) and district so the right specialist can coordinate an official proposal after assessing scope.',
+          'The fastest way is WhatsApp at 0592351040. Share your project type (maintenance, spare parts, design & build, facades, or hardscape) and district so the right specialist can coordinate an official proposal after assessing scope.',
         relatedCompany: 'Direct Contact',
       },
     ],
@@ -1131,10 +1131,10 @@ export const dictionary: SiteDictionary = {
     },
   },
   footer: {
-    brandGateway: 'Flow',
+    brandGateway: "Flow Holding",
     brandTech: 'Flow Tech',
     brandDesign: 'Flow Design',
-    sloganGateway: 'Designed to live, maintained to last',
+    sloganGateway: "Flow Holding — parent company of Flow Tech and Flow Design in Riyadh.",
     sloganTech: 'Lasting maintenance, complete peace of mind',
     sloganDesign: 'Designed to live, built to be maintained',
     brandBlurb:
@@ -1243,7 +1243,7 @@ export const dictionary: SiteDictionary = {
         {
           heading: '6. Privacy Contact',
           paragraphs: [
-            'For any privacy-related inquiry or request, please contact us directly in Riyadh via WhatsApp or phone at 0568514702.',
+            'For any privacy-related inquiry or request, please contact us directly in Riyadh via WhatsApp or phone at 0592351040.',
           ],
         },
       ],

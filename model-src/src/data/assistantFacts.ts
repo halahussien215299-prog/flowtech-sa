@@ -19,9 +19,9 @@ export interface AssistantMessage {
 export const SHARED_FACTS = {
   city: 'الرياض',
   country: 'المملكة العربية السعودية',
-  phoneDisplay: '0568514702',
-  phoneIntl: '+966568514702',
-  whatsappUrl: 'https://wa.me/966568514702',
+  phoneDisplay: '0592351040',
+  phoneIntl: '+966592351040',
+  whatsappUrl: 'https://wa.me/966592351040',
 } as const;
 
 const TECH_PREVIOUS_WORK_CONTRACTING = [
@@ -96,8 +96,8 @@ export function buildSystemInstruction(
     'STRICT GROUNDING RULES (UNBREAKABLE):',
     '1) Answer ONLY using the verified facts listed below. Never invent anything outside them.',
     '2) Strictly FORBIDDEN to invent or estimate prices, costs, per-meter rates, numerical response times, completion durations, warranties, unlisted certifications, extra clients, email addresses, or working hours.',
-    '3) Note explicitly when asked about email or working hours that no official email or fixed working hours are published on the site; the sole official direct channel is WhatsApp 0568514702.',
-    `4) If asked about pricing, quotes, response time, availability of rare parts, warranties, or anything not in the verified facts, politely explain that an inspection or project details/serial number are required, and invite the visitor to continue via WhatsApp 0568514702.`,
+    '3) Note explicitly when asked about email or working hours that no official email or fixed working hours are published on the site; the sole official direct channel is WhatsApp 0592351040.',
+    `4) If asked about pricing, quotes, response time, availability of rare parts, warranties, or anything not in the verified facts, politely explain that an inspection or project details/serial number are required, and invite the visitor to continue via WhatsApp 0592351040.`,
   ];
 
   if (assistant === 'tech') {
@@ -182,9 +182,9 @@ interface LocalizedFallbackSet {
 const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
   ar: {
     techPricing:
-      'التقدير الدقيق للأسعار أو المدة أو توفر القطع يحتاج معاينة فنية للموقع أو مراجعة الرقم التسلسلي ومواصفات النظام، لذا لا نذكر أسعاراً أو مدداً تقريبية قبل الفحص. يمكنك إرسال ملخص طلبك والحي في الرياض مباشرة عبر زر «أكمل عبر واتساب» (0568514702).',
+      'التقدير الدقيق للأسعار أو المدة أو توفر القطع يحتاج معاينة فنية للموقع أو مراجعة الرقم التسلسلي ومواصفات النظام، لذا لا نذكر أسعاراً أو مدداً تقريبية قبل الفحص. يمكنك إرسال ملخص طلبك والحي في الرياض مباشرة عبر زر «أكمل عبر واتساب» (0592351040).',
     designPricing:
-      'التسعير ومدة التصميم والتنفيذ يعتمدان على المساحة الفعلية ونطاق العمل والخامات المختارة بعد المعاينة. لا نقدّر أرقاماً مسبقة قبل دراسة المشروع، ويمكنك إرسال التفاصيل عبر زر «أكمل عبر واتساب» (0568514702).',
+      'التسعير ومدة التصميم والتنفيذ يعتمدان على المساحة الفعلية ونطاق العمل والخامات المختارة بعد المعاينة. لا نقدّر أرقاماً مسبقة قبل دراسة المشروع، ويمكنك إرسال التفاصيل عبر زر «أكمل عبر واتساب» (0592351040).',
     techSectors:
       'نخدم في فلو تك المشاريع داخل الرياض عبر القطاعات التالية: السكني (الفلل والمجمعات)، التجاري (المعارض والبلازا)، المكاتب ومقار الشركات، الضيافة والمطاعم، والمنشآت والمرافق العامة والخاصة. تواصل معنا مع ذكر الحي ونوع المنشأة للتأكد من نطاق موقعك.',
     techWork:
@@ -196,7 +196,7 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     techParts:
       'تتولى فلو تك توريد قطع الغيار والقطع النادرة بعد مراجعة الرقم التسلسلي ومواصفات القطعة والبحث عبر موردين معتمدين أو اقتراح البديل الهندسي المناسب. لا يُعد الإعلان ضماناً مسبقاً لتوفر أي قطعة قبل الفحص وتأكيد التوفر رسمياً.',
     techDefault:
-      'تشمل خدمات فلو تك الأساسية في الرياض:\n• إدارة المرافق وتشغيل المباني بعقود وجداول دورية منظمة.\n• الصيانة الوقائية والطارئة لأنظمة التكييف والكهرباء والسباكة والأعمال الميكانيكية.\n• توريد قطع الغيار الأصلية والقطع النادرة بعد الفحص الفني.\n• التشغيل الذكي ومراقبة كفاءة الأنظمة.\n• أعمال المقاولات والتنفيذ الفني.\n\nلأي استفسار محدد حول موقعك أو طلب معاينة، اضغط «أكمل عبر واتساب» (0568514702).',
+      'تشمل خدمات فلو تك الأساسية في الرياض:\n• إدارة المرافق وتشغيل المباني بعقود وجداول دورية منظمة.\n• الصيانة الوقائية والطارئة لأنظمة التكييف والكهرباء والسباكة والأعمال الميكانيكية.\n• توريد قطع الغيار الأصلية والقطع النادرة بعد الفحص الفني.\n• التشغيل الذكي ومراقبة كفاءة الأنظمة.\n• أعمال المقاولات والتنفيذ الفني.\n\nلأي استفسار محدد حول موقعك أو طلب معاينة، اضغط «أكمل عبر واتساب» (0592351040).',
     designLandscapeDiff:
       'الفرق ببساطة: «لاندسكيب» يركّز على العناصر الخضراء والنباتات المناسبة لمناخ الرياض وشبكات الري والإضاءة الطبيعية، بينما «هاردسكيب» يركّز على العناصر الصلبة مثل الممرات الحجرية والبازلتية والجلسات المدمجة والدرج. كما تشمل «منتجاتنا» المطابخ والمسابح والحدائق والنوافير (وجميع صور المعرض تصوّرات ثلاثية الأبعاد توضيحية).',
     designMaintainable:
@@ -206,13 +206,13 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     designCategories:
       'تضم «منتجاتنا» ثماني فئات رئيسية:\n• تصميم داخلي\n• تصميم خارجي وواجهات\n• لاندسكيب\n• هاردسكيب\n• مطابخ\n• مسابح\n• حدائق\n• نوافير\n\n(تنبيه شفافية: الصور داخل قسم «منتجاتنا» تصوّرات ثلاثية الأبعاد توضيحية تعكس الأسلوب والقدرات، وليست مشاريع منفذة موثقة.)',
     designDefault:
-      'تركّز فلو ديزاين على:\n• التصميم الداخلي والتنفيذ المتكامل.\n• التصميم الخارجي والواجهات المعمارية.\n• اللاندسكيب والهاردسكيب.\n• الاستشارات الهندسية والإشراف والمقاولات.\n• المطابخ والمسابح والحدائق والنوافير.\n\nلتحديد الأنسب لمشروعك في الرياض، اضغط «أكمل عبر واتساب» (0568514702).',
+      'تركّز فلو ديزاين على:\n• التصميم الداخلي والتنفيذ المتكامل.\n• التصميم الخارجي والواجهات المعمارية.\n• اللاندسكيب والهاردسكيب.\n• الاستشارات الهندسية والإشراف والمقاولات.\n• المطابخ والمسابح والحدائق والنوافير.\n\nلتحديد الأنسب لمشروعك في الرياض، اضغط «أكمل عبر واتساب» (0592351040).',
   },
   en: {
     techPricing:
-      'Accurate pricing, lead times, or spare-part availability require a technical site inspection or review of the system specifications and serial number, so we do not state estimated prices or timelines before inspection. You can send your request summary and Riyadh district via WhatsApp (0568514702).',
+      'Accurate pricing, lead times, or spare-part availability require a technical site inspection or review of the system specifications and serial number, so we do not state estimated prices or timelines before inspection. You can send your request summary and Riyadh district via WhatsApp (0592351040).',
     designPricing:
-      'Pricing and design/execution duration depend on actual area, project scope, and selected materials after inspection. We do not estimate figures before reviewing the project. You can share your details via WhatsApp (0568514702).',
+      'Pricing and design/execution duration depend on actual area, project scope, and selected materials after inspection. We do not estimate figures before reviewing the project. You can share your details via WhatsApp (0592351040).',
     techSectors:
       'Flow Tech serves projects across Riyadh in five sectors: Residential (villas & compounds), Commercial (showrooms & plazas), Offices & corporate HQs, Hospitality & restaurants, and Public/private facilities. Message us with your district and site type to confirm coverage.',
     techWork:
@@ -224,7 +224,7 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     techParts:
       'Flow Tech handles original and rare spare parts supply after reviewing the serial number and specifications through approved suppliers or recommending an engineered alternative. Listings are not a prior guarantee of availability before formal verification.',
     techDefault:
-      'Flow Tech core services in Riyadh include:\n• Facility management & scheduled building operations.\n• Preventive & emergency maintenance (HVAC, electrical, plumbing, mechanical).\n• Original & rare spare parts supply after technical verification.\n• Smart operations & energy efficiency monitoring.\n• Technical contracting & site readiness.\n\nFor site-specific inquiries, tap Continue on WhatsApp (0568514702).',
+      'Flow Tech core services in Riyadh include:\n• Facility management & scheduled building operations.\n• Preventive & emergency maintenance (HVAC, electrical, plumbing, mechanical).\n• Original & rare spare parts supply after technical verification.\n• Smart operations & energy efficiency monitoring.\n• Technical contracting & site readiness.\n\nFor site-specific inquiries, tap Continue on WhatsApp (0592351040).',
     designLandscapeDiff:
       'Simply put: Landscape focuses on greenery, Riyadh climate-adapted plants, irrigation, and outdoor lighting, while Hardscape focuses on built elements like stone and basalt pathways, built-in seating, and steps. Our Products also cover kitchens, pools, gardens, and fountains (all gallery images are illustrative 3D renders).',
     designMaintainable:
@@ -234,13 +234,13 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     designCategories:
       'Our Products include eight categories:\n• Interior Design\n• Exterior & Facades\n• Landscape\n• Hardscape\n• Kitchens\n• Pools\n• Gardens\n• Fountains\n\n(Transparency note: All gallery images are illustrative 3D renders reflecting style and capabilities, not documented completed projects.)',
     designDefault:
-      'Flow Design focuses on:\n• Integrated interior design & execution.\n• Exterior design & architectural facades.\n• Landscape & hardscape.\n• Design consulting, supervision & contracting.\n• Kitchens, pools, gardens & fountains.\n\nShare your space and preferred style on WhatsApp (0568514702).',
+      'Flow Design focuses on:\n• Integrated interior design & execution.\n• Exterior design & architectural facades.\n• Landscape & hardscape.\n• Design consulting, supervision & contracting.\n• Kitchens, pools, gardens & fountains.\n\nShare your space and preferred style on WhatsApp (0592351040).',
   },
   hi: {
     techPricing:
-      'सटीक कीमत, अवधि या स्पेयर पार्ट उपलब्धता के लिए साइट के तकनीकी निरीक्षण या सिस्टम के सीरियल नंबर की समीक्षा ज़रूरी है, इसलिए जांच से पहले हम कोई अनुमानित कीमत या समय नहीं बताते। कृपया अपना विवरण और रियाद का क्षेत्र WhatsApp (0568514702) पर भेजें।',
+      'सटीक कीमत, अवधि या स्पेयर पार्ट उपलब्धता के लिए साइट के तकनीकी निरीक्षण या सिस्टम के सीरियल नंबर की समीक्षा ज़रूरी है, इसलिए जांच से पहले हम कोई अनुमानित कीमत या समय नहीं बताते। कृपया अपना विवरण और रियाद का क्षेत्र WhatsApp (0592351040) पर भेजें।',
     designPricing:
-      'डिज़ाइन और निष्पादन की कीमत तथा समय वास्तविक क्षेत्रफल, कार्य के दायरे और चुनी गई सामग्री पर निर्भर करता है। परियोजना की समीक्षा से पहले हम अनुमानित आँकड़े नहीं देते। कृपया विवरण WhatsApp (0568514702) पर भेजें।',
+      'डिज़ाइन और निष्पादन की कीमत तथा समय वास्तविक क्षेत्रफल, कार्य के दायरे और चुनी गई सामग्री पर निर्भर करता है। परियोजना की समीक्षा से पहले हम अनुमानित आँकड़े नहीं देते। कृपया विवरण WhatsApp (0592351040) पर भेजें।',
     techSectors:
       'फ़्लो टेक रियाद में इन पाँच क्षेत्रों में सेवा देता है: आवासीय (विला और कॉम्प्लेक्स), वाणिज्यिक (शोरूम और प्लाज़ा), कार्यालय और कॉर्पोरेट मुख्यालय, हॉस्पिटैलिटी और रेस्तरां, तथा सार्वजनिक और निजी सुविधाएँ।',
     techWork:
@@ -252,7 +252,7 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     techParts:
       'फ़्लो टेक सीरियल नंबर और स्पेसिफिकेशन जांचने के बाद स्वीकृत सप्लायरों के माध्यम से मूल और दुर्लभ स्पेयर पार्ट्स की आपूर्ति करता है। औपचारिक पुष्टि से पहले किसी भी पार्ट की उपलब्धता की पूर्व गारंटी नहीं दी जाती।',
     techDefault:
-      'रियाद में फ़्लो टेक की मुख्य सेवाएँ:\n• सुविधा प्रबंधन और नियमित भवन संचालन।\n• HVAC, इलेक्ट्रिकल, प्लंबिंग और मैकेनिकल सिस्टम का निवारक और आपातकालीन रखरखाव।\n• मूल और दुर्लभ स्पेयर पार्ट्स की आपूर्ति।\n• स्मार्ट ऑपरेशन और ऊर्जा दक्षता निगरानी।\n• तकनीकी कॉन्ट्रैक्टिंग।\n\nWhatsApp (0568514702) पर संपर्क करें।',
+      'रियाद में फ़्लो टेक की मुख्य सेवाएँ:\n• सुविधा प्रबंधन और नियमित भवन संचालन।\n• HVAC, इलेक्ट्रिकल, प्लंबिंग और मैकेनिकल सिस्टम का निवारक और आपातकालीन रखरखाव।\n• मूल और दुर्लभ स्पेयर पार्ट्स की आपूर्ति।\n• स्मार्ट ऑपरेशन और ऊर्जा दक्षता निगरानी।\n• तकनीकी कॉन्ट्रैक्टिंग।\n\nWhatsApp (0592351040) पर संपर्क करें।',
     designLandscapeDiff:
       'आसान शब्दों में: लैंडस्केप हरियाली, रियाद की जलवायु के अनुकूल पौधों, सिंचाई और बाहरी लाइटिंग पर केंद्रित है, जबकि हार्डस्केप पत्थर व बेसाल्ट रास्तों, बिल्ट-इन सीटिंग और सीढ़ियों जैसे ठोस तत्वों पर। हमारे उत्पादों में किचन, पूल, गार्डन और फ़ाउंटेन भी शामिल हैं (गैलरी की सभी तस्वीरें केवल उदाहरणात्मक 3D रेंडर हैं)।',
     designMaintainable:
@@ -262,13 +262,13 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     designCategories:
       'हमारे उत्पादों में आठ श्रेणियाँ शामिल हैं:\n• इंटीरियर डिज़ाइन\n• एक्सटीरियर और फ़साड\n• लैंडस्केप\n• हार्डस्केप\n• किचन\n• पूल\n• गार्डन\n• फ़ाउंटेन\n\n(पारदर्शिता नोट: गैलरी की सभी तस्वीरें उदाहरणात्मक 3D रेंडर हैं, प्रलेखित पूर्ण परियोजनाएँ नहीं।)',
     designDefault:
-      'फ़्लो डिज़ाइन की मुख्य सेवाएँ:\n• इंटीरियर डिज़ाइन और निष्पादन।\n• बाहरी डिज़ाइन और वास्तु फ़साड।\n• लैंडस्केप और हार्डस्केप।\n• डिज़ाइन परामर्श और कॉन्ट्रैक्टिंग।\n• किचन, पूल, गार्डन और फ़ाउंटेन।\n\nWhatsApp (0568514702) पर संपर्क करें।',
+      'फ़्लो डिज़ाइन की मुख्य सेवाएँ:\n• इंटीरियर डिज़ाइन और निष्पादन।\n• बाहरी डिज़ाइन और वास्तु फ़साड।\n• लैंडस्केप और हार्डस्केप।\n• डिज़ाइन परामर्श और कॉन्ट्रैक्टिंग।\n• किचन, पूल, गार्डन और फ़ाउंटेन।\n\nWhatsApp (0592351040) पर संपर्क करें।',
   },
   ur: {
     techPricing:
-      'درست قیمت، مدت یا پُرزوں کی دستیابی کے لیے سائٹ کا تکنیکی معائنہ یا سسٹم کے سیریل نمبر کا جائزہ ضروری ہے، اس لیے معائنے سے پہلے ہم اندازاً قیمت یا وقت نہیں بتاتے۔ براہِ کرم اپنی درخواست کا خلاصہ اور ریاض کا علاقہ WhatsApp (0568514702) پر بھیجیں۔',
+      'درست قیمت، مدت یا پُرزوں کی دستیابی کے لیے سائٹ کا تکنیکی معائنہ یا سسٹم کے سیریل نمبر کا جائزہ ضروری ہے، اس لیے معائنے سے پہلے ہم اندازاً قیمت یا وقت نہیں بتاتے۔ براہِ کرم اپنی درخواست کا خلاصہ اور ریاض کا علاقہ WhatsApp (0592351040) پر بھیجیں۔',
     designPricing:
-      'ڈیزائن اور تکمیل کی قیمت اور مدت حقیقی رقبے، کام کے دائرے اور منتخب مواد پر منحصر ہوتی ہے۔ منصوبے کا جائزہ لیے بغیر ہم کوئی اندازہ نہیں دیتے۔ تفصیلات WhatsApp (0568514702) پر شیئر کریں۔',
+      'ڈیزائن اور تکمیل کی قیمت اور مدت حقیقی رقبے، کام کے دائرے اور منتخب مواد پر منحصر ہوتی ہے۔ منصوبے کا جائزہ لیے بغیر ہم کوئی اندازہ نہیں دیتے۔ تفصیلات WhatsApp (0592351040) پر شیئر کریں۔',
     techSectors:
       'فلو ٹیک ریاض میں پانچ شعبوں میں خدمات فراہم کرتا ہے: رہائشی (ولاز اور کمپاؤنڈز)، تجارتی (شورومز اور پلازے)، دفاتر اور کارپوریٹ ہیڈکوارٹر، ہاسپٹلٹی اور ریسٹورنٹ، اور سرکاری/نجی سہولیات۔',
     techWork:
@@ -280,7 +280,7 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     techParts:
       'فلو ٹیک سیریل نمبر اور تصریحات کا جائزہ لینے کے بعد منظور شدہ سپلائرز کے ذریعے اصل اور نایاب اسپیئر پارٹس فراہم کرتا ہے۔ باضابطہ تصدیق سے پہلے دستیابی کی پیشگی ضمانت نہیں دی جاتی۔',
     techDefault:
-      'ریاض میں فلو ٹیک کی بنیادی خدمات:\n• سہولیات کا انتظام اور باقاعدہ عمارتی آپریشنز۔\n• HVAC، بجلی، پلمبنگ اور مکینیکل سسٹمز کی حفاظتی و ہنگامی مینٹیننس۔\n• اصل اور نایاب اسپیئر پارٹس کی فراہمی۔\n• اسمارٹ آپریشنز اور توانائی کی بچت کی نگرانی۔\n• تکنیکی کنٹریکٹنگ۔\n\nWhatsApp (0568514702) پر رابطہ کریں۔',
+      'ریاض میں فلو ٹیک کی بنیادی خدمات:\n• سہولیات کا انتظام اور باقاعدہ عمارتی آپریشنز۔\n• HVAC، بجلی، پلمبنگ اور مکینیکل سسٹمز کی حفاظتی و ہنگامی مینٹیننس۔\n• اصل اور نایاب اسپیئر پارٹس کی فراہمی۔\n• اسمارٹ آپریشنز اور توانائی کی بچت کی نگرانی۔\n• تکنیکی کنٹریکٹنگ۔\n\nWhatsApp (0592351040) پر رابطہ کریں۔',
     designLandscapeDiff:
       'سادہ لفظوں میں: لینڈ اسکیپ سبزے، ریاض کی آب و ہوا کے مطابق پودوں، آبپاشی اور بیرونی لائٹنگ پر مرکوز ہے، جبکہ ہارڈ اسکیپ پتھر و بیسالٹ راستوں، بلٹ اِن بیٹھک اور سیڑھیوں جیسے پختہ عناصر پر۔ ہماری مصنوعات میں کچن، پول، باغات اور فوارے بھی شامل ہیں (گیلری کی تمام تصاویر صرف وضاحتی 3D رینڈرز ہیں)۔',
     designMaintainable:
@@ -290,13 +290,13 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     designCategories:
       'ہماری مصنوعات میں آٹھ زمرے شامل ہیں:\n• انٹیریئر ڈیزائن\n• ایکسٹیریئر اور فیساد\n• لینڈ اسکیپ\n• ہارڈ اسکیپ\n• کچن\n• سوئمنگ پول\n• باغات\n• فوارے\n\n(شفافیت نوٹ: گیلری کی تمام تصاویر وضاحتی 3D رینڈرز ہیں، دستاویزی مکمل منصوبے نہیں۔)',
     designDefault:
-      'فلو ڈیزائن کی بنیادی خدمات:\n• انٹیریئر ڈیزائن اور تکمیل۔\n• بیرونی ڈیزائن اور آرکیٹیکچرل فیساد۔\n• لینڈ اسکیپ اور ہارڈ اسکیپ۔\n• ڈیزائن کنسلٹنگ اور کنٹریکٹنگ۔\n• کچن، پول، باغات اور فوارے۔\n\nWhatsApp (0568514702) پر رابطہ کریں۔',
+      'فلو ڈیزائن کی بنیادی خدمات:\n• انٹیریئر ڈیزائن اور تکمیل۔\n• بیرونی ڈیزائن اور آرکیٹیکچرل فیساد۔\n• لینڈ اسکیپ اور ہارڈ اسکیپ۔\n• ڈیزائن کنسلٹنگ اور کنٹریکٹنگ۔\n• کچن، پول، باغات اور فوارے۔\n\nWhatsApp (0592351040) پر رابطہ کریں۔',
   },
   fr: {
     techPricing:
-      'Un tarif précis, un délai ou la disponibilité d’une pièce nécessitent une inspection technique sur site ou la vérification du numéro de série. Nous ne communiquons donc aucune estimation avant examen. Envoyez votre demande et votre quartier à Riyad sur WhatsApp (0568514702).',
+      'Un tarif précis, un délai ou la disponibilité d’une pièce nécessitent une inspection technique sur site ou la vérification du numéro de série. Nous ne communiquons donc aucune estimation avant examen. Envoyez votre demande et votre quartier à Riyad sur WhatsApp (0592351040).',
     designPricing:
-      'Le tarif et la durée dépendent de la surface réelle, de la portée du projet et des matériaux choisis après visite. Nous ne donnons pas d’estimation chiffrée préalable. Envoyez vos détails via WhatsApp (0568514702).',
+      'Le tarif et la durée dépendent de la surface réelle, de la portée du projet et des matériaux choisis après visite. Nous ne donnons pas d’estimation chiffrée préalable. Envoyez vos détails via WhatsApp (0592351040).',
     techSectors:
       'Flow Tech intervient à Riyad dans cinq secteurs : Résidentiel (villas et résidences), Commercial (showrooms et plazas), Bureaux et sièges sociaux, Hôtellerie et restauration, et Installations publiques ou privées.',
     techWork:
@@ -308,7 +308,7 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     techParts:
       'Flow Tech assure la fourniture de pièces d’origine et de pièces rares après vérification du numéro de série via des fournisseurs agréés. Toute présentation sur le site ne constitue pas une garantie préalable de stock.',
     techDefault:
-      'Services principaux de Flow Tech à Riyad :\n• Gestion des installations et exploitation planifiée.\n• Maintenance préventive et d’urgence (CVC, électricité, plomberie, mécanique).\n• Fourniture de pièces d’origine et rares.\n• Exploitation intelligente et efficacité énergétique.\n• Travaux techniques et contractualisation.\n\nPour poursuivre : WhatsApp (0568514702).',
+      'Services principaux de Flow Tech à Riyad :\n• Gestion des installations et exploitation planifiée.\n• Maintenance préventive et d’urgence (CVC, électricité, plomberie, mécanique).\n• Fourniture de pièces d’origine et rares.\n• Exploitation intelligente et efficacité énergétique.\n• Travaux techniques et contractualisation.\n\nPour poursuivre : WhatsApp (0592351040).',
     designLandscapeDiff:
       'En bref : l’aménagement paysager (Landscape) couvre le végétal adapté au climat de Riyad, l’irrigation et l’éclairage extérieur, tandis que le Hardscape concerne les éléments minéraux (allées en pierre et basalte, assises intégrées, marches). Nos produits incluent aussi cuisines, piscines, jardins et fontaines (toutes les images sont des rendus 3D illustratifs).',
     designMaintainable:
@@ -318,13 +318,13 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     designCategories:
       'Nos produits comprennent huit catégories :\n• Design d’intérieur\n• Extérieur et façades\n• Paysage (Landscape)\n• Hardscape\n• Cuisines\n• Piscines\n• Jardins\n• Fontaines\n\n(Note de transparence : les visuels sont des rendus 3D illustratifs et non des projets réalisés documentés.)',
     designDefault:
-      'Flow Design se concentre sur :\n• Design d’intérieur et exécution intégrée.\n• Design extérieur et façades architecturales.\n• Landscape et hardscape.\n• Conseil, supervision et travaux.\n• Cuisines, piscines, jardins et fontaines.\n\nContinuez sur WhatsApp (0568514702).',
+      'Flow Design se concentre sur :\n• Design d’intérieur et exécution intégrée.\n• Design extérieur et façades architecturales.\n• Landscape et hardscape.\n• Conseil, supervision et travaux.\n• Cuisines, piscines, jardins et fontaines.\n\nContinuez sur WhatsApp (0592351040).',
   },
   es: {
     techPricing:
-      'Un precio exacto, plazo o disponibilidad de repuestos requiere inspección técnica en sitio o revisión del número de serie, por lo que no ofrecemos estimaciones previas. Envía tu solicitud y barrio en Riad por WhatsApp (0568514702).',
+      'Un precio exacto, plazo o disponibilidad de repuestos requiere inspección técnica en sitio o revisión del número de serie, por lo que no ofrecemos estimaciones previas. Envía tu solicitud y barrio en Riad por WhatsApp (0592351040).',
     designPricing:
-      'El presupuesto y la duración dependen del área real, el alcance y los materiales seleccionados tras la visita. No estimamos cifras antes de revisar el proyecto. Comparte los detalles por WhatsApp (0568514702).',
+      'El presupuesto y la duración dependen del área real, el alcance y los materiales seleccionados tras la visita. No estimamos cifras antes de revisar el proyecto. Comparte los detalles por WhatsApp (0592351040).',
     techSectors:
       'Flow Tech atiende proyectos en Riad en cinco sectores: Residencial (villas y complejos), Comercial (salas de exposición y plazas), Oficinas y sedes corporativas, Hospitalidad y restaurantes, e Instalaciones públicas y privadas.',
     techWork:
@@ -336,7 +336,7 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     techParts:
       'Flow Tech gestiona el suministro de repuestos originales y piezas raras tras verificar el número de serie mediante proveedores aprobados. La mención en la web no garantiza stock previo.',
     techDefault:
-      'Servicios principales de Flow Tech en Riad:\n• Gestión de instalaciones y operación programada.\n• Mantenimiento preventivo y de emergencia (HVAC, electricidad, fontanería, mecánica).\n• Suministro de repuestos originales y piezas raras.\n• Operación inteligente y eficiencia energética.\n• Contratación técnica.\n\nContinúa por WhatsApp (0568514702).',
+      'Servicios principales de Flow Tech en Riad:\n• Gestión de instalaciones y operación programada.\n• Mantenimiento preventivo y de emergencia (HVAC, electricidad, fontanería, mecánica).\n• Suministro de repuestos originales y piezas raras.\n• Operación inteligente y eficiencia energética.\n• Contratación técnica.\n\nContinúa por WhatsApp (0592351040).',
     designLandscapeDiff:
       'De forma simple: Landscape se enfoca en vegetación adaptada al clima de Riad, riego e iluminación exterior; Hardscape en elementos sólidos como caminos de piedra y basalto, asientos integrados y escalones. También diseñamos cocinas, piscinas, jardines y fuentes (todas las imágenes son renders 3D ilustrativos).',
     designMaintainable:
@@ -346,13 +346,13 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     designCategories:
       'Nuestros productos abarcan ocho categorías:\n• Diseño interior\n• Exterior y fachadas\n• Landscape\n• Hardscape\n• Cocinas\n• Piscinas\n• Jardines\n• Fuentes\n\n(Nota de transparencia: las imágenes son renders 3D ilustrativos, no proyectos ejecutados documentados.)',
     designDefault:
-      'Flow Design ofrece:\n• Diseño interior y ejecución integral.\n• Diseño exterior y fachadas arquitectónicas.\n• Landscape y hardscape.\n• Consultoría y contratación.\n• Cocinas, piscinas, jardines y fuentes.\n\nEscríbenos por WhatsApp (0568514702).',
+      'Flow Design ofrece:\n• Diseño interior y ejecución integral.\n• Diseño exterior y fachadas arquitectónicas.\n• Landscape y hardscape.\n• Consultoría y contratación.\n• Cocinas, piscinas, jardines y fuentes.\n\nEscríbenos por WhatsApp (0592351040).',
   },
   it: {
     techPricing:
-      'Un preventivo accurato, i tempi o la disponibilità dei ricambi richiedono un sopralluogo tecnico o la verifica del numero di serie, quindi non forniamo stime anticipate. Invia la richiesta e il quartiere di Riad su WhatsApp (0568514702).',
+      'Un preventivo accurato, i tempi o la disponibilità dei ricambi richiedono un sopralluogo tecnico o la verifica del numero di serie, quindi non forniamo stime anticipate. Invia la richiesta e il quartiere di Riad su WhatsApp (0592351040).',
     designPricing:
-      'Prezzi e durata dipendono dalla superficie reale, dall’ambito del lavoro e dai materiali scelti dopo il sopralluogo. Non indichiamo cifre prima della valutazione. Condividi i dettagli su WhatsApp (0568514702).',
+      'Prezzi e durata dipendono dalla superficie reale, dall’ambito del lavoro e dai materiali scelti dopo il sopralluogo. Non indichiamo cifre prima della valutazione. Condividi i dettagli su WhatsApp (0592351040).',
     techSectors:
       'Flow Tech opera a Riad in cinque settori: Residenziale (ville e complessi), Commerciale (showroom e piazze), Uffici e sedi aziendali, Ospitalità e ristorazione, e Strutture pubbliche e private.',
     techWork:
@@ -364,7 +364,7 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     techParts:
       'Flow Tech fornisce ricambi originali e pezzi rari dopo la verifica del numero di serie tramite fornitori approvati. La presenza sul sito non costituisce garanzia preventiva di disponibilità.',
     techDefault:
-      'Servizi principali di Flow Tech a Riad:\n• Gestione strutture e conduzione programmata.\n• Manutenzione preventiva e di emergenza (HVAC, impianti elettrici, idraulica, meccanica).\n• Fornitura di ricambi originali e rari.\n• Gestione intelligente ed efficienza energetica.\n• Appalti tecnici.\n\nProsegui su WhatsApp (0568514702).',
+      'Servizi principali di Flow Tech a Riad:\n• Gestione strutture e conduzione programmata.\n• Manutenzione preventiva e di emergenza (HVAC, impianti elettrici, idraulica, meccanica).\n• Fornitura di ricambi originali e rari.\n• Gestione intelligente ed efficienza energetica.\n• Appalti tecnici.\n\nProsegui su WhatsApp (0592351040).',
     designLandscapeDiff:
       'In sintesi: Landscape riguarda verde, piante adatte al clima di Riad, irrigazione e illuminazione esterna; Hardscape riguarda elementi costruttivi come percorsi in pietra e basalto, sedute integrate e gradini. Includiamo anche cucine, piscine, giardini e fontane (tutte le immagini sono render 3D illustrativi).',
     designMaintainable:
@@ -374,7 +374,7 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
     designCategories:
       'I nostri prodotti comprendono otto categorie:\n• Design d’interni\n• Esterni e facciate\n• Landscape\n• Hardscape\n• Cucine\n• Piscine\n• Giardini\n• Fontane\n\n(Nota di trasparenza: le immagini sono render 3D illustrativi, non progetti eseguiti documentati.)',
     designDefault:
-      'Flow Design si occupa di:\n• Design d’interni ed esecuzione integrata.\n• Design esterno e facciate architettoniche.\n• Landscape e hardscape.\n• Consulenza e appalti.\n• Cucine, piscine, giardini e fontane.\n\nScrivici su WhatsApp (0568514702).',
+      'Flow Design si occupa di:\n• Design d’interni ed esecuzione integrata.\n• Design esterno e facciate architettoniche.\n• Landscape e hardscape.\n• Consulenza e appalti.\n• Cucine, piscine, giardini e fontane.\n\nScrivici su WhatsApp (0592351040).',
   },
 };
 

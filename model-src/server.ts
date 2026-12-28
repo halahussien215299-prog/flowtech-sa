@@ -101,7 +101,7 @@ app.post('/api/assistant', async (req: Request, res: Response) => {
     res.status(429).json({
       ok: false,
       code: 'RATE_LIMITED',
-      error: 'Temporary question limit reached. Please continue on WhatsApp 0568514702.',
+      error: 'Temporary question limit reached. Please continue on WhatsApp 0592351040.',
     });
     return;
   }
@@ -153,7 +153,7 @@ app.post('/api/assistant', async (req: Request, res: Response) => {
       res.status(502).json({
         ok: false,
         code: 'EMPTY_RESPONSE',
-        error: 'Incomplete assistant reply; continue via WhatsApp 0568514702.',
+        error: 'Incomplete assistant reply; continue via WhatsApp 0592351040.',
       });
       return;
     }

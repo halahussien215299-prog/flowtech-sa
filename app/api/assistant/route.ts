@@ -23,7 +23,7 @@ export async function POST(req: Request) { const body: any = await req.json().ca
   const ip = clean((req.headers.get('x-forwarded-for') || 'unknown').split(',')[0], 64);
   const key = `${ip}:${assistant}`; const now = Date.now();
   const recent = (buckets.get(key) ?? []).filter(t => now - t < 600000);
-  if (recent.length >= 20) return res.status(429).json({ ok: false, code: 'RATE_LIMITED', error: 'Temporary question limit reached. Please continue on WhatsApp 0568514702.' });
+  if (recent.length >= 20) return res.status(429).json({ ok: false, code: 'RATE_LIMITED', error: 'Temporary question limit reached. Please continue on WhatsApp 0592351040.' });
   recent.push(now); buckets.set(key, recent);
   const apiKey = process.env.GEMINI_API_KEY?.trim();
   if (!apiKey || apiKey === 'MY_GEMINI_API_KEY') return res.status(503).json({ ok: false, code: 'MISSING_KEY', error: 'Live assistant unavailable; showing verified FAQ guidance.' });

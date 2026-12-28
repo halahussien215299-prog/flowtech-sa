@@ -2,7 +2,7 @@ import type { SiteDictionary } from '../types';
 
 export const dictionary: SiteDictionary = {
   meta: {
-    siteName: 'Flow | Flow Tech y Flow Design',
+    siteName: "Flow Holding | فلو القابضة",
     city: 'Riad',
     country: 'Arabia Saudita',
     skipToContent: 'Ir al contenido principal',
@@ -11,19 +11,19 @@ export const dictionary: SiteDictionary = {
   },
   routes: {
     gateway: {
-      title: 'Flow — Portal de Flow Tech y Flow Design en Riad',
+      title: "Flow Holding — Flow Tech y Flow Design en Riad",
       description:
-        'Elige tu camino en Riad: Flow Tech para mantenimiento, operación, contratos y repuestos, o Flow Design para interiores, fachadas y exteriores.',
+        "Flow Holding (فلو القابضة) es la empresa matriz de Flow Tech y Flow Design en Riad: Flow Tech para operación, mantenimiento, contratación y suministro de repuestos, y Flow Design para diseño y ejecución de interiores, fachadas, cocinas, piscinas y paisajismo.",
       ogImageAlt: 'Arquitectura contemporánea en Riad que representa a Flow Tech y Flow Design',
     },
     tech: {
-      title: 'Flow Tech — Mantenimiento, operación y repuestos en Riad',
+      title: "Flow Tech — Mantenimiento, operación y repuestos en Riad · una empresa de Flow Holding",
       description:
         'Flow Tech en Riad: gestión de instalaciones, mantenimiento preventivo y urgente, operación inteligente, obra técnica y repuestos difíciles de conseguir.',
       ogImageAlt: 'Flow Tech mantenimiento, operación y obras en Riad',
     },
     design: {
-      title: 'Flow Design — Interiores, fachadas, cocinas y piscinas en Riad',
+      title: "Flow Design — Interiores, fachadas, cocinas y piscinas en Riad · una empresa de Flow Holding",
       description:
         'Flow Design en Riad: diseño interior y exterior, fachadas, paisajismo, hardscape, cocinas, piscinas, jardines y fuentes pensados para mantenerse.',
       ogImageAlt: 'Flow Design interiores, fachadas y exteriores en Riad',
@@ -42,7 +42,7 @@ export const dictionary: SiteDictionary = {
     },
   },
   header: {
-    brandGateway: 'Flow',
+    brandGateway: "Flow Holding",
     brandTech: 'Flow Tech',
     brandDesign: 'Flow Design',
     navAriaLabel: 'Navegación principal',
@@ -50,8 +50,8 @@ export const dictionary: SiteDictionary = {
     openMenuAria: 'Abrir menú',
     closeMenuAria: 'Cerrar menú',
     gatewayPortalLink: 'Portal de ambas empresas',
-    sisterToDesign: 'Flow Design',
-    sisterToTech: 'Flow Tech',
+    sisterToDesign: "Flow Design — una empresa de Flow Holding",
+    sisterToTech: "Flow Tech — una empresa de Flow Holding",
     techNav: { services: 'Servicios', workflow: 'Proceso', portfolio: 'Trabajos previos', sectors: 'Sectores', assistant: 'Ing. Ahmed' },
     designNav: { products: 'Productos', services: 'Servicios', tree: 'Árbol', insights: 'Análisis', assistant: 'Asesor' },
     gatewayNav: { tech: 'Flow Tech', design: 'Flow Design', privacy: 'Privacidad' },
@@ -62,15 +62,15 @@ export const dictionary: SiteDictionary = {
     gatewayCtaWhatsapp: 'Hola Flow Riad, deseo información sobre Flow Tech y Flow Design.',
   },
   gateway: {
-    eyebrow: 'Riad · Dos empresas independientes bajo un solo ecosistema',
-    heading: 'Elige el camino adecuado para tu proyecto hoy',
-    subtitle: 'En Riad, Flow Tech y Flow Design se complementan en un mismo árbol de crecimiento: diseñamos espacios duraderos y fáciles de mantener, y preservamos edificios mediante operación y repuestos.',
+    eyebrow: "Riad · Empresas de Flow Holding",
+    heading: "Dos empresas bajo Flow Holding.",
+    subtitle: "Flow Holding es la empresa matriz de Flow Tech y Flow Design. Elige la empresa adecuada: operación, mantenimiento y contratación, o diseño, ejecución, fachadas y espacios exteriores.",
     techSlogan: 'Flow Tech — mantenimiento duradero, tranquilidad total',
-    techDesc: 'Gestión de instalaciones, mantenimiento preventivo y urgente, operación inteligente, obras y repuestos raros — con trabajos previos y «Pregunta a Ing. Ahmed».',
+    techDesc: "Gestión de instalaciones, mantenimiento preventivo y urgente, operación inteligente, obras y repuestos raros — con trabajos previos y «Pregunta a Ing. Ahmed». Una empresa de flow holding. Una empresa de flow holding.",
     techMeta: 'Mantenimiento · Obras · Repuestos · Trabajos previos · Ing. Ahmed',
     techEnter: 'Entrar a Flow Tech',
     designSlogan: 'Flow Design — diseñado para vivir, hecho para mantenerse',
-    designDesc: 'Interiores, fachadas, paisajismo, hardscape, cocinas, piscinas, jardines y fuentes — con galerías 3D ilustrativas y asesor de diseño.',
+    designDesc: "Interiores, fachadas, paisajismo, hardscape, cocinas, piscinas, jardines y fuentes — con galerías 3D ilustrativas y asesor de diseño. Una empresa de flow holding. Una empresa de flow holding.",
     designMeta: 'Productos (8 categorías) · Árbol · Diseño mantenible · Asesor',
     designEnter: 'Entrar a Flow Design',
   },
@@ -78,10 +78,10 @@ export const dictionary: SiteDictionary = {
     locationLine: 'Riad — atendemos proyectos en Riad; escríbenos para confirmar tu zona',
     emergencyNote: 'Solicitudes urgentes por WhatsApp',
     floatingCtaLabel: 'Escribir por WhatsApp',
-    floatingCtaAria: 'Solicitar mantenimiento por WhatsApp al 0568514702',
+    floatingCtaAria: 'Solicitar mantenimiento por WhatsApp al 0592351040',
     floatingCtaWhatsapp: 'Hola Flow Tech, necesito un servicio de mantenimiento en Riad.',
     floatingDesignCtaLabel: 'Solicitar diseño por WhatsApp',
-    floatingDesignCtaAria: 'Solicitar diseño y ejecución a Flow Design por WhatsApp al 0568514702',
+    floatingDesignCtaAria: 'Solicitar diseño y ejecución a Flow Design por WhatsApp al 0592351040',
     floatingDesignCtaWhatsapp:
       'Hola equipo Flow Design en Riad, deseo solicitar un servicio de diseño y ejecución.',
     defaultWhatsappMessage: 'Hola equipo Flow en Riad, deseo información sobre Flow Tech y Flow Design.',
@@ -275,7 +275,7 @@ export const dictionary: SiteDictionary = {
       { id: 'social', label: 'Redes' },
     ],
     nodes: [
-      { id: 'flow-root', title: 'Flow', subtitle: 'Diseñado para vivir, mantenido para durar', categoryLabel: 'Núcleo central', description: 'Ecosistema en Riad que une diseño inteligente y operación a largo plazo.', highlights: ['Diseño mantenible + cuidado del valor', 'WhatsApp único 0568514702', 'Menos interrupciones futuras'], keywords: ['Flow', 'Riad'], ctaLabel: 'Contactar a Flow', whatsappMessage: 'Hola, deseo conocer Flow Tech y Flow Design en Riad.' },
+      { id: 'flow-root', title: 'Flow', subtitle: 'Diseñado para vivir, mantenido para durar', categoryLabel: 'Núcleo central', description: 'Ecosistema en Riad que une diseño inteligente y operación a largo plazo.', highlights: ['Diseño mantenible + cuidado del valor', 'WhatsApp único 0592351040', 'Menos interrupciones futuras'], keywords: ['Flow', 'Riad'], ctaLabel: 'Contactar a Flow', whatsappMessage: 'Hola, deseo conocer Flow Tech y Flow Design en Riad.' },
       { id: 'flow-tech', title: 'Flow Tech', subtitle: 'Mantenimiento duradero', categoryLabel: 'Empresa 01', description: 'Gestión de instalaciones, mantenimiento, operación inteligente y repuestos raros.', highlights: ['Equipos especializados', 'Informes claros', 'Suministro verificado'], keywords: ['mantenimiento', 'repuestos'], ctaLabel: 'Solicitar servicio', whatsappMessage: 'Hola Flow Tech, deseo información.' },
       { id: 'flow-design', title: 'Flow Design', subtitle: 'Hecho para mantenerse', categoryLabel: 'Empresa 02', description: 'Interiores, consultoría, obras, fachadas, paisajismo y hardscape.', highlights: ['Materiales para Riad', 'Acceso técnico previsto', 'Supervisión integral'], keywords: ['diseño', 'fachadas'], ctaLabel: 'Agendar consulta', whatsappMessage: 'Hola Flow Design, deseo una consulta.' },
       { id: 'tech-fm', title: 'Facility Management', subtitle: 'Cuidado diario y programado', categoryLabel: 'Servicio · Flow Tech', description: 'Gestión integral de sistemas del edificio.', highlights: ['HVAC, electricidad y plomería', 'Reportes periódicos', 'Supervisión en sitio'], keywords: ['O&M'], ctaLabel: 'Pedir propuesta', whatsappMessage: 'Hola Flow Tech, quiero propuesta O&M.' },
@@ -343,7 +343,7 @@ export const dictionary: SiteDictionary = {
       { id: 'faq-design-maintainable', question: '¿Qué significa «diseño mantenible»?', answer: 'Cada decisión estética se prueba frente al clima de Riad, facilidad de acceso técnico y disponibilidad futura.', relatedCompany: 'Flow Design' },
       { id: 'faq-rare-parts', question: '¿Garantizan disponibilidad previa de repuestos raros?', answer: 'No antes de inspeccionar. Validamos el número de serie y confirmamos oficialmente con proveedores.', relatedCompany: 'Flow Tech' },
       { id: 'faq-riyadh-coverage', question: '¿Cubren mi zona en Riad?', answer: 'Atendemos Riad con equipos programados. Escríbenos por WhatsApp con tu distrito.', relatedCompany: 'Riad' },
-      { id: 'faq-how-to-start', question: '¿Cómo solicito cotización o visita?', answer: 'Escríbenos por WhatsApp al 0568514702 indicando tipo de proyecto y zona.', relatedCompany: 'Contacto directo' },
+      { id: 'faq-how-to-start', question: '¿Cómo solicito cotización o visita?', answer: 'Escríbenos por WhatsApp al 0592351040 indicando tipo de proyecto y zona.', relatedCompany: 'Contacto directo' },
     ],
   },
   closingCta: {
@@ -395,10 +395,10 @@ export const dictionary: SiteDictionary = {
     },
   },
   footer: {
-    brandGateway: 'Flow',
+    brandGateway: "Flow Holding",
     brandTech: 'Flow Tech',
     brandDesign: 'Flow Design',
-    sloganGateway: 'Diseñado para vivir, mantenido para durar',
+    sloganGateway: "Flow Holding — empresa matriz de Flow Tech y Flow Design en Riad.",
     sloganTech: 'Mantenimiento duradero, tranquilidad total',
     sloganDesign: 'Diseñado para vivir, hecho para mantenerse',
     brandBlurb: 'Un ecosistema en Riad que une a Flow Tech y Flow Design.',
@@ -457,7 +457,7 @@ export const dictionary: SiteDictionary = {
         { heading: '3. No vendemos datos', paragraphs: ['No vendemos ni alquilamos información personal.'] },
         { heading: '4. Almacenamiento y asistente', paragraphs: ['Solo se guarda tu idioma preferido en el navegador. Los chats del asistente no se almacenan.'] },
         { heading: '5. Derechos', paragraphs: ['Puedes solicitar acceso, corrección o eliminación de tus datos.'] },
-        { heading: '6. Contacto', paragraphs: ['WhatsApp o teléfono en Riad: 0568514702.'] },
+        { heading: '6. Contacto', paragraphs: ['WhatsApp o teléfono en Riad: 0592351040.'] },
       ],
     },
     disclaimer: {

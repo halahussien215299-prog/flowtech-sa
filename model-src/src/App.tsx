@@ -144,7 +144,8 @@ export default function App() {
         '@graph': [
           {
             '@type': 'Organization',
-            name: dict.meta.siteName,
+            name: 'فلو القابضة',
+        alternateName: ['Flow Holding', dict.meta.siteName],
             description: dict.routes.gateway.description,
             telephone: CONTACT_INFO.phoneIntl,
             areaServed: {
@@ -158,24 +159,14 @@ export default function App() {
               areaServed: dict.meta.city,
               availableLanguage: [...SUPPORTED_LANGS],
             },
-            sameAs: [
-              'https://x.com/flowdesignsd',
-              'https://x.com/flowtechsd',
-              'https://instagram.com/flowtechsd',
-              'https://instagram.com/flowdesignsd',
-              'https://tiktok.com/@flowtechsd',
-              'https://tiktok.com/@flowdesignsd',
-              'https://linkedin.com/company/flowtechsd',
-              'https://linkedin.com/company/flowdesignsd',
-              'https://facebook.com/flowtechsd',
-              'https://facebook.com/flowdesignsd',
-              'https://youtube.com/@flowtechsd',
-              'https://youtube.com/@flowdesignsd',
-            ],
             subOrganization: [
               {
                 '@type': 'Organization',
-                name: dict.footer.brandTech,
+                '@id': 'https://www.flow-sd.com/flow-tech#organization',
+          name: dict.footer.brandTech,
+          url: 'https://www.flow-sd.com/flow-tech',
+          parentOrganization: { '@type': 'Organization', '@id': 'https://www.flow-sd.com/#organization', name: 'فلو القابضة', alternateName: 'Flow Holding', url: 'https://www.flow-sd.com/' },
+          sameAs: ['https://x.com/flowtechsd','https://instagram.com/flowtechsd','https://tiktok.com/@flowtechsd','https://linkedin.com/company/flowtechsd','https://facebook.com/flowtechsd','https://youtube.com/@flowtechsd'],
                 slogan: dict.gateway.techSlogan,
                 description: dict.gateway.techDesc,
                 telephone: CONTACT_INFO.phoneIntl,
@@ -183,7 +174,11 @@ export default function App() {
               },
               {
                 '@type': 'Organization',
-                name: dict.footer.brandDesign,
+                '@id': 'https://www.flow-sd.com/flow-design#organization',
+          name: dict.footer.brandDesign,
+          url: 'https://www.flow-sd.com/flow-design',
+          parentOrganization: { '@type': 'Organization', '@id': 'https://www.flow-sd.com/#organization', name: 'فلو القابضة', alternateName: 'Flow Holding', url: 'https://www.flow-sd.com/' },
+          sameAs: ['https://x.com/flowdesignsd','https://instagram.com/flowdesignsd','https://tiktok.com/@flowdesignsd','https://linkedin.com/company/flowdesignsd','https://facebook.com/flowdesignsd','https://youtube.com/@flowdesignsd'],
                 slogan: dict.gateway.designSlogan,
                 description: dict.gateway.designDesc,
                 telephone: CONTACT_INFO.phoneIntl,

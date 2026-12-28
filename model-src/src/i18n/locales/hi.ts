@@ -2,7 +2,7 @@ import type { SiteDictionary } from '../types';
 
 export const dictionary: SiteDictionary = {
   meta: {
-    siteName: 'Flow | Flow Tech एवं Flow Design',
+    siteName: "Flow Holding | فلو القابضة",
     city: 'रियाद',
     country: 'सऊदी अरब',
     skipToContent: 'सीधे मुख्य सामग्री पर जाएँ',
@@ -11,19 +11,19 @@ export const dictionary: SiteDictionary = {
   },
   routes: {
     gateway: {
-      title: 'Flow — रियाद में Flow Tech और Flow Design का प्रवेश द्वार',
+      title: "Flow Holding — रियाद में Flow Tech और Flow Design",
       description:
-        'रियाद में अपने प्रोजेक्ट के लिए सही राह चुनें: रखरखाव, संचालन, कॉन्ट्रैक्टिंग और स्पेयर पार्ट्स के लिए Flow Tech, या डिज़ाइन, फसाद और आउटडोर स्पेस के लिए Flow Design।',
+        "Flow Holding (فلو القابضة) रियाद में Flow Tech और Flow Design की मूल कंपनी है: Flow Tech सुविधा संचालन, रखरखाव, ठेकेदारी और स्पेयर पार्ट्स के लिए, और Flow Design इंटीरियर, अग्रभाग, रसोई, पूल और लैंडस्केप डिज़ाइन व निर्माण के लिए।",
       ogImageAlt: 'रियाद में Flow Tech और Flow Design का प्रतिनिधित्व करती आधुनिक वास्तुकला',
     },
     tech: {
-      title: 'Flow Tech — रियाद में मेंटेनेंस, संचालन, कॉन्ट्रैक्टिंग और स्पेयर पार्ट्स',
+      title: "Flow Tech — रियाद में मेंटेनेंस, संचालन, कॉन्ट्रैक्टिंग और स्पेयर पार्ट्स · Flow Holding की एक कंपनी",
       description:
         'रियाद में Flow Tech: फैसिलिटी मैनेजमेंट, निवारक व आपातकालीन रखरखाव, स्मार्ट संचालन, तकनीकी कॉन्ट्रैक्टिंग और दुर्लभ स्पेयर पार्ट्स की आपूर्ति।',
       ogImageAlt: 'रियाद में Flow Tech मेंटेनेंस और कॉन्ट्रैक्टिंग सेवाएँ',
     },
     design: {
-      title: 'Flow Design — रियाद में इंटीरियर, फसाद, किचन और पूल डिज़ाइन',
+      title: "Flow Design — रियाद में इंटीरियर, फसाद, किचन और पूल डिज़ाइन · Flow Holding की एक कंपनी",
       description:
         'रियाद में Flow Design: इंटीरियर व एक्सटीरियर डिज़ाइन, लैंडस्केप, हार्डस्केप, किचन, पूल, गार्डन और फव्वारे — रखरखाव के अनुकूल डिज़ाइन के साथ।',
       ogImageAlt: 'रियाद में Flow Design इंटीरियर और फसाद डिज़ाइन',
@@ -42,7 +42,7 @@ export const dictionary: SiteDictionary = {
     },
   },
   header: {
-    brandGateway: 'Flow',
+    brandGateway: "Flow Holding",
     brandTech: 'Flow Tech',
     brandDesign: 'Flow Design',
     navAriaLabel: 'मुख्य नेविगेशन',
@@ -50,8 +50,8 @@ export const dictionary: SiteDictionary = {
     openMenuAria: 'मेनू खोलें',
     closeMenuAria: 'मेनू बंद करें',
     gatewayPortalLink: 'कंपनी गेटवे पोर्टल',
-    sisterToDesign: 'Flow Design',
-    sisterToTech: 'Flow Tech',
+    sisterToDesign: "Flow Design — Flow Holding की एक कंपनी",
+    sisterToTech: "Flow Tech — Flow Holding की एक कंपनी",
     techNav: {
       services: 'सेवाएँ',
       workflow: 'प्रक्रिया',
@@ -78,8 +78,8 @@ export const dictionary: SiteDictionary = {
     gatewayCtaWhatsapp: 'नमस्ते Flow रियाद, मैं Flow Tech और Flow Design की सेवाओं के बारे में जानना चाहता हूँ।',
   },
   gateway: {
-    eyebrow: 'रियाद · एक पारिस्थितिकी तंत्र में दो स्वतंत्र कंपनियाँ',
-    heading: 'आज अपने प्रोजेक्ट के लिए सही मार्ग चुनें',
+    eyebrow: "रियाद · Flow Holding की कंपनियाँ",
+    heading: "Flow Holding के अंतर्गत दो कंपनियाँ।",
     subtitle:
       'रियाद में Flow Tech और Flow Design एक ही ग्रोथ ट्री में मिलकर काम करती हैं: हम ऐसे इंटीरियर, फसाद और हार्डस्केप बनाते हैं जिनकी देखभाल आसान हो, और रखरखाव व स्पेयर पार्ट्स आपूर्ति से भवनों का मूल्य सुरक्षित रखते हैं।',
     techSlogan: 'Flow Tech — टिकाऊ रखरखाव, पूरी निश्चिंतता',
@@ -97,10 +97,10 @@ export const dictionary: SiteDictionary = {
     locationLine: 'रियाद — हम रियाद में परियोजनाओं की सेवा करते हैं; अपने क्षेत्र की पुष्टि हेतु संपर्क करें',
     emergencyNote: 'आपातकालीन अनुरोध WhatsApp के माध्यम से',
     floatingCtaLabel: 'WhatsApp पर अनुरोध',
-    floatingCtaAria: 'WhatsApp नंबर 0568514702 पर मेंटेनेंस अनुरोध भेजें',
+    floatingCtaAria: 'WhatsApp नंबर 0592351040 पर मेंटेनेंस अनुरोध भेजें',
     floatingCtaWhatsapp: 'नमस्ते Flow Tech, मुझे रियाद में मेंटेनेंस सेवा चाहिए।',
     floatingDesignCtaLabel: 'WhatsApp पर डिज़ाइन अनुरोध',
-    floatingDesignCtaAria: 'WhatsApp नंबर 0568514702 पर Flow Design से डिज़ाइन और निष्पादन का अनुरोध करें',
+    floatingDesignCtaAria: 'WhatsApp नंबर 0592351040 पर Flow Design से डिज़ाइन और निष्पादन का अनुरोध करें',
     floatingDesignCtaWhatsapp:
       'नमस्ते Flow Design टीम रियाद, मैं डिज़ाइन और निष्पादन सेवा का अनुरोध करना चाहता हूँ।',
     defaultWhatsappMessage:
@@ -328,7 +328,7 @@ export const dictionary: SiteDictionary = {
   previousWork: {
     eyebrow: 'कॉन्ट्रैक्टिंग · मेंटेनेंस एवं संचालन',
     title: 'पिछले कार्य',
-    subtitle: 'पिछले कॉन्ट्रैक्टिंग, मेंटेनेंस और संचालन कार्यों में उल्लिखित संस्थाएँ।',
+    subtitle: "Flow Holding, Flow Tech और Flow Design की मूल कंपनी है। अपनी आवश्यकता के अनुसार कंपनी चुनें: संचालन, रखरखाव और ठेकेदारी, या डिज़ाइन, निर्माण, अग्रभाग और बाहरी स्थान।",
     marqueeHint: 'होवर, टच या कीबोर्ड फ़ोकस पर पट्टी अपने आप रुकती है।',
     filterAria: 'श्रेणी के अनुसार पिछले कार्य फ़िल्टर करें',
     countLabel: '"{tab}" में प्रदर्शित: {count}',
@@ -405,7 +405,7 @@ export const dictionary: SiteDictionary = {
       { id: 'social', label: 'सोशल पहुँच' },
     ],
     nodes: [
-      { id: 'flow-root', title: 'Flow', subtitle: 'जीने के लिए डिज़ाइन, टिकने के लिए देखभाल', categoryLabel: 'केंद्र', description: 'रियाद में Flow इकोसिस्टम: स्मार्ट डिज़ाइन और दीर्घकालिक देखभाल का एकीकरण।', highlights: ['एकीकृत सोच: टिकाऊ डिज़ाइन + मूल्य रक्षक रखरखाव', 'WhatsApp 0568514702 पर एकल संपर्क बिंदु', 'भविष्य की मरम्मत बाधाओं में कमी'], keywords: ['Flow', 'मेंटेनेंस', 'डिज़ाइन', 'रियाद'], ctaLabel: 'Flow से संपर्क करें', whatsappMessage: 'नमस्ते, मैं रियाद में Flow Tech और Flow Design के बारे में जानना चाहता हूँ।' },
+      { id: 'flow-root', title: 'Flow', subtitle: 'जीने के लिए डिज़ाइन, टिकने के लिए देखभाल', categoryLabel: 'केंद्र', description: 'रियाद में Flow इकोसिस्टम: स्मार्ट डिज़ाइन और दीर्घकालिक देखभाल का एकीकरण।', highlights: ['एकीकृत सोच: टिकाऊ डिज़ाइन + मूल्य रक्षक रखरखाव', 'WhatsApp 0592351040 पर एकल संपर्क बिंदु', 'भविष्य की मरम्मत बाधाओं में कमी'], keywords: ['Flow', 'मेंटेनेंस', 'डिज़ाइन', 'रियाद'], ctaLabel: 'Flow से संपर्क करें', whatsappMessage: 'नमस्ते, मैं रियाद में Flow Tech और Flow Design के बारे में जानना चाहता हूँ।' },
       { id: 'flow-tech', title: 'Flow Tech', subtitle: 'टिकाऊ रखरखाव, पूरी निश्चिंतता', categoryLabel: 'कंपनी 01', description: 'फैसिलिटी मैनेजमेंट, निवारक व आपातकालीन रखरखाव, स्मार्ट संचालन और दुर्लभ पुर्जों की आपूर्ति।', highlights: ['विशेषज्ञ तकनीकी टीमें', 'हर विज़िट की स्पष्ट रिपोर्ट', 'जाँच के बाद दुर्लभ पुर्जों की खोज'], keywords: ['मेंटेनेंस', 'संचालन', 'स्पेयर पार्ट्स'], ctaLabel: 'WhatsApp पर अनुरोध', whatsappMessage: 'नमस्ते Flow Tech, मुझे मेंटेनेंस सेवाओं की जानकारी चाहिए।' },
       { id: 'flow-design', title: 'Flow Design', subtitle: 'जीने के लिए डिज़ाइन, टिकने के लिए निर्माण', categoryLabel: 'कंपनी 02', description: 'इंटीरियर, निर्माण, परामर्श, कॉन्ट्रैक्टिंग, फसाद, लैंडस्केप और हार्डस्केप।', highlights: ['रियाद की जलवायु के अनुकूल सामग्री', 'पूर्व नियोजित मेंटेनेंस पहुँच', 'संपूर्ण साइट पर्यवेक्षण'], keywords: ['डिज़ाइन', 'फसाद', 'हार्डस्केप'], ctaLabel: 'डिज़ाइन परामर्श बुक करें', whatsappMessage: 'नमस्ते Flow Design, मैं रियाद में डिज़ाइन परामर्श चाहता हूँ।' },
       { id: 'tech-fm', title: 'फैसिलिटी मैनेजमेंट और O&M', subtitle: 'दैनिक व आवधिक भवन देखभाल', categoryLabel: 'सेवा · Flow Tech', description: 'योजनाबद्ध कार्यक्रम के तहत संपूर्ण भवन प्रणालियों का संचालन।', highlights: ['HVAC, इलेक्ट्रिकल और प्लंबिंग', 'नियमित रिपोर्टिंग', 'साइट गुणवत्ता निगरानी'], keywords: ['मेंटेनेंस', 'फैसिलिटी'], ctaLabel: 'प्रस्ताव माँगें', whatsappMessage: 'नमस्ते Flow Tech, मुझे O&M अनुबंध प्रस्ताव चाहिए।' },
@@ -473,7 +473,7 @@ export const dictionary: SiteDictionary = {
       { id: 'faq-design-maintainable', question: '"रखरखाव योग्य डिज़ाइन" का क्या अर्थ है?', answer: 'हर सौंदर्य निर्णय को व्यावहारिक जाँच से गुज़ारा जाता है ताकि वह रियाद के मौसम को सह सके और बिना तोड़फोड़ के रखरखाव हो सके।', relatedCompany: 'Flow Design' },
       { id: 'faq-rare-parts', question: 'क्या Flow Tech दुर्लभ पुर्जों की पूर्व गारंटी देता है?', answer: 'निरीक्षण से पहले किसी पुर्जे की पूर्व गारंटी नहीं होती। हम सीरियल नंबर जाँचकर आधिकारिक पुष्टि करते हैं।', relatedCompany: 'Flow Tech' },
       { id: 'faq-riyadh-coverage', question: 'क्या आपकी सेवाएँ रियाद में मेरे क्षेत्र को कवर करती हैं?', answer: 'हम रियाद में योजनाबद्ध टीमों द्वारा सेवा देते हैं। पुष्टि हेतु WhatsApp पर क्षेत्र बताएँ।', relatedCompany: 'रियाद' },
-      { id: 'faq-how-to-start', question: 'कोटेशन या निरीक्षण कैसे शुरू करें?', answer: 'सबसे तेज़ तरीका WhatsApp 0568514702 पर प्रोजेक्ट प्रकार और क्षेत्र भेजना है।', relatedCompany: 'सीधा संपर्क' },
+      { id: 'faq-how-to-start', question: 'कोटेशन या निरीक्षण कैसे शुरू करें?', answer: 'सबसे तेज़ तरीका WhatsApp 0592351040 पर प्रोजेक्ट प्रकार और क्षेत्र भेजना है।', relatedCompany: 'सीधा संपर्क' },
     ],
   },
   closingCta: {
@@ -525,10 +525,10 @@ export const dictionary: SiteDictionary = {
     },
   },
   footer: {
-    brandGateway: 'Flow',
+    brandGateway: "Flow Holding",
     brandTech: 'Flow Tech',
     brandDesign: 'Flow Design',
-    sloganGateway: 'जीने के लिए डिज़ाइन, टिकने के लिए देखभाल',
+    sloganGateway: "Flow Holding — रियाद में Flow Tech और Flow Design की मूल कंपनी।",
     sloganTech: 'टिकाऊ रखरखाव, पूरी निश्चिंतता',
     sloganDesign: 'जीने के लिए डिज़ाइन, टिकने के लिए निर्माण',
     brandBlurb: 'रियाद का एक एकीकृत पारिस्थितिकी तंत्र जो Flow Tech और Flow Design को जोड़ता है।',
@@ -587,7 +587,7 @@ export const dictionary: SiteDictionary = {
         { heading: '3. डेटा की बिक्री नहीं', paragraphs: ['हम व्यक्तिगत डेटा बेचते या किराए पर नहीं देते। केवल कार्य के दायरे या कानूनी आवश्यकता के अंतर्गत न्यूनतम साझाकरण संभव है।'] },
         { heading: '4. लोकल स्टोरेज और सहायक', paragraphs: ['ब्राउज़र केवल आपकी भाषा प्राथमिकता सहेजता है। AI सहायक वार्तालाप सहेजे नहीं जाते।'] },
         { heading: '5. आपके अधिकार', paragraphs: ['आप अपनी साझा जानकारी देखने, सुधारने या हटाने का अनुरोध कभी भी कर सकते हैं।'] },
-        { heading: '6. संपर्क', paragraphs: ['गोपनीयता संबंधी प्रश्नों हेतु रियाद में WhatsApp/फ़ोन 0568514702 पर संपर्क करें।'] },
+        { heading: '6. संपर्क', paragraphs: ['गोपनीयता संबंधी प्रश्नों हेतु रियाद में WhatsApp/फ़ोन 0592351040 पर संपर्क करें।'] },
       ],
     },
     disclaimer: {
