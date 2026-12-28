@@ -1,0 +1,427 @@
+@import "tailwindcss";
+
+/*
+ * =========================================================================
+ * الهوية البصرية الفاخرة لـ «فلو | Flow» — لوحة «غسق نجدي»
+ * محسّنة للأداء وحركة هادئة راقية (بإحساس مواقع كبار المطورين، دون ثقل)
+ * =========================================================================
+ */
+
+/* خطوط احتياطية مضبوطة القياسات لتقليل ترحيل التخطيط (CLS) أثناء تحميل الخط */
+@font-face {
+  font-family: "Cairo Fallback";
+  src: local("Arial"), local("Tahoma");
+  size-adjust: 102%;
+  ascent-override: 112%;
+  descent-override: 38%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "IBM Plex Arabic Fallback";
+  src: local("Arial"), local("Tahoma");
+  size-adjust: 100%;
+  ascent-override: 106%;
+  descent-override: 34%;
+  line-gap-override: 0%;
+}
+
+@theme {
+  /* الأسطح الداكنة: ليل برقوقي عميق */
+  --color-flow-plum: #22102B;
+  --color-flow-plum-soft: #341A42;
+  --color-flow-plum-mid: #3E2050;
+  --color-flow-plum-card: #2A1436;
+  --color-flow-plum-deeper: #1B0C23;
+  --color-flow-plum-deep: #170A1F;
+
+  /* الخلفيات الفاتحة المبهجة الهادئة (بلا أبيض نقي) */
+  --color-flow-sand: #FBECE0;         /* مشمشي باهت دافئ */
+  --color-flow-blush-bg: #FBE7D3;     /* رملي وردي دافئ */
+  --color-flow-card: #FFF3E2;         /* كريمي خوخي فاتح للبطاقات والترويسة */
+  --color-flow-ivory-text: #FFF1DC;   /* عاجي مشمشي دافئ للنص على الداكن (16.03:1 على البرقوقي) */
+  --color-flow-ivory-soft: #FFE8C7;   /* عاجي أدفأ للتمييز */
+  --color-flow-sage-bg: #EDF4EE;      /* نعناعي/مريمي باهت جداً لشجرة النمو */
+  --color-flow-sky-bg: #E9F2F1;       /* سماوي فيروزي باهت جداً للنماذج والرؤى */
+  --color-flow-sand-tint: #F2DCC6;
+  --color-flow-line: #E3CCB5;
+
+  /* ألوان النصوص على الفاتح (WCAG AA+) */
+  --color-flow-ink: #2B1B2E;
+  --color-flow-body: #4A374C;
+  --color-flow-muted: #634E65;
+
+  /* طيني مرجاني جريء (4.94:1 مع #FFF1DC، و5.42:1 للنص الداكن على #FBE7D3) */
+  --color-flow-coral: #B64324;
+  --color-flow-coral-bright: #C7512F;
+  --color-flow-coral-hover: #9A371B;
+  --color-flow-coral-text: #A23D20;
+  --color-flow-coral-soft: #F7DFD2;
+
+  /* زعفران ذهبي للتمييز والأيقونات على الداكن (8.18:1 على البرقوقي)، ودرجة داكنة للفاتح (5.04:1) */
+  --color-flow-saffron: #E9A13B;
+  --color-flow-saffron-text: #8B570B;
+
+  /* وردي طيني مشمس للتدرجات والزخارف فقط */
+  --color-flow-blush: #D98E73;
+
+  /* فيروزي واحة كلمسة ثانوية محدودة (فلو تك / حالات النجاح / التمييز الثانوي) */
+  --color-flow-teal: #0E7C7B;
+  --color-flow-teal-hover: #0B6A69;
+  --color-flow-teal-text: #0A6160;
+  --color-flow-teal-light: #7AD3CE;
+  --color-flow-teal-soft: #DAEBE8;
+
+  /* لون واتساب متناغم مع اللوحة ومألوف بصرياً (5.42:1 مع #FFF1DC) */
+  --color-flow-whatsapp: #1B7051;
+  --color-flow-whatsapp-hover: #14573F;
+
+  --font-display: "Cairo", "Cairo Fallback", "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", "IBM Plex Arabic Fallback", "Cairo", Tahoma, Arial, sans-serif;
+}
+
+/* خطوط مخصّصة حسب خط الكتابة النشط (تُحمَّل عند الطلب فقط للأردية والهندية واللاتينية) */
+:root[data-script="latin"] {
+  --font-display: "Plus Jakarta Sans", "Cairo", Tahoma, Arial, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
+}
+
+:root[data-script="devanagari"] {
+  --font-display: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+}
+
+:root[data-script="urdu"] {
+  --font-display: "Noto Nastaliq Urdu", "IBM Plex Sans Arabic", "Cairo", serif;
+  --font-sans: "Noto Nastaliq Urdu", "IBM Plex Sans Arabic", "Cairo", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-family: var(--font-sans);
+    background-color: var(--color-flow-sand);
+    color: var(--color-flow-ink);
+    font-feature-settings: "kern" 1, "liga" 1;
+    overflow-x: clip;
+  }
+
+  section[id],
+  div[id] {
+    scroll-margin-top: 84px;
+  }
+
+  body {
+    color: var(--color-flow-body);
+    background-color: var(--color-flow-sand);
+    line-height: 1.8;
+    overflow-x: clip;
+  }
+
+  :root[data-script="urdu"] body {
+    line-height: 2.05;
+  }
+
+  :root[data-script="urdu"] h1,
+  :root[data-script="urdu"] h2,
+  :root[data-script="urdu"] h3,
+  :root[data-script="urdu"] h4 {
+    line-height: 1.65;
+  }
+
+  :root[data-script="urdu"] p {
+    line-height: 2.1;
+  }
+
+  :root[data-script="latin"] h1,
+  :root[data-script="latin"] h2,
+  :root[data-script="latin"] h3 {
+    letter-spacing: -0.02em;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+
+  h1 {
+    font-weight: 900;
+    line-height: 1.2;
+  }
+
+  h2 {
+    font-weight: 800;
+    line-height: 1.28;
+  }
+
+  h3 {
+    font-weight: 800;
+    line-height: 1.35;
+  }
+
+  p {
+    line-height: 1.82;
+  }
+
+  :focus-visible {
+    outline: 2.5px solid var(--color-flow-saffron);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+/* رابط التخطي للمحتوى (يظهر بوضوح عند التركيز بلوحة المفاتيح) */
+.skip-to-content {
+  position: fixed;
+  top: 0.75rem;
+  inset-inline-start: 0.75rem;
+  z-index: 100;
+  transform: translateY(-200%);
+  background-color: var(--color-flow-plum);
+  color: var(--color-flow-ivory-text);
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.75rem;
+  border: 1.5px solid var(--color-flow-saffron);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.875rem;
+  box-shadow: 0 8px 20px rgba(34, 16, 43, 0.24);
+  transition: transform 0.16s ease;
+}
+.skip-to-content:focus {
+  transform: translateY(0);
+}
+
+/* ── بطاقات وظلال خفيفة وأنيقة (بلا أبيض نقي وبلا ظلال متحركة ثقيلة) ── */
+.flow-card-luxury {
+  background-color: var(--color-flow-card);
+  border: 1px solid var(--color-flow-line);
+  box-shadow: 0 10px 24px -16px rgba(34, 16, 43, 0.11);
+  transition:
+    transform 0.34s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .flow-card-luxury:hover {
+    transform: translateY(-3px);
+    border-color: rgba(199, 81, 47, 0.42);
+  }
+}
+
+.flow-frame-luxury {
+  box-shadow: 0 18px 42px -24px rgba(34, 16, 43, 0.26);
+}
+
+/* تقريب ناعم للصور عند التمرير على أجهزة الفأرة فقط */
+.flow-hover-zoom {
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .group:hover .flow-hover-zoom {
+    transform: scale(1.045);
+  }
+}
+
+/* رفع لطيف للأزرار والبطاقات التفاعلية على أجهزة الفأرة فقط */
+.flow-hover-lift {
+  transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease, background-color 0.22s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .flow-hover-lift:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* تدرج غسق نجدي راقٍ: برقوقي ← طيني مرجاني */
+.flow-gradient-accent {
+  background-image: linear-gradient(125deg, #22102B 0%, #3E2050 48%, #B64324 100%);
+}
+
+/* شريط زخرفي غسقي: زعفران ← طيني ← برقوقي */
+.flow-gradient-bar {
+  background-image: linear-gradient(90deg, #E9A13B 0%, #C7512F 55%, #341A42 100%);
+}
+
+/* نص عنوان متدرج: برقوقي ← طيني مرجاني داكن */
+.flow-gradient-text {
+  background-image: linear-gradient(125deg, #22102B 15%, #A23D20 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ── كشف هادئ وفاخر عند التمرير (transform + opacity فقط، مرة واحدة) ── */
+.flow-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+html.flow-motion-ready .flow-reveal:not(.is-visible) {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+}
+
+html.flow-motion-ready .flow-reveal {
+  transition:
+    opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html.flow-motion-ready .flow-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* كشف هادئ للصور أسفل الطيّة (scale ~1.06 → 1 لمرة واحدة فقط) */
+.flow-media-reveal {
+  transform: scale(1);
+}
+
+html.flow-motion-ready .flow-media-reveal:not(.is-revealed) {
+  transform: scale(1.06);
+}
+
+html.flow-motion-ready .flow-media-reveal {
+  transition: transform 1.05s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html.flow-motion-ready .flow-media-reveal.is-revealed {
+  transform: scale(1);
+}
+
+/* حركة أخف وأقصر على الجوال */
+@media (max-width: 767px) {
+  html.flow-motion-ready .flow-reveal:not(.is-visible) {
+    transform: translate3d(0, 16px, 0);
+  }
+  html.flow-motion-ready .flow-reveal {
+    transition-duration: 0.55s;
+  }
+  html.flow-motion-ready .flow-media-reveal:not(.is-revealed) {
+    transform: scale(1.035);
+  }
+  html.flow-motion-ready .flow-media-reveal {
+    transition-duration: 0.65s;
+  }
+}
+
+/* ── انتقالات الصفحات والعروض: تلاشٍ متقاطع هادئ فقط (بلا ستائر ثقيلة) ── */
+@keyframes flowViewCrossFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes flowViewCrossFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.flow-view-enter {
+  animation: flowViewCrossFadeIn 0.38s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+::view-transition-old(root) {
+  animation: flowViewCrossFadeOut 0.2s ease-out both;
+}
+
+::view-transition-new(root) {
+  animation: flowViewCrossFadeIn 0.38s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* ── شجرة النمو التفاعلية: انتقال هادئ لبطاقة التفاصيل عند الاختيار فقط ── */
+@keyframes flowCardEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.flow-panel-enter {
+  animation: flowCardEnter 0.34s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* ── شريط شعارات «أعمال سابقة» اللانهائي (transform فقط + يتوقف خارج الشاشة) ── */
+@keyframes flowMarqueeRtl {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.flow-marquee-viewport {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
+}
+
+.flow-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: flowMarqueeRtl var(--flow-marquee-duration, 42s) linear infinite;
+}
+
+html[dir="ltr"] .flow-marquee-track {
+  animation-direction: reverse;
+}
+
+.flow-marquee-viewport:hover .flow-marquee-track,
+.flow-marquee-viewport:focus-within .flow-marquee-track,
+.flow-marquee-viewport[data-paused="true"] .flow-marquee-track,
+.flow-marquee-viewport[data-offscreen="true"] .flow-marquee-track {
+  animation-play-state: paused;
+}
+
+/* احترام تفضيل تقليل الحركة */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  html.flow-motion-ready .flow-reveal:not(.is-visible),
+  .flow-reveal,
+  html.flow-motion-ready .flow-media-reveal:not(.is-revealed),
+  .flow-media-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .flow-panel-enter,
+  .flow-card-luxury,
+  .flow-hover-zoom,
+  .flow-hover-lift,
+  .flow-marquee-track,
+  .flow-view-enter {
+    animation: none !important;
+    transition: none !important;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
+  .flow-marquee-viewport {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .flow-marquee-duplicate {
+    display: none !important;
+  }
+}

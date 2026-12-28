@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        try {
+          var map = {
+            ar: ['rtl', 'arabic'],
+            en: ['ltr', 'latin'],
+            hi: ['ltr', 'devanagari'],
+            ur: ['rtl', 'urdu'],
+            fr: ['ltr', 'latin'],
+            es: ['ltr', 'latin'],
+            it: ['ltr', 'latin'],
+          };
+          function pick(v) {
+            if (!v || typeof v !== 'string') return null;
+            var s = v.trim().toLowerCase();
+            if (map[s]) return s;
+            var b = s.split(/[-_]/)[0];
+            return map[b] ? b : null;
+          }
+          var params = new URLSearchParams(window.location.search);
+          var lang = pick(params.get('lang'));
+          if (!lang) {
+            try { lang = pick(window.localStorage.getItem('flow_lang')); } catch (e) {}
+          }
+          if (!lang) {
+            var nav = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+            for (var i = 0; i < nav.length; i++) {
+              lang = pick(nav[i]);
+              if (lang) break;
+            }
+          }
+          if (!lang) lang = 'ar';
+          var cfg = map[lang];
+          var el = document.documentElement;
+          el.lang = lang;
+          el.dir = cfg[0];
+          el.setAttribute('data-lang', lang);
+          el.setAttribute('data-script', cfg[1]);
+        } catch (e) {}
+      })();
+    </script>
+
+    <title>فلو | Flow — بوابة فلو تك وفلو ديزاين في الرياض</title>
+    <meta
+      name="description"
+      content="اختر مسارك ضمن منظومة فلو في الرياض: فلو تك للصيانة والتشغيل والمقاولات وتوريد القطع، أو فلو ديزاين للتصميم والتنفيذ والواجهات والمساحات الخارجية."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="theme-color" content="#22102B" />
+
+    <!--
+      ملاحظة canonical و og:url:
+      لا يُدرج نطاق وهمي هنا. املأ الثابت SITE_URL داخل src/data/flowData.ts
+      عند ربط النطاق الرسمي ليتم تحديث canonical و og:url تلقائياً لكل مسار (/ و /flow-tech و /flow-design).
+    -->
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_SA" />
+    <meta property="og:site_name" content="فلو | Flow" />
+    <meta
+      property="og:title"
+      content="فلو | Flow — بوابة فلو تك وفلو ديزاين في الرياض"
+    />
+    <meta
+      property="og:description"
+      content="اختر مسارك ضمن منظومة فلو في الرياض: فلو تك للصيانة والتشغيل والمقاولات وتوريد القطع، أو فلو ديزاين للتصميم والتنفيذ والواجهات والمساحات الخارجية."
+    />
+    <meta property="og:image" content="https://www.flow-sd.com/og-flow.jpg" />
+    <meta
+      property="og:image:alt"
+      content="واجهة معمارية حديثة في الرياض تمثل منظومة فلو تك وفلو ديزاين"
+    />
+    <meta property="og:image:width" content="1376" />
+    <meta property="og:image:height" content="768" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="فلو | Flow — بوابة فلو تك وفلو ديزاين في الرياض"
+    />
+    <meta
+      name="twitter:description"
+      content="اختر مسارك ضمن منظومة فلو في الرياض: فلو تك للصيانة والتشغيل والمقاولات وتوريد القطع، أو فلو ديزاين للتصميم والتنفيذ والواجهات والمساحات الخارجية."
+    />
+    <meta name="twitter:image" content="https://www.flow-sd.com/og-flow.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="واجهة معمارية حديثة في الرياض تمثل منظومة فلو تك وفلو ديزاين"
+    />
+
+    <!-- تحميل مسبق لصورة البطل WebP لتحسين LCP وتقليل زمن الظهور الأول -->
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/src/assets/images/hero_riyadh_facade_1798409330558.webp"
+      imagesrcset="/src/assets/images/hero_riyadh_facade_1798409330558-768.webp 768w, /src/assets/images/hero_riyadh_facade_1798409330558.webp 1376w"
+      imagesizes="100vw"
+      fetchpriority="high"
+    />
+
+    <!-- البيانات المنظمة JSON-LD (تطابق المحتوى الظاهر حرفياً بلا عنوان شارع أو ساعات أو تقييمات مخترعة) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "فلو | Flow",
+            "description": "منظومة في الرياض تضم موقعين مستقلين: فلو تك (/flow-tech) لإدارة المرافق والصيانة والتشغيل والمقاولات وتوريد قطع الغيار، وفلو ديزاين (/flow-design) للتصميم الداخلي والخارجي والواجهات واللاندسكيب والهاردسكيب والمطابخ والمسابح والحدائق والنوافير.",
+            "telephone": "+966568514702",
+            "areaServed": {
+              "@type": "City",
+              "name": "الرياض"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+966568514702",
+              "contactType": "customer service",
+              "areaServed": "الرياض",
+              "availableLanguage": ["ar"]
+            },
+            "sameAs": [
+              "https://x.com/flowdesignsd",
+              "https://x.com/flowtechsd",
+              "https://instagram.com/flowtechsd",
+              "https://instagram.com/flowdesignsd",
+              "https://tiktok.com/@flowtechsd",
+              "https://tiktok.com/@flowdesignsd",
+              "https://linkedin.com/company/flowtechsd",
+              "https://linkedin.com/company/flowdesignsd",
+              "https://facebook.com/flowtechsd",
+              "https://facebook.com/flowdesignsd",
+              "https://youtube.com/@flowtechsd",
+              "https://youtube.com/@flowdesignsd"
+            ],
+            "subOrganization": [
+              {
+                "@type": "Organization",
+                "name": "Flow Tech — فلو تك",
+                "slogan": "فلو تك، صيانة تدوم وراحة بالك علينا",
+                "description": "إدارة المرافق والصيانة الوقائية والطارئة والتشغيل الذكي والمقاولات وتوريد قطع الغيار والقطع النادرة في الرياض.",
+                "telephone": "+966568514702",
+                "areaServed": {
+                  "@type": "City",
+                  "name": "الرياض"
+                },
+                "sameAs": [
+                  "https://x.com/flowtechsd",
+                  "https://instagram.com/flowtechsd",
+                  "https://tiktok.com/@flowtechsd",
+                  "https://linkedin.com/company/flowtechsd",
+                  "https://facebook.com/flowtechsd",
+                  "https://youtube.com/@flowtechsd"
+                ]
+              },
+              {
+                "@type": "Organization",
+                "name": "Flow Design — فلو ديزاين",
+                "slogan": "فلو ديزاين، نصمم ليعيش وننفذ ليُصان",
+                "description": "التصميم الداخلي والتنفيذ والواجهات واللاندسكيب والهاردسكيب والمطابخ والمسابح والحدائق والنوافير في الرياض.",
+                "telephone": "+966568514702",
+                "areaServed": {
+                  "@type": "City",
+                  "name": "الرياض"
+                },
+                "sameAs": [
+                  "https://x.com/flowdesignsd",
+                  "https://instagram.com/flowdesignsd",
+                  "https://tiktok.com/@flowdesignsd",
+                  "https://linkedin.com/company/flowdesignsd",
+                  "https://facebook.com/flowdesignsd",
+                  "https://youtube.com/@flowdesignsd"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "ما الفرق بين فلو تك وفلو ديزاين؟ وهل يمكن التعامل مع إحداهما فقط؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "نعم، يمكنك التعاقد مع كل شركة بشكل مستقل أو الاستفادة من المنظومة المتكاملة. فلو تك تتولى إدارة المرافق والصيانة الوقائية والطارئة والتشغيل الذكي وتوريد قطع الغيار والقطع النادرة، بينما تتولى فلو ديزاين التصميم الداخلي والتنفيذ والاستشارات والمقاولات والواجهات والمساحات الخضراء والهارد سكيب."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "ماذا تقصدون بمفهوم «تصميم يُصان» في فلو ديزاين؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "يعني أن كل قرار جمالي يمر باختبار عملي قبل التنفيذ: هل الخامة تتحمل أجواء الرياض؟ هل يسهل الوصول إلى نقاط التكييف والكهرباء دون تكسير؟ هل قطع الإنارة والإكسسوارات متوفرة مستقبلاً؟ هذا يخفض تكلفة التشغيل لسنوات."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "هل توفر فلو تك ضماناً مسبقاً لتوفر القطع النادرة؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "لا يُعد الإعلان ضماناً مسبقاً لتوفر أي قطعة قبل الفحص، لكننا نراجع الرقم التسلسلي ومواصفات القطعة مع فريقنا الفني ونبحث عنها عبر شبكة موردين محليين ودوليين أو نقترح البديل الهندسي المعتمد ونؤكد التوفر والمدة رسمياً قبل التعميد."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "هل تشمل الخدمات موقع مشروعي في الرياض؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "نخدم مشاريع في الرياض عبر فرق ميدانية مجدولة وزيارات معاينة فنية واستشارية. تواصل معنا عبر واتساب مع ذكر الحي ونوع المشروع للتأكد من نطاق موقعك وإمكانية الخدمة."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "كيف أبدأ وأطلب عرض سعر أو معاينة؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "أسرع طريقة هي الضغط على زر واتساب والتواصل على الرقم 0568514702 مع ذكر نوع المشروع (صيانة وتشغيل، توريد قطع غيار، تصميم وتنفيذ، واجهات، أو هارد سكيب) وسيتم توجيهك للمختص المناسب وتقديم عرض رسمي بعد دراسة النطاق."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#FBECE0] text-[#2B1B2E] antialiased selection:bg-[#B64324]/20 selection:text-[#22102B]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
