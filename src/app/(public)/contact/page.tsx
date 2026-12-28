@@ -36,12 +36,12 @@ export default function ContactPage() {
 
   const [settings, setSettings] = useState<SiteSettings>({
     brandName: 'فلو تيك | Flow Tech',
-    brandTagline: 'الحلول التشغيلية وإدارة المرافق المعتمدة',
+    brandTagline: 'صيانة وتشغيل وإدارة مرافق في الرياض',
     logoUrl: '/images/logo.png',
     phone: '056 851 4702',
-    hotline: '920000000',
+    hotline: '0568514702',
     whatsapp: '+966568514702',
-    email: 'info@flowtech.sa',
+    email: 'ahmed@flow-sd.com',
     address: 'طريق الملك فهد، حي العليا، برج الأعمال المركزي',
     city: 'الرياض',
     branchName: 'المقر الرئيسي (الرياض)',
@@ -97,7 +97,7 @@ export default function ContactPage() {
     },
     {
       q: 'هل توفرون قطع الغيار الأصلية المعتمدة مع الضمان؟',
-      a: 'بالتأكيد، نمتلك سلاسل توريد مباشرة مع كبرى الشركات المصنعة لمعدات الـ HVAC ومضخات المياه ولوحات التحكم، وتخضع كافة القطع لضمان فني معتمد بحد أدنى 12 شهراً إلى جانب ضمان فلو تيك التشغيلي الذهبي (14 يوماً).'
+      a: 'بالتأكيد، نمتلك سلاسل توريد مباشرة مع كبرى الشركات المصنعة لمعدات الـ HVAC ومضخات المياه ولوحات التحكم، وتخضع كافة القطع لضمان فني معتمد بحد أدنى حسب ضمان المصنع إلى جانب ضمان فلو تيك التشغيلي الذهبي (14 يوماً).'
     }
   ];
 
@@ -189,20 +189,20 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
           {/* Booking Form (7 Cols) */}
           <div className="lg:col-span-7 bg-white rounded-2xl p-5 sm:p-8 border border-slate-200 shadow-lg">
             <div className="mb-6 border-b border-slate-100 pb-4">
-              <span className="text-xs font-bold text-[#0284C7] uppercase tracking-wider block mb-1">
+              <span className="text-xs font-bold text-[#075985] uppercase tracking-wider block mb-1">
                 طلب زيارة هندسية وتقييم للموقع
               </span>
               <h2 className="text-xl sm:text-2xl font-bold text-[#0D2137]">
                 احجز فحصاً ميدانياً مجانياً بالرياض
               </h2>
-              <p className="text-xs text-slate-500 mt-1">
+              <p className="text-xs text-slate-600 mt-1">
                 قم بتعبئة بيانات منشأتك وسيتولى مستشارونا الفنيون دراسة الاحتياج والتنسيق المباشر.
               </p>
             </div>
 
             {submittedId ? (
               <div className="p-6 sm:p-8 bg-emerald-50 rounded-2xl border border-emerald-200 text-center space-y-4 animate-fadeIn">
-                <div className="w-14 h-14 bg-emerald-600 text-white rounded-full flex items-center justify-center mx-auto shadow-md">
+                <div className="w-14 h-14 bg-emerald-700 text-white rounded-full flex items-center justify-center mx-auto shadow-md">
                   <CheckCircle2 className="w-8 h-8 stroke-[2]" />
                 </div>
                 <div className="space-y-1">
@@ -221,7 +221,7 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
                       href={lastWaUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full sm:w-auto px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition shadow flex items-center justify-center gap-2"
+                      className="w-full sm:w-auto px-5 py-2.5 bg-emerald-700 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition shadow flex items-center justify-center gap-2"
                     >
                       <MessageCircle className="w-4 h-4" />
                       <span>فتح تفاصيل الطلب في واتساب (+966568514702)</span>
@@ -268,7 +268,7 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
                       value={formData.clientName}
                       onChange={(e) => setFormData({ ...formData, clientName: e.target.value })}
                       placeholder="م. سعد القحطاني"
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:border-[#0284C7] focus:ring-2 focus:ring-[#0284C7]/20 outline-none transition"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:border-[#075985] focus:ring-2 focus:ring-[#0284C7]/20 outline-none transition"
                     />
                   </div>
 
@@ -282,7 +282,7 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
                       value={formData.company}
                       onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                       placeholder="برج التميز / شركة الأفق"
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:border-[#0284C7] focus:ring-2 focus:ring-[#0284C7]/20 outline-none transition"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:border-[#075985] focus:ring-2 focus:ring-[#0284C7]/20 outline-none transition"
                     />
                   </div>
                 </div>
@@ -298,7 +298,7 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       placeholder="0568514702"
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:border-[#0284C7] focus:ring-2 focus:ring-[#0284C7]/20 outline-none transition font-mono dir-ltr text-right"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:border-[#075985] focus:ring-2 focus:ring-[#0284C7]/20 outline-none transition font-mono dir-ltr text-right"
                     />
                   </div>
 
@@ -311,7 +311,7 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="contact@company.sa"
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:border-[#0284C7] focus:ring-2 focus:ring-[#0284C7]/20 outline-none transition"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:border-[#075985] focus:ring-2 focus:ring-[#0284C7]/20 outline-none transition"
                     />
                   </div>
                 </div>
@@ -322,7 +322,7 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
                     <select
                       value={formData.facilityType}
                       onChange={(e) => setFormData({ ...formData, facilityType: e.target.value })}
-                      className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#0284C7] outline-none bg-white"
+                      className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#075985] outline-none bg-white"
                     >
                       <option value="مجمع مكتبي / برج إداري">مجمع مكتبي / برج إداري</option>
                       <option value="مركز طبي / مستشفى">مركز طبي / مستشفى</option>
@@ -337,7 +337,7 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
                     <select
                       value={formData.city}
                       onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                      className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#0284C7] outline-none bg-white"
+                      className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#075985] outline-none bg-white"
                     >
                       <option value="الرياض (المقر الرئيسي)">الرياض (المقر الرئيسي)</option>
                     </select>
@@ -350,21 +350,21 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
                       value={formData.area}
                       onChange={(e) => setFormData({ ...formData, area: e.target.value })}
                       placeholder="مثال: 25,000"
-                      className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#0284C7] outline-none"
+                      className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#075985] outline-none"
                     />
                   </div>
                 </div>
 
                 <div>
                   <label className="text-xs font-bold text-slate-700 mb-1.5 flex items-center gap-1.5">
-                    <FlipCalendarIcon className="w-4 h-4 text-[#0284C7]" />
+                    <FlipCalendarIcon className="w-4 h-4 text-[#075985]" />
                     <span>تاريخ المعاينة المفضل بالرياض</span>
                   </label>
                   <input
                     type="date"
                     value={formData.preferredDate}
                     onChange={(e) => setFormData({ ...formData, preferredDate: e.target.value })}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#0284C7] outline-none"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#075985] outline-none"
                   />
                 </div>
 
@@ -377,14 +377,14 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
                     value={formData.notes}
                     onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
                     placeholder="اذكر أبرز الأنظمة التي تحتاج فحصاً (تكييف مركزي، مضخات، لوحات كهرباء، شبكات حريق)..."
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#0284C7] outline-none"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:border-[#075985] outline-none"
                   ></textarea>
                 </div>
 
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full py-3.5 px-6 bg-gradient-to-r from-[#0284C7] to-[#0369a1] hover:from-[#0EA5E9] hover:to-[#0284C7] text-white font-bold rounded-xl shadow-md transition-all flex items-center justify-center gap-2 text-xs sm:text-sm disabled:opacity-50"
+                  className="w-full py-3.5 px-6 bg-gradient-to-r from-[#075985] to-[#0C4A6E] hover:from-[#0369A1] hover:to-[#075985] text-white font-bold rounded-xl shadow-md transition-[transform,opacity] flex items-center justify-center gap-2 text-xs sm:text-sm disabled:opacity-50"
                 >
                   {loading ? (
                     <span>جارٍ قيد الطلب...</span>
@@ -403,17 +403,17 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
           <div className="lg:col-span-5 space-y-5">
             {/* Direct Channels */}
             <div className="bg-[#0D2137] text-white rounded-2xl p-6 sm:p-7 space-y-5 shadow-lg">
-              <h4 className="text-sm font-bold text-white border-b border-white/10 pb-3 flex items-center gap-2">
+              <h3 className="text-sm font-bold text-white border-b border-white/10 pb-3 flex items-center gap-2">
                 <Phone className="w-4 h-4 text-[#0EA5E9] stroke-[2]" />
                 قنوات الاتصال المباشر بالرياض 24/7
-              </h4>
+              </h3>
 
               <div className="space-y-3">
                 <a
                   href={`tel:${cleanPhone}`}
                   className="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition group"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-[#0284C7] flex items-center justify-center text-white shrink-0 group-hover:scale-105 transition">
+                  <div className="w-10 h-10 rounded-xl bg-[#075985] flex items-center justify-center text-white shrink-0 group-hover:scale-105 transition">
                     <Phone className="w-5 h-5 stroke-[2]" />
                   </div>
                   <div>
@@ -430,7 +430,7 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
                   rel="noreferrer"
                   className="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition group"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-emerald-600 flex items-center justify-center text-white shrink-0 group-hover:scale-105 transition">
+                  <div className="w-10 h-10 rounded-xl bg-emerald-700 flex items-center justify-center text-white shrink-0 group-hover:scale-105 transition">
                     <MessageCircle className="w-5 h-5 stroke-[2]" />
                   </div>
                   <div>
@@ -459,7 +459,7 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
 
               {/* Single Riyadh Headquarters Card */}
               <div className="pt-3 border-t border-white/10">
-                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-[#0284C7]/15 border border-[#0284C7]/30">
+                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-[#075985]/15 border border-[#075985]/30">
                   <MapPin className="w-5 h-5 text-[#0EA5E9] shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-xs text-white block mb-0.5">{settings.branchName}</strong>
@@ -476,14 +476,14 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
 
             {/* SLA Commitment badge */}
             <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex items-center gap-4">
-              <div className="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+              <div className="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-800 flex items-center justify-center shrink-0">
                 <ShieldCheck className="w-6 h-6 stroke-[2]" />
               </div>
               <div>
                 <strong className="text-xs sm:text-sm text-[#0D2137] block font-bold">
                   التزام رسمي باتفاقية مستوى الخدمة SLA
                 </strong>
-                <p className="text-[11px] text-slate-500 mt-0.5">
+                <p className="text-[11px] text-slate-600 mt-0.5">
                   استجابة ميدانية خلال 15 - 30 دقيقة للأعطال الحرجة بالرياض، مع تقرير فني رقمي فور اكتمال العمل.
                 </p>
               </div>
@@ -497,7 +497,7 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
       <section className="py-14 bg-slate-50 border-t border-slate-200">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-8">
-            <span className="text-xs font-bold text-[#0284C7] uppercase tracking-wider block mb-1">
+            <span className="text-xs font-bold text-[#075985] uppercase tracking-wider block mb-1">
               الأسئلة الشائعة
             </span>
             <h2 className="text-xl sm:text-3xl font-bold text-[#0D2137]">
@@ -517,7 +517,7 @@ ${formData.notes ? `📝 *نطاق العمل والملاحظات:* ${formData.
                 >
                   <span>{faq.q}</span>
                   {openFaq === idx ? (
-                    <ChevronUp className="w-4 h-4 text-[#0284C7] shrink-0" />
+                    <ChevronUp className="w-4 h-4 text-[#075985] shrink-0" />
                   ) : (
                     <ChevronDown className="w-4 h-4 text-slate-400 shrink-0" />
                   )}

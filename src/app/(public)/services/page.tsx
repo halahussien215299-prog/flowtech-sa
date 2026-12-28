@@ -92,12 +92,12 @@ export default function ServicesPage() {
               </div>
               <div className="flex items-baseline gap-2">
                 <span className="text-3xl font-extrabold text-white">
-                  <AnimatedCounter value="99.8%" />
+                  <AnimatedCounter value="15-30 دقيقة" />
                 </span>
                 <span className="text-xs text-[#0EA5E9] font-bold">معدل استدامة العمليات (SLA)</span>
               </div>
               <div className="w-full bg-white/20 h-2 rounded-full overflow-hidden">
-                <div className="bg-[#0EA5E9] h-full rounded-full" style={{ width: '99.8%' }}></div>
+                <div className="bg-[#0EA5E9] h-full rounded-full" style={{ width: '15-30 دقيقة' }}></div>
               </div>
               <p className="text-[11px] text-slate-300 pt-1">
                 منشآت حيوية وأبراج إدارية تحت إدارتنا المباشرة في العاصمة الرياض.
@@ -116,7 +116,7 @@ export default function ServicesPage() {
                 src={settings?.images.engineersPhoto || '/images/engineers-team.png'}
                 alt="المهندسون والفنيون في فلو تيك"
                 className="w-full h-full object-cover"
-              />
+               width={1200} height={800} loading="lazy" decoding="async" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0D2137]/80 via-transparent to-transparent lg:hidden"></div>
               <div className="absolute bottom-4 right-4 left-4 p-4 rounded-xl bg-[#0D2137]/90 backdrop-blur-md text-white lg:hidden">
                 <span className="text-xs text-[#0EA5E9] block mb-1 font-bold">الرقابة الفنية بالرياض</span>
@@ -159,7 +159,7 @@ export default function ServicesPage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-20">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
           <div>
-            <span className="text-[#0284C7] text-xs font-bold block mb-1">ركائزنا التشغيلية</span>
+            <span className="text-[#075985] text-xs font-bold block mb-1">ركائزنا التشغيلية</span>
             <h2 className="text-2xl sm:text-4xl font-bold text-[#0D2137]">
               الخدمات التشغيلية لتعظيم قيمة الأصول
             </h2>
@@ -184,14 +184,14 @@ export default function ServicesPage() {
                     src={srv.imageUrl || '/images/engineers-team.png'}
                     alt={srv.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
+                   width={1200} height={800} loading="lazy" decoding="async" />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0D2137]/85 via-transparent to-transparent"></div>
                   
                   <div className="absolute top-4 right-4 left-4 flex items-center justify-between">
                     <span className="px-3 py-1 rounded-full bg-[#0D2137]/80 backdrop-blur-md text-white text-xs font-bold">
                       {srv.category}
                     </span>
-                    <span className="px-3 py-1 rounded-full bg-[#0284C7] text-white text-xs font-bold shadow-xs">
+                    <span className="px-3 py-1 rounded-full bg-[#075985] text-white text-xs font-bold shadow-xs">
                       {srv.badge}
                     </span>
                   </div>
@@ -216,7 +216,7 @@ export default function ServicesPage() {
                     <div className="space-y-2.5 bg-slate-50 p-4 rounded-xl border border-slate-100">
                       {srv.features.map((feat, fIdx) => (
                         <div key={fIdx} className="flex items-start gap-2.5 text-xs text-slate-700">
-                          <CheckCircle2 className="w-4 h-4 text-[#0284C7] shrink-0 mt-0.5" />
+                          <CheckCircle2 className="w-4 h-4 text-[#075985] shrink-0 mt-0.5" />
                           <span>{feat}</span>
                         </div>
                       ))}
@@ -224,12 +224,12 @@ export default function ServicesPage() {
                   )}
 
                   <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">
-                      ضمان 14 يوماً معتمد
+                    <span className="text-xs font-bold text-slate-600">
+                      ضمان 14 يومًا
                     </span>
                     <Link
                       href="/contact#book"
-                      className="px-4 py-2 bg-[#0284C7] hover:bg-[#0EA5E9] text-white text-xs font-bold rounded-xl transition flex items-center gap-1.5"
+                      className="px-4 py-2 bg-[#075985] hover:bg-[#0EA5E9] text-white text-xs font-bold rounded-xl transition flex items-center gap-1.5"
                     >
                       <Calendar className="w-3.5 h-3.5" />
                       <span>طلب معاينة لهذه الخدمة</span>
@@ -254,7 +254,7 @@ export default function ServicesPage() {
           <div className="pt-2 flex flex-wrap justify-center gap-3">
             <Link
               href="/contact#book"
-              className="px-6 py-3 bg-[#0284C7] hover:bg-[#0EA5E9] text-white text-xs font-bold rounded-xl transition shadow-sm flex items-center gap-2 group"
+              className="px-6 py-3 bg-[#075985] hover:bg-[#0EA5E9] text-white text-xs font-bold rounded-xl transition shadow-sm flex items-center gap-2 group"
             >
               <FlipCalendarIcon className="w-4 h-4 text-white" />
               <span>حجز موعد فحص فوري بالرياض</span>
@@ -263,7 +263,7 @@ export default function ServicesPage() {
               href="tel:0568514702"
               className="px-5 py-3 bg-white border border-slate-300 text-slate-800 text-xs font-bold rounded-xl hover:bg-slate-50 transition flex items-center gap-2"
             >
-              <Phone className="w-4 h-4 text-[#0284C7]" />
+              <Phone className="w-4 h-4 text-[#075985]" />
               <span className="font-mono dir-ltr">056 851 4702</span>
             </a>
           </div>

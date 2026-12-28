@@ -43,7 +43,7 @@ export default function HowWeWorkPage() {
       title: "المسح والتدقيق الهندسي الأولي",
       subtitle: "فحص شامل لكافة الأصول والمعدات الحيوية بالرياض",
       description: "ينطلق فريقنا الهندسي المتخصص لإجراء مسح ميداني شامل وحصر دقيق لكافة الأنظمة الميكانيكية والكهربائية (MEP) وشبكات الحريق ومحطات التكييف لتحديد الحالة الفنية بدقة.",
-      slaDays: "خلال 48 ساعة من الطلب",
+      slaDays: "بعد طلب المعاينة",
       icon: "Search",
       deliverables: [
         "تقرير الفحص الفني الأولي وحالة المعدات",
@@ -56,7 +56,7 @@ export default function HowWeWorkPage() {
       title: "تصميم خطة الصيانة واتفاقية مستوى الخدمة (SLA)",
       subtitle: "صياغة مؤشرات الأداء وجداول الصيانة الوقائية",
       description: "بناء خطة وقائية مخصصة لطبيعة منشأتك وجداول دورية تضمن استمرارية العمل بدون توقف، مع اعتماد اتفاقية مستوى خدمة ملزمة تحدد زمن الاستجابة بدقة بالغة.",
-      slaDays: "3 - 5 أيام عمل",
+      slaDays: "حسب نطاق المنشأة",
       icon: "FileSignature",
       deliverables: [
         "جدول الصيانة الدورية المعتمد (PPM Schedule)",
@@ -69,7 +69,7 @@ export default function HowWeWorkPage() {
       title: "الانتشار الميداني وتهيئة الأنظمة الرقمية",
       subtitle: "تجهيز الطواقم وربط الحساسات ومنصة المراقبة",
       description: "تسكين الطواقم الهندسية والفنية المعتمدة في الموقع وربط أصول المنشأة بالمنظومة السحابية لمراقبة الأداء وإصدار أوامر العمل الرقمية تلقائياً.",
-      slaDays: "خلال أسبوع من توقيع العقد",
+      slaDays: "بعد اعتماد نطاق العمل",
       icon: "Layers",
       deliverables: [
         "تفعيل لوحة المراقبة الرقمية لمدير المنشأة",
@@ -138,7 +138,7 @@ export default function HowWeWorkPage() {
             <div className="flex flex-wrap gap-3">
               <Link
                 href="/contact#book"
-                className="px-6 py-3 bg-gradient-to-r from-[#0284C7] to-[#0369a1] hover:from-[#0EA5E9] hover:to-[#0284C7] text-white font-bold rounded-xl shadow-lg transition flex items-center gap-2 text-xs sm:text-sm group"
+                className="px-6 py-3 bg-gradient-to-r from-[#075985] to-[#0C4A6E] hover:from-[#0369A1] hover:to-[#075985] text-white font-bold rounded-xl shadow-lg transition flex items-center gap-2 text-xs sm:text-sm group"
               >
                 <FlipCalendarIcon className="w-4 h-4 text-white" />
                 <span>طلب زيارة فحص هندسي بالرياض</span>
@@ -156,25 +156,25 @@ export default function HowWeWorkPage() {
         {/* Floating KPI Cards */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
-            <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 rounded-2xl p-4 sm:p-5 backdrop-blur-md card-hover-fx-dark transition-all duration-300">
+            <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 rounded-2xl p-4 sm:p-5 backdrop-blur-md card-hover-fx-dark transition-[transform,opacity] duration-300">
               <div className="text-2xl sm:text-3xl font-bold text-[#5bb8fe] mb-1 font-mono">
-                <AnimatedCounter value={cms?.stats?.slaRate || "99.4%"} />
+                <AnimatedCounter value={cms?.stats?.slaRate || "15-30 دقيقة"} />
               </div>
               <div className="text-[11px] sm:text-xs text-slate-300">الالتزام باتفاقية مستوى الخدمة (SLA)</div>
             </div>
-            <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 rounded-2xl p-4 sm:p-5 backdrop-blur-md card-hover-fx-dark transition-all duration-300">
+            <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 rounded-2xl p-4 sm:p-5 backdrop-blur-md card-hover-fx-dark transition-[transform,opacity] duration-300">
               <div className="text-2xl sm:text-3xl font-bold text-amber-400 mb-1 font-mono">
-                <AnimatedCounter value={cms?.stats?.facilitiesCount || "150+"} />
+                <AnimatedCounter value={cms?.stats?.facilitiesCount || "الرياض"} />
               </div>
               <div className="text-[11px] sm:text-xs text-slate-300">منشأة كبرى مدارة بالرياض</div>
             </div>
-            <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 rounded-2xl p-4 sm:p-5 backdrop-blur-md card-hover-fx-dark transition-all duration-300">
+            <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 rounded-2xl p-4 sm:p-5 backdrop-blur-md card-hover-fx-dark transition-[transform,opacity] duration-300">
               <div className="text-2xl sm:text-3xl font-bold text-emerald-400 mb-1 font-mono">
-                <AnimatedCounter value={cms?.stats?.certifiedEngineers || "85+"} />
+                <AnimatedCounter value={cms?.stats?.certifiedEngineers || "14 يومًا"} />
               </div>
               <div className="text-[11px] sm:text-xs text-slate-300">كوادر هندسية سعودية معتمدة</div>
             </div>
-            <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 rounded-2xl p-4 sm:p-5 backdrop-blur-md card-hover-fx-dark transition-all duration-300">
+            <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 rounded-2xl p-4 sm:p-5 backdrop-blur-md card-hover-fx-dark transition-[transform,opacity] duration-300">
               <div className="text-2xl sm:text-3xl font-bold text-[#0EA5E9] mb-1 font-mono">
                 <AnimatedCounter value={cms?.stats?.satisfactionRate || "98.7%"} />
               </div>
@@ -187,7 +187,7 @@ export default function HowWeWorkPage() {
       {/* Process Flow Interactive Tabs */}
       <section id="process" className="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
-          <span className="text-xs font-bold text-[#0284C7] bg-[#0284C7]/10 px-3 py-1 rounded-full uppercase tracking-wider inline-block mb-2">
+          <span className="text-xs font-bold text-[#075985] bg-[#075985]/10 px-3 py-1 rounded-full uppercase tracking-wider inline-block mb-2">
             منهجية التشغيل المعتمدة
           </span>
           <h2 className="text-2xl sm:text-4xl font-bold text-[#0D2137]">
@@ -207,24 +207,24 @@ export default function HowWeWorkPage() {
               <button
                 key={phase.id}
                 onClick={() => setActivePhase(phase.id)}
-                className={`p-3.5 sm:p-4 rounded-2xl text-right transition-all duration-200 border flex flex-col justify-between ${
+                className={`p-3.5 sm:p-4 rounded-2xl text-right transition-[transform,opacity] duration-200 border flex flex-col justify-between ${
                   isCurrent
                     ? 'bg-[#0D2137] text-white border-[#0D2137] shadow-md scale-[1.02]'
-                    : 'bg-white text-[#0D2137] border-slate-200 hover:border-[#0284C7]/40 hover:bg-slate-50'
+                    : 'bg-white text-[#0D2137] border-slate-200 hover:border-[#075985]/40 hover:bg-slate-50'
                 }`}
               >
                 <div className="flex items-center justify-between w-full mb-3">
                   <span className={`text-[10px] sm:text-xs font-mono font-bold px-2 py-0.5 rounded ${
-                    isCurrent ? 'bg-[#0284C7] text-white' : 'bg-slate-100 text-slate-600'
+                    isCurrent ? 'bg-[#075985] text-white' : 'bg-slate-100 text-slate-600'
                   }`}>
                     المرحلة {phase.id}
                   </span>
                   <IconComponent className={`w-4 h-4 stroke-[2] ${isCurrent ? 'text-[#0EA5E9]' : 'text-slate-400'}`} />
                 </div>
                 <div>
-                  <h4 className="text-xs sm:text-sm font-bold line-clamp-2">{phase.title}</h4>
+                  <h3 className="text-xs sm:text-sm font-bold line-clamp-2">{phase.title}</h3>
                   <span className={`text-[10px] sm:text-[11px] block mt-1 font-mono ${
-                    isCurrent ? 'text-slate-300' : 'text-slate-500'
+                    isCurrent ? 'text-slate-300' : 'text-slate-600'
                   }`}>
                     {phase.slaDays}
                   </span>
@@ -239,11 +239,11 @@ export default function HowWeWorkPage() {
           <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-5">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-2xl bg-[#0284C7]/10 text-[#0284C7] flex items-center justify-center font-bold text-xl">
+                <div className="w-12 h-12 rounded-2xl bg-[#075985]/10 text-[#075985] flex items-center justify-center font-bold text-xl">
                   {currentPhase.id}
                 </div>
                 <div>
-                  <span className="text-xs text-[#0284C7] font-bold block">{currentPhase.subtitle}</span>
+                  <span className="text-xs text-[#075985] font-bold block">{currentPhase.subtitle}</span>
                   <h3 className="text-xl sm:text-2xl font-bold text-[#0D2137]">{currentPhase.title}</h3>
                 </div>
               </div>
@@ -254,13 +254,13 @@ export default function HowWeWorkPage() {
 
               <div className="bg-[#F8F9FA] border border-slate-200/80 rounded-2xl p-4 sm:p-5">
                 <h5 className="text-xs font-bold text-[#0D2137] uppercase tracking-wider mb-3 flex items-center gap-2">
-                  <Award className="w-4 h-4 text-[#0284C7] stroke-[2]" />
+                  <Award className="w-4 h-4 text-[#075985] stroke-[2]" />
                   مخرجات المرحلة المعتمدة (Deliverables):
                 </h5>
                 <ul className="space-y-2">
                   {currentPhase.deliverables?.map((item, idx) => (
                     <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-slate-700">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5 stroke-[2]" />
+                      <CheckCircle2 className="w-4 h-4 text-emerald-800 shrink-0 mt-0.5 stroke-[2]" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -268,13 +268,13 @@ export default function HowWeWorkPage() {
               </div>
 
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-4 border-t border-slate-100">
-                <div className="flex items-center gap-2 text-xs text-slate-500">
+                <div className="flex items-center gap-2 text-xs text-slate-600">
                   <Clock className="w-4 h-4 text-amber-600 stroke-[2]" />
                   <span>المدة الزمنية: <strong>{currentPhase.slaDays}</strong></span>
                 </div>
                 <Link
                   href="/contact#book"
-                  className="px-5 py-2.5 bg-[#0D2137] hover:bg-[#0284C7] text-white text-xs font-bold rounded-xl transition flex items-center justify-center gap-1.5"
+                  className="px-5 py-2.5 bg-[#0D2137] hover:bg-[#075985] text-white text-xs font-bold rounded-xl transition flex items-center justify-center gap-1.5"
                 >
                   بدء هذه المرحلة لمنشأتك
                   <ArrowLeft className="w-4 h-4 stroke-[2]" />
@@ -294,7 +294,7 @@ export default function HowWeWorkPage() {
                   }
                   alt={currentPhase.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
+                 width={1200} height={800} loading="lazy" decoding="async" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0D2137]/85 via-transparent to-transparent flex items-end p-5">
                   <div className="text-white">
                     <span className="text-[10px] text-[#0EA5E9] font-mono block">فريق فلو تيك - المقر الرئيسي بالرياض</span>
@@ -325,7 +325,7 @@ export default function HowWeWorkPage() {
               <div className="flex flex-wrap gap-3">
                 <Link
                   href="/contact#book"
-                  className="px-5 sm:px-6 py-2.5 sm:py-3 bg-[#0284C7] hover:bg-[#0EA5E9] text-white font-bold rounded-xl text-xs sm:text-sm shadow transition"
+                  className="px-5 sm:px-6 py-2.5 sm:py-3 bg-[#075985] hover:bg-[#0EA5E9] text-white font-bold rounded-xl text-xs sm:text-sm shadow transition"
                 >
                   احصل على التغطية التشغيلية لمنشأتك
                 </Link>

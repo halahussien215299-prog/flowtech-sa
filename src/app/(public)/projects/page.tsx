@@ -109,7 +109,7 @@ export default function ProjectsPage() {
         {!settings.enabled ? (
           /* Holding state if toggled OFF by admin */
           <div className="max-w-xl mx-auto p-8 sm:p-12 text-center bg-white rounded-3xl border border-slate-200 shadow-md space-y-4">
-            <div className="w-14 h-14 rounded-2xl bg-[#0284C7]/10 text-[#0284C7] flex items-center justify-center mx-auto">
+            <div className="w-14 h-14 rounded-2xl bg-[#075985]/10 text-[#075985] flex items-center justify-center mx-auto">
               <Briefcase className="w-7 h-7 stroke-[2]" />
             </div>
             <h2 className="text-xl sm:text-2xl font-bold text-[#0D2137]">
@@ -121,14 +121,14 @@ export default function ProjectsPage() {
             <div className="pt-2 flex justify-center gap-3">
               <Link
                 href="/contact"
-                className="px-6 py-2.5 bg-[#0284C7] hover:bg-[#0EA5E9] text-white text-xs font-bold rounded-xl transition shadow-xs"
+                className="px-6 py-2.5 bg-[#075985] hover:bg-[#0EA5E9] text-white text-xs font-bold rounded-xl transition shadow-xs"
               >
                 تواصل مع فريق العمليات
               </Link>
             </div>
           </div>
         ) : loading ? (
-          <div className="p-12 text-center text-xs text-slate-500">جارٍ تحميل مشاريع فلو تيك...</div>
+          <div className="p-12 text-center text-xs text-slate-600">جارٍ تحميل مشاريع فلو تيك...</div>
         ) : (
           <div className="space-y-8">
             {/* Category Filter Tabs */}
@@ -163,14 +163,14 @@ export default function ProjectsPage() {
                       src={prj.imageUrl || '/images/hero-architectural.png'}
                       alt={prj.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
-                    />
+                     width={1200} height={800} loading="lazy" decoding="async" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#0D2137]/90 via-[#0D2137]/30 to-transparent"></div>
 
                     <div className="absolute top-4 right-4 left-4 flex items-center justify-between">
                       <span className="px-3 py-1 rounded-full bg-[#0D2137]/80 backdrop-blur-md text-white text-xs font-bold border border-white/15">
                         {prj.category}
                       </span>
-                      <span className="px-3 py-1 rounded-full bg-emerald-600 text-white text-xs font-bold shadow-xs">
+                      <span className="px-3 py-1 rounded-full bg-emerald-700 text-white text-xs font-bold shadow-xs">
                         عقد سارٍ
                       </span>
                     </div>
@@ -187,7 +187,7 @@ export default function ProjectsPage() {
 
                   {/* Body Content */}
                   <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
-                    <div className="flex flex-wrap items-center gap-4 text-xs text-slate-500">
+                    <div className="flex flex-wrap items-center gap-4 text-xs text-slate-600">
                       <span className="flex items-center gap-1.5 font-bold text-[#0D2137]">
                         <MapPin className="w-4 h-4 text-amber-500" />
                         {prj.location}
@@ -195,7 +195,7 @@ export default function ProjectsPage() {
                       <span>•</span>
                       <span className="font-semibold">{prj.facilityType}</span>
                       <span>•</span>
-                      <span className="font-mono text-[#0284C7] font-bold">{prj.area}</span>
+                      <span className="font-mono text-[#075985] font-bold">{prj.area}</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -205,12 +205,12 @@ export default function ProjectsPage() {
                     {/* Scope Bullets */}
                     {prj.scopeOfWork && prj.scopeOfWork.length > 0 && (
                       <div className="space-y-2 bg-slate-50 p-4 rounded-2xl border border-slate-100">
-                        <span className="text-[11px] font-bold text-slate-500 block mb-1">
+                        <span className="text-[11px] font-bold text-slate-600 block mb-1">
                           أبرز الأعمال والأنظمة المدارة:
                         </span>
                         {prj.scopeOfWork.map((sc, scIdx) => (
                           <div key={scIdx} className="flex items-start gap-2 text-xs text-slate-700">
-                            <CheckCircle2 className="w-3.5 h-3.5 text-[#0284C7] shrink-0 mt-0.5" />
+                            <CheckCircle2 className="w-3.5 h-3.5 text-[#075985] shrink-0 mt-0.5" />
                             <span>{sc}</span>
                           </div>
                         ))}
@@ -225,7 +225,7 @@ export default function ProjectsPage() {
                             <span className="text-sm sm:text-base font-extrabold text-[#0D2137] font-mono block">
                               <AnimatedCounter value={m.value} />
                             </span>
-                            <span className="text-[10px] text-slate-500 block truncate mt-0.5">
+                            <span className="text-[10px] text-slate-600 block truncate mt-0.5">
                               {m.label}
                             </span>
                           </div>
@@ -240,7 +240,7 @@ export default function ProjectsPage() {
                       </span>
                       <Link
                         href="/contact#book"
-                        className="px-4 py-2 bg-[#0284C7] hover:bg-[#0EA5E9] text-white text-xs font-bold rounded-xl transition flex items-center gap-1.5 shadow-2xs"
+                        className="px-4 py-2 bg-[#075985] hover:bg-[#0EA5E9] text-white text-xs font-bold rounded-xl transition flex items-center gap-1.5 shadow-2xs"
                       >
                         <Calendar className="w-3.5 h-3.5" />
                         <span>طلب فحص لمنشأة مماثلة</span>
@@ -266,7 +266,7 @@ export default function ProjectsPage() {
           <div className="pt-2 flex flex-wrap justify-center gap-3">
             <Link
               href="/contact#book"
-              className="px-6 py-3 bg-[#0284C7] hover:bg-[#0EA5E9] text-white text-xs font-bold rounded-xl transition shadow-sm flex items-center gap-2 group"
+              className="px-6 py-3 bg-[#075985] hover:bg-[#0EA5E9] text-white text-xs font-bold rounded-xl transition shadow-sm flex items-center gap-2 group"
             >
               <FlipCalendarIcon className="w-4 h-4 text-white" />
               <span>حجز موعد فحص فوري بالرياض</span>
@@ -275,7 +275,7 @@ export default function ProjectsPage() {
               href="tel:0568514702"
               className="px-5 py-3 bg-white border border-slate-300 text-slate-800 text-xs font-bold rounded-xl hover:bg-slate-50 transition flex items-center gap-2"
             >
-              <Phone className="w-4 h-4 text-[#0284C7]" />
+              <Phone className="w-4 h-4 text-[#075985]" />
               <span className="font-mono dir-ltr">056 851 4702</span>
             </a>
           </div>

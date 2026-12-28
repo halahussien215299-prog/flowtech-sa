@@ -30,7 +30,7 @@ export default function BackToTop() {
       onClick={scrollToTop}
       title="الرجوع للأعلى"
       aria-label="الرجوع للأعلى"
-      className="fixed bottom-20 sm:bottom-8 right-4 sm:right-6 z-40 p-3 rounded-full bg-[#0D2137] text-white shadow-xl border border-white/20 hover:bg-[#0284C7] hover:scale-110 active:scale-95 transition-all duration-300 animate-fadeIn"
+      className="fixed bottom-20 sm:bottom-8 right-4 sm:right-6 z-40 p-3 rounded-full bg-[#0D2137] text-white shadow-xl border border-white/20 hover:bg-[#075985] hover:scale-110 active:scale-95 transition-[transform,opacity] duration-300 animate-fadeIn"
     >
       <ArrowUp className="w-5 h-5 stroke-[2]" />
     </button>

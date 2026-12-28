@@ -41,13 +41,13 @@ export default function SectorsPage() {
                   </div>
                   <div className="flex items-center gap-space-xs text-on-primary">
                     <span className="material-symbols-outlined text-secondary-container">speed</span>
-                    <span className="font-label-md text-label-md">اتفاقيات مستوى خدمة (SLA) ملزمة بدقة 99.8%</span>
+                    <span className="font-label-md text-label-md">اتفاقيات مستوى خدمة (SLA) ملزمة بدقة 15-30 دقيقة</span>
                   </div>
                 </div>
               </div>
               <div className="lg:col-span-5 relative">
                 <div className="relative rounded-xl overflow-hidden shadow-2xl bg-surface-container-highest/5">
-                  <img className="w-full h-[360px] object-cover" data-alt="Saudi professional engineers in smart facility control room with high tech dashboard screens monitoring HVAC systems and commercial property operations, wearing high-visibility engineering uniforms with Flow Tech badges, modern architectural aesthetic in Riyadh." src="/images/saudi-facilities.png" />
+                  <img className="w-full h-[360px] object-cover" data-alt="Saudi professional engineers in smart facility control room with high tech dashboard screens monitoring HVAC systems and commercial property operations, wearing high-visibility engineering uniforms with Flow Tech badges, modern architectural aesthetic in Riyadh." src="/images/saudi-facilities.png"  width={1200} height={800} loading="lazy" decoding="async" />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary-container via-transparent to-transparent"></div>
                   <div className="absolute bottom-4 right-4 left-4 p-space-md rounded-lg bg-primary/80 backdrop-blur-md text-on-primary flex items-center justify-between">
                     <div>
@@ -68,19 +68,19 @@ export default function SectorsPage() {
           <div className="max-w-[1320px] mx-auto px-gutter-mobile lg:px-margin">
             <div className="flex items-center justify-between overflow-x-auto py-space-sm gap-space-md no-scrollbar">
               <span className="font-label-sm text-label-sm text-on-surface-variant font-bold whitespace-nowrap pl-space-sm">انتقل للقطاع:</span>
-              <a className="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface text-on-surface hover:text-secondary hover:bg-surface-container transition-all whitespace-nowrap shadow-sm" href="#sector-real-estate">
+              <a className="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface text-on-surface hover:text-secondary hover:bg-surface-container transition-[transform,opacity] whitespace-nowrap shadow-sm" href="#sector-real-estate">
                 <span className="material-symbols-outlined text-[18px]">apartment</span>
                 <span className="font-label-md text-label-md">المجمعات العقارية والأملاك</span>
               </a>
-              <a className="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface text-on-surface hover:text-secondary hover:bg-surface-container transition-all whitespace-nowrap shadow-sm" href="#sector-medical">
+              <a className="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface text-on-surface hover:text-secondary hover:bg-surface-container transition-[transform,opacity] whitespace-nowrap shadow-sm" href="#sector-medical">
                 <span className="material-symbols-outlined text-[18px]">local_hospital</span>
                 <span className="font-label-md text-label-md">المراكز والعيادات الطبية</span>
               </a>
-              <a className="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface text-on-surface hover:text-secondary hover:bg-surface-container transition-all whitespace-nowrap shadow-sm" href="#sector-corporate">
+              <a className="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface text-on-surface hover:text-secondary hover:bg-surface-container transition-[transform,opacity] whitespace-nowrap shadow-sm" href="#sector-corporate">
                 <span className="material-symbols-outlined text-[18px]">corporate_fare</span>
                 <span className="font-label-md text-label-md">المقرات والمكاتب المؤسسية</span>
               </a>
-              <a className="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface text-on-surface hover:text-secondary hover:bg-surface-container transition-all whitespace-nowrap shadow-sm" href="#sector-fnb">
+              <a className="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface text-on-surface hover:text-secondary hover:bg-surface-container transition-[transform,opacity] whitespace-nowrap shadow-sm" href="#sector-fnb">
                 <span className="material-symbols-outlined text-[18px]">restaurant</span>
                 <span className="font-label-md text-label-md">المطاعم والمقاهي (F&amp;B)</span>
               </a>
@@ -136,7 +136,7 @@ export default function SectorsPage() {
                 </div>
                 <div className="lg:col-span-6 flex flex-col gap-space-md">
                   <div className="relative rounded-xl overflow-hidden shadow-md">
-                    <img className="w-full h-[320px] object-cover" data-alt="Modern luxury residential high-rise complex in Riyadh with pristine gardens, outdoor architectural lighting, glass facades, clean communal areas, and professional maintenance team performing inspections on water pumps and elevators." src="/images/saudi-facilities.png" />
+                    <img className="w-full h-[320px] object-cover" data-alt="Modern luxury residential high-rise complex in Riyadh with pristine gardens, outdoor architectural lighting, glass facades, clean communal areas, and professional maintenance team performing inspections on water pumps and elevators." src="/images/saudi-facilities.png"  width={1200} height={800} loading="lazy" decoding="async" />
                     <div className="absolute top-4 left-4 bg-primary text-on-primary px-space-md py-space-xs rounded-full font-label-sm text-label-sm shadow">
                       أكثر من 45 مجمعاً مُداراً
                     </div>
@@ -169,7 +169,7 @@ export default function SectorsPage() {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-start">
                 <div className="lg:col-span-6 order-2 lg:order-1 flex flex-col gap-space-md">
                   <div className="relative rounded-xl overflow-hidden shadow-md">
-                    <img className="w-full h-[320px] object-cover" data-alt="State-of-the-art medical clinic and hospital interior in Saudi Arabia showing clean room HVAC HEPA filtration duct inspection, sterile operating environment, ultra-clean clinical corridors, engineering team ensuring air quality standards." src="/images/specialized-hospital-riyadh.jpg" />
+                    <img className="w-full h-[320px] object-cover" data-alt="State-of-the-art medical clinic and hospital interior in Saudi Arabia showing clean room HVAC HEPA filtration duct inspection, sterile operating environment, ultra-clean clinical corridors, engineering team ensuring air quality standards." src="/images/specialized-hospital-riyadh.jpg"  width={1200} height={800} loading="lazy" decoding="async" />
                     <div className="absolute top-4 left-4 bg-error text-on-error px-space-md py-space-xs rounded-full font-label-sm text-label-sm shadow">
                       حرج تشغيلياً (Critical Facility)
                     </div>
@@ -284,7 +284,7 @@ export default function SectorsPage() {
                 </div>
                 <div className="lg:col-span-6 flex flex-col gap-space-md">
                   <div className="relative rounded-xl overflow-hidden shadow-md">
-                    <img className="w-full h-[320px] object-cover" data-alt="Sophisticated modern corporate office headquarters in King Abdullah Financial District Riyadh with open plan wooden acoustic panels, ergonomic workstations, central HVAC air diffusers, polished architectural finish, and IoT sensors." src="/images/saudi-facilities.png" />
+                    <img className="w-full h-[320px] object-cover" data-alt="Sophisticated modern corporate office headquarters in King Abdullah Financial District Riyadh with open plan wooden acoustic panels, ergonomic workstations, central HVAC air diffusers, polished architectural finish, and IoT sensors." src="/images/saudi-facilities.png"  width={1200} height={800} loading="lazy" decoding="async" />
                     <div className="absolute top-4 left-4 bg-secondary text-on-secondary px-space-md py-space-xs rounded-full font-label-sm text-label-sm shadow">
                       بيئات عمل مستدامة
                     </div>
@@ -317,7 +317,7 @@ export default function SectorsPage() {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-start">
                 <div className="lg:col-span-6 order-2 lg:order-1 flex flex-col gap-space-md">
                   <div className="relative rounded-xl overflow-hidden shadow-md">
-                    <img className="w-full h-[320px] object-cover" data-alt="Commercial restaurant kitchen and high end cafe dining space in Saudi Arabia, industrial stainless steel equipment, commercial exhaust hoods, walk in freezer refrigeration units, pristine hygiene and technical compliance." src="/images/saudi-facilities.png" />
+                    <img className="w-full h-[320px] object-cover" data-alt="Commercial restaurant kitchen and high end cafe dining space in Saudi Arabia, industrial stainless steel equipment, commercial exhaust hoods, walk in freezer refrigeration units, pristine hygiene and technical compliance." src="/images/saudi-facilities.png"  width={1200} height={800} loading="lazy" decoding="async" />
                     <div className="absolute top-4 left-4 bg-tertiary-container text-tertiary-fixed px-space-md py-space-xs rounded-full font-label-sm text-label-sm shadow">
                       استجابة طارئة خلال 45 دقيقة
                     </div>
@@ -399,12 +399,12 @@ export default function SectorsPage() {
                 </h2>
               </div>
               <p className="font-body-md text-body-md text-on-primary-container max-w-md">
-                تحليل مقارن لأداء أكثر من 180 منشأة وموقع عمل في مدينة الرياض خلال 12 شهراً من تطبيق نموذج الصيانة الاستباقية.
+                تحليل مقارن لأداء أكثر من منشآت وموقع عمل في مدينة الرياض خلال حسب ضمان المصنع من تطبيق نموذج الصيانة الاستباقية.
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
               {/*  Metric Card 1  */}
-              <div className="bg-primary/40 rounded-2xl p-space-xl flex flex-col justify-between card-hover-fx-dark border border-white/10 hover:border-[#0EA5E9]/50 transition-all duration-300">
+              <div className="bg-primary/40 rounded-2xl p-space-xl flex flex-col justify-between card-hover-fx-dark border border-white/10 hover:border-[#0EA5E9]/50 transition-[transform,opacity] duration-300">
                 <div>
                   <div className="flex items-center justify-between mb-space-md">
                     <span className="font-label-sm text-label-sm text-secondary-fixed bg-secondary-fixed/10 px-space-sm py-space-xs rounded">مجمع أبراج العليا المكتبي</span>
@@ -429,7 +429,7 @@ export default function SectorsPage() {
                 </div>
               </div>
               {/*  Metric Card 2  */}
-              <div className="bg-primary/40 rounded-2xl p-space-xl flex flex-col justify-between card-hover-fx-dark border border-white/10 hover:border-[#0EA5E9]/50 transition-all duration-300">
+              <div className="bg-primary/40 rounded-2xl p-space-xl flex flex-col justify-between card-hover-fx-dark border border-white/10 hover:border-[#0EA5E9]/50 transition-[transform,opacity] duration-300">
                 <div>
                   <div className="flex items-center justify-between mb-space-md">
                     <span className="font-label-sm text-label-sm text-secondary-fixed bg-secondary-fixed/10 px-space-sm py-space-xs rounded">مجمع عيادات تخصصية بالرياض</span>
@@ -454,7 +454,7 @@ export default function SectorsPage() {
                 </div>
               </div>
               {/*  Metric Card 3  */}
-              <div className="bg-primary/40 rounded-2xl p-space-xl flex flex-col justify-between card-hover-fx-dark border border-white/10 hover:border-[#0EA5E9]/50 transition-all duration-300">
+              <div className="bg-primary/40 rounded-2xl p-space-xl flex flex-col justify-between card-hover-fx-dark border border-white/10 hover:border-[#0EA5E9]/50 transition-[transform,opacity] duration-300">
                 <div>
                   <div className="flex items-center justify-between mb-space-md">
                     <span className="font-label-sm text-label-sm text-secondary-fixed bg-secondary-fixed/10 px-space-sm py-space-xs rounded">سلسلة مطاعم كبرى (26 فرعاً)</span>
@@ -496,12 +496,12 @@ export default function SectorsPage() {
                         src="/images/engineers-team.png"
                         alt="فريق مستشاري فلو تيك الهندسي لغرفة العمليات المركزية بالرياض"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                      />
+                       width={1200} height={800} loading="lazy" decoding="async" />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#0D2137]/90 via-[#0D2137]/30 to-transparent pointer-events-none" />
 
                       {/* Floating Header Badges */}
                       <div className="absolute top-3 right-3 left-3 flex items-center justify-between">
-                        <span className="inline-flex items-center gap-1.5 bg-[#0284C7] text-white text-[10px] sm:text-xs font-bold px-3 py-1 rounded-full shadow-md border border-white/20">
+                        <span className="inline-flex items-center gap-1.5 bg-[#075985] text-white text-[10px] sm:text-xs font-bold px-3 py-1 rounded-full shadow-md border border-white/20">
                           <ShieldCheck className="w-3.5 h-3.5 stroke-[2]" />
                           <span>معاينة هندسية ميدانية مجانية بالرياض</span>
                         </span>
@@ -533,7 +533,7 @@ export default function SectorsPage() {
                         className="flex items-center justify-between p-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 backdrop-blur-md transition group shadow-sm"
                       >
                         <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded-xl bg-[#0284C7] text-white flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                          <div className="w-10 h-10 rounded-xl bg-[#075985] text-white flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
                             <Phone className="w-5 h-5 stroke-[2]" />
                           </div>
                           <div>
@@ -553,7 +553,7 @@ export default function SectorsPage() {
                         className="flex items-center justify-between p-3.5 rounded-xl bg-emerald-950/40 hover:bg-emerald-900/50 border border-emerald-500/30 backdrop-blur-md transition group shadow-sm"
                       >
                         <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                          <div className="w-10 h-10 rounded-xl bg-emerald-700 text-white flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
                             <WhatsAppIcon className="w-5 h-5" size={20} />
                           </div>
                           <div>
@@ -588,17 +588,17 @@ export default function SectorsPage() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-space-md">
                       <div className="flex flex-col gap-space-xs">
                         <label className="font-label-md text-label-md text-on-surface">الاسم الكريم</label>
-                        <input className="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-space-md py-space-sm rounded-lg outline-none focus:bg-surface focus:ring-2 focus:ring-secondary transition-all" placeholder="مثال: م. سلطان السبيعي" required type="text" />
+                        <input className="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-space-md py-space-sm rounded-lg outline-none focus:bg-surface focus:ring-2 focus:ring-secondary transition-[transform,opacity]" placeholder="مثال: م. سلطان السبيعي" required type="text" />
                       </div>
                       <div className="flex flex-col gap-space-xs">
                         <label className="font-label-md text-label-md text-on-surface">رقم الجوال (السعودية)</label>
-                        <input className="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-space-md py-space-sm rounded-lg outline-none focus:bg-surface focus:ring-2 focus:ring-secondary transition-all" placeholder="05xxxxxxxx" required type="tel" />
+                        <input className="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-space-md py-space-sm rounded-lg outline-none focus:bg-surface focus:ring-2 focus:ring-secondary transition-[transform,opacity]" placeholder="05xxxxxxxx" required type="tel" />
                       </div>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-space-md">
                       <div className="flex flex-col gap-space-xs">
                         <label className="font-label-md text-label-md text-on-surface">قطاع المنشأة</label>
-                        <select className="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-space-md py-space-sm rounded-lg outline-none focus:bg-surface focus:ring-2 focus:ring-secondary transition-all">
+                        <select className="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-space-md py-space-sm rounded-lg outline-none focus:bg-surface focus:ring-2 focus:ring-secondary transition-[transform,opacity]">
                           <option value="real-estate">المجمعات العقارية والأملاك</option>
                           <option value="medical">المراكز والعيادات الطبية</option>
                           <option value="corporate">المقرات والمكاتب المؤسسية</option>
@@ -608,7 +608,7 @@ export default function SectorsPage() {
                       </div>
                       <div className="flex flex-col gap-space-xs">
                         <label className="font-label-md text-label-md text-on-surface">المدينة والموقع</label>
-                        <select className="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-space-md py-space-sm rounded-lg outline-none focus:bg-surface focus:ring-2 focus:ring-secondary transition-all">
+                        <select className="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-space-md py-space-sm rounded-lg outline-none focus:bg-surface focus:ring-2 focus:ring-secondary transition-[transform,opacity]">
                           <option value="riyadh">منطقة الرياض</option>
                           <option value="jeddah">الرياض ومكة المكرمة</option>
                           <option value="eastern">المنطقة الرياض (الرياض، الرياض)</option>
@@ -618,7 +618,7 @@ export default function SectorsPage() {
                     </div>
                     <div className="flex flex-col gap-space-xs">
                       <label className="font-label-md text-label-md text-on-surface">تفاصيل إضافية عن المنشأة والتحديات الحالية</label>
-                      <textarea className="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-space-md py-space-sm rounded-lg outline-none focus:bg-surface focus:ring-2 focus:ring-secondary transition-all" placeholder="مساحة المنشأة التقريبية، التحديات الفنية الحالية (مثل التكييف، التبريد، كفاءة الطاقة...)" rows={3}></textarea>
+                      <textarea className="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-space-md py-space-sm rounded-lg outline-none focus:bg-surface focus:ring-2 focus:ring-secondary transition-[transform,opacity]" placeholder="مساحة المنشأة التقريبية، التحديات الفنية الحالية (مثل التكييف، التبريد، كفاءة الطاقة...)" rows={3}></textarea>
                     </div>
                     <div className="flex items-center gap-space-xs">
                       <input className="w-4 h-4 rounded text-secondary" id="urgent-check" type="checkbox" />
@@ -626,7 +626,7 @@ export default function SectorsPage() {
                         طلب مستعجل: لدينا عطل تشغيلي حرج يتطلب زيارة خلال 24 ساعة.
                       </label>
                     </div>
-                    <button className="w-full bg-secondary hover:bg-on-secondary-container text-on-secondary font-headline-sm text-headline-sm py-space-md rounded-lg shadow-md transition-all flex items-center justify-center gap-space-sm cursor-pointer mt-space-sm" type="submit">
+                    <button className="w-full bg-secondary hover:bg-on-secondary-container text-on-secondary font-headline-sm text-headline-sm py-space-md rounded-lg shadow-md transition-[transform,opacity] flex items-center justify-center gap-space-sm cursor-pointer mt-space-sm" type="submit">
                       <span>تأكيد حجز المعاينة الميدانية</span>
                       <span className="material-symbols-outlined">arrow_back</span>
                     </button>

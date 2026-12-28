@@ -13,11 +13,11 @@ export default function AnimatedCounter({
   duration = 1800,
   className = '',
 }: AnimatedCounterProps) {
-  const [displayValue, setDisplayValue] = useState<string>('0');
+  const [displayValue, setDisplayValue] = useState<string>('');
   const [hasAnimated, setHasAnimated] = useState(false);
   const elementRef = useRef<HTMLSpanElement | null>(null);
 
-  const safeVal = value === undefined || value === null || value === 'undefined' ? '85+' : String(value);
+  const safeVal = value === undefined || value === null || value === 'undefined' ? '14 يومًا' : String(value);
 
   // Check if string contains comma separators
   const hasComma = safeVal.includes(',');
@@ -89,11 +89,11 @@ export default function AnimatedCounter({
   return (
     <span
       ref={elementRef}
-      className={`inline-block font-mono tracking-tight transition-all duration-300 will-change-transform ${
+      className={`inline-block font-mono tracking-tight transition-[transform,opacity] duration-300 will-change-transform ${
         hasAnimated ? 'scale-100 opacity-100' : 'scale-95 opacity-90'
       } ${className}`}
     >
-      {hasAnimated ? displayValue : (isNaN(numericTarget) ? safeVal : `${prefix}0${suffix}`)}
+      {displayValue || safeVal}
     </span>
   );
 }

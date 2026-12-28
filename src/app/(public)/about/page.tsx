@@ -18,7 +18,7 @@ export default function AboutPage() {
 <div className="flex-1 max-w-2xl flex flex-col gap-space-lg">
 <div className="inline-flex items-center gap-space-xs bg-surface-container-low px-space-md py-space-xs rounded-full shadow-sm">
 <span className="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
-<span className="font-label-sm text-label-sm text-secondary tracking-wide">الشركة السعودية الأولى في الحلول التشغيلية الذكية</span>
+<span className="font-label-sm text-label-sm text-secondary tracking-wide">صيانة وتشغيل وإدارة مرافق في الرياض</span>
 </div>
 <h1 className="font-headline-xl text-headline-xl text-primary leading-tight">
             شريكك التشغيلي الموثوق.. نحو استدامة منشآتك وكفاءتها
@@ -27,10 +27,10 @@ export default function AboutPage() {
             في <span className="font-semibold text-primary">فلو تيك</span>، نتجاوز النمط التقليدي للصيانة لنبتكر مفهوماً هندسياً وتشغيلياً متكاملاً لإدارة المرافق والمنشآت الحيوية في المملكة العربية السعودية، مسخرين التقنيات المتقدمة لضمان استمرارية الأعمال وحماية القيمة الرأسمالية لأصولكم.
           </p>
 <div className="flex flex-wrap items-center gap-space-md pt-space-sm">
-<a className="inline-flex items-center justify-center bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-md text-label-md px-space-xl py-space-md rounded-lg shadow-md hover:shadow-xl transition-all duration-300" href="/contact#book">
+<a className="inline-flex items-center justify-center bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-md text-label-md px-space-xl py-space-md rounded-lg shadow-md hover:shadow-xl transition-[transform,opacity] duration-300" href="/contact#book">
               استكشف خدماتنا التشغيلية
             </a>
-<a className="inline-flex items-center justify-center bg-surface-container-lowest hover:bg-surface-container text-primary font-label-md text-label-md px-space-xl py-space-md rounded-lg shadow-sm transition-all duration-300" href="/contact#book">
+<a className="inline-flex items-center justify-center bg-surface-container-lowest hover:bg-surface-container text-primary font-label-md text-label-md px-space-xl py-space-md rounded-lg shadow-sm transition-[transform,opacity] duration-300" href="/contact#book">
               تحميل الملف التعريفي (PDF)
             </a>
 </div>
@@ -51,7 +51,7 @@ export default function AboutPage() {
 </div>
 <div className="flex items-center gap-space-xs">
 <span className="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
-<span>ضمان 14 يوماً معتمد</span>
+<span>ضمان 14 يومًا</span>
 </div>
 </div>
 </div>
@@ -78,7 +78,7 @@ export default function AboutPage() {
 {/*  Visual Presentation with Image 7  */}
 <div className="lg:col-span-6 relative">
 <div className="relative rounded-xl overflow-hidden shadow-xl aspect-[16/10] bg-surface-container-highest">
-<img alt="غرفة اجتماعات تنفيذية بمقر شركة فلو تيك تطل على أفق الرياض" className="w-full h-full object-cover" src="/images/executive-boardroom.png"/>
+<img alt="غرفة اجتماعات تنفيذية بمقر شركة فلو تيك تطل على أفق الرياض" className="w-full h-full object-cover" src="/images/executive-boardroom.png" width={1200} height={800} loading="lazy" decoding="async" />
 <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
 <div className="absolute bottom-6 right-6 left-6 text-on-primary flex items-end justify-between">
 <div>
@@ -96,7 +96,7 @@ export default function AboutPage() {
 <span className="material-symbols-outlined text-[28px]">insights</span>
 </div>
 <div>
-<p className="font-headline-sm text-headline-sm text-primary">+15,000</p>
+<p className="font-headline-sm text-headline-sm text-primary">أوامر عمل رقمية</p>
 <p className="font-body-sm text-body-sm text-on-surface-variant">أمر عمل تم تحليله وأتمتته بالكامل</p>
 </div>
 </div>
@@ -152,7 +152,7 @@ export default function AboutPage() {
 </div>
 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
 {/*  Pillar 1  */}
-<div className="bg-surface-container-lowest p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between gap-space-lg group">
+<div className="bg-surface-container-lowest p-space-xl rounded-xl shadow-sm hover:shadow-md transition-[transform,opacity] duration-300 flex flex-col justify-between gap-space-lg group">
 <div className="flex flex-col gap-space-md">
 <div className="w-14 h-14 rounded-xl bg-surface-container-low flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors duration-300">
 <span className="material-symbols-outlined text-[30px]">receipt_long</span>
@@ -168,7 +168,7 @@ export default function AboutPage() {
 </div>
 </div>
 {/*  Pillar 2  */}
-<div className="bg-surface-container-lowest p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between gap-space-lg group">
+<div className="bg-surface-container-lowest p-space-xl rounded-xl shadow-sm hover:shadow-md transition-[transform,opacity] duration-300 flex flex-col justify-between gap-space-lg group">
 <div className="flex flex-col gap-space-md">
 <div className="w-14 h-14 rounded-xl bg-surface-container-low flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors duration-300">
 <span className="material-symbols-outlined text-[30px]">engineering</span>
@@ -184,7 +184,7 @@ export default function AboutPage() {
 </div>
 </div>
 {/*  Pillar 3  */}
-<div className="bg-surface-container-lowest p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between gap-space-lg group">
+<div className="bg-surface-container-lowest p-space-xl rounded-xl shadow-sm hover:shadow-md transition-[transform,opacity] duration-300 flex flex-col justify-between gap-space-lg group">
 <div className="flex flex-col gap-space-md">
 <div className="w-14 h-14 rounded-xl bg-surface-container-low flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors duration-300">
 <span className="material-symbols-outlined text-[30px]">speed</span>
@@ -200,12 +200,12 @@ export default function AboutPage() {
 </div>
 </div>
 {/*  Pillar 4  */}
-<div className="bg-surface-container-lowest p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between gap-space-lg group">
+<div className="bg-surface-container-lowest p-space-xl rounded-xl shadow-sm hover:shadow-md transition-[transform,opacity] duration-300 flex flex-col justify-between gap-space-lg group">
 <div className="flex flex-col gap-space-md">
 <div className="w-14 h-14 rounded-xl bg-surface-container-low flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors duration-300">
 <span className="material-symbols-outlined text-[30px]">security</span>
 </div>
-<h3 className="font-headline-sm text-headline-sm text-primary">ضمان 14 يوماً معتمد</h3>
+<h3 className="font-headline-sm text-headline-sm text-primary">ضمان 14 يومًا</h3>
 <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
               نثق بجودة عمل مهندسينا؛ لذلك نقدم ضماناً خطياً لمدة 14 يوماً على كافة الخدمات التشغيلية وأوامر الإصلاح المنفذة دون أي تكلفة إضافية.
             </p>
@@ -234,53 +234,53 @@ export default function AboutPage() {
           </p>
 </div>
 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg">
-  <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 backdrop-blur-md p-space-xl rounded-2xl flex flex-col justify-between gap-space-md card-hover-fx-dark transition-all duration-300 group">
+  <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 backdrop-blur-md p-space-xl rounded-2xl flex flex-col justify-between gap-space-md card-hover-fx-dark transition-[transform,opacity] duration-300 group">
     <div className="flex items-center justify-between text-secondary-container">
       <span className="material-symbols-outlined text-[28px] text-[#0EA5E9] group-hover:scale-110 transition-transform">verified_user</span>
       <span className="font-label-sm text-label-sm bg-[#0EA5E9]/15 border border-[#0EA5E9]/20 px-space-sm py-0.5 rounded-lg text-[#5bb8fe] font-bold">اتفاقيات SLA</span>
     </div>
     <div>
       <p className="font-headline-xl text-headline-xl text-white font-bold font-mono">
-        <AnimatedCounter value="99.4%" />
+        <AnimatedCounter value="15-30 دقيقة" />
       </p>
       <p className="font-body-sm text-body-sm text-slate-300 mt-space-xs">نسبة الالتزام بالوقت وجودة التنفيذ</p>
     </div>
   </div>
 
-  <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 backdrop-blur-md p-space-xl rounded-2xl flex flex-col justify-between gap-space-md card-hover-fx-dark transition-all duration-300 group">
+  <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 backdrop-blur-md p-space-xl rounded-2xl flex flex-col justify-between gap-space-md card-hover-fx-dark transition-[transform,opacity] duration-300 group">
     <div className="flex items-center justify-between text-secondary-container">
       <span className="material-symbols-outlined text-[28px] text-[#0EA5E9] group-hover:scale-110 transition-transform">corporate_fare</span>
       <span className="font-label-sm text-label-sm bg-[#0EA5E9]/15 border border-[#0EA5E9]/20 px-space-sm py-0.5 rounded-lg text-[#5bb8fe] font-bold">محفظة الأصول</span>
     </div>
     <div>
       <p className="font-headline-xl text-headline-xl text-white font-bold font-mono">
-        <AnimatedCounter value="120+" />
+        <AnimatedCounter value="الرياض" />
       </p>
       <p className="font-body-sm text-body-sm text-slate-300 mt-space-xs">منشأة ومجمع تجاري واستراتيجي تحت إدارتنا</p>
     </div>
   </div>
 
-  <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 backdrop-blur-md p-space-xl rounded-2xl flex flex-col justify-between gap-space-md card-hover-fx-dark transition-all duration-300 group">
+  <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 backdrop-blur-md p-space-xl rounded-2xl flex flex-col justify-between gap-space-md card-hover-fx-dark transition-[transform,opacity] duration-300 group">
     <div className="flex items-center justify-between text-secondary-container">
       <span className="material-symbols-outlined text-[28px] text-[#0EA5E9] group-hover:scale-110 transition-transform">task_alt</span>
       <span className="font-label-sm text-label-sm bg-[#0EA5E9]/15 border border-[#0EA5E9]/20 px-space-sm py-0.5 rounded-lg text-[#5bb8fe] font-bold">العمليات الرقمية</span>
     </div>
     <div>
       <p className="font-headline-xl text-headline-xl text-white font-bold font-mono">
-        <AnimatedCounter value="15,000+" />
+        <AnimatedCounter value="أوامر عمل رقمية" />
       </p>
       <p className="font-body-sm text-body-sm text-slate-300 mt-space-xs">أمر عمل تشغيلي منجز ومؤتمت بالكامل</p>
     </div>
   </div>
 
-  <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 backdrop-blur-md p-space-xl rounded-2xl flex flex-col justify-between gap-space-md card-hover-fx-dark transition-all duration-300 group">
+  <div className="bg-[#0A192F]/80 border border-white/10 hover:border-[#0EA5E9]/50 backdrop-blur-md p-space-xl rounded-2xl flex flex-col justify-between gap-space-md card-hover-fx-dark transition-[transform,opacity] duration-300 group">
     <div className="flex items-center justify-between text-secondary-container">
       <span className="material-symbols-outlined text-[28px] text-[#0EA5E9] group-hover:scale-110 transition-transform">groups</span>
       <span className="font-label-sm text-label-sm bg-[#0EA5E9]/15 border border-[#0EA5E9]/20 px-space-sm py-0.5 rounded-lg text-[#5bb8fe] font-bold">فريق العمل</span>
     </div>
     <div>
       <p className="font-headline-xl text-headline-xl text-white font-bold font-mono">
-        <AnimatedCounter value="85+" />
+        <AnimatedCounter value="14 يومًا" />
       </p>
       <p className="font-body-sm text-body-sm text-slate-300 mt-space-xs">مهندس وفني مرخص ومعتمد ميدانياً</p>
     </div>
@@ -367,10 +367,10 @@ export default function AboutPage() {
           </p>
 </div>
 <div className="relative z-10 flex flex-col sm:flex-row items-center gap-space-md w-full lg:w-auto">
-<a className="w-full sm:w-auto inline-flex items-center justify-center bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-md text-label-md px-space-xl py-space-md rounded-lg shadow-md hover:shadow-xl transition-all duration-300" href="/contact#book">
+<a className="w-full sm:w-auto inline-flex items-center justify-center bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-md text-label-md px-space-xl py-space-md rounded-lg shadow-md hover:shadow-xl transition-[transform,opacity] duration-300" href="/contact#book">
             تواصل مع خبرائنا
           </a>
-<a className="w-full sm:w-auto inline-flex items-center justify-center bg-surface-container-highest/15 hover:bg-surface-container-highest/25 text-on-primary font-label-md text-label-md px-space-xl py-space-md rounded-lg transition-all duration-300" href="/contact#book">
+<a className="w-full sm:w-auto inline-flex items-center justify-center bg-surface-container-highest/15 hover:bg-surface-container-highest/25 text-on-primary font-label-md text-label-md px-space-xl py-space-md rounded-lg transition-[transform,opacity] duration-300" href="/contact#book">
             طلب معاينة ميدانية
           </a>
 </div>
