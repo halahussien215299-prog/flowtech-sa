@@ -5,7 +5,7 @@
   "installCommand": "npm install --legacy-peer-deps",
   "rewrites": [
     {
-      "source": "/((?!api/|assets/|src/assets/|og-flow.jpg|robots.txt|sitemap.xml|llms.txt).*)",
+      "source": "/(.*)",
       "destination": "/index.html"
     }
   ],
