@@ -2,7 +2,7 @@ import type { SiteDictionary } from '../types';
 
 export const dictionary: SiteDictionary = {
   meta: {
-    siteName: 'Flow | فلو ٹیک اور فلو ڈیزائن',
+    siteName: "Flow Holding | فلو القابضة",
     city: 'ریاض',
     country: 'سعودی عرب',
     skipToContent: 'براہِ راست اصل مواد پر جائیں',
@@ -11,19 +11,19 @@ export const dictionary: SiteDictionary = {
   },
   routes: {
     gateway: {
-      title: 'Flow — ریاض میں Flow Tech اور Flow Design کا گیٹ وے',
+      title: "Flow Holding — ریاض میں Flow Tech اور Flow Design",
       description:
-        'ریاض میں اپنے منصوبے کا درست راستہ منتخب کریں: مینٹیننس، آپریشنز، کنٹریکٹنگ اور پرزوں کے لیے Flow Tech، یا ڈیزائن، فساڈز اور آؤٹ ڈور اسپیس کے لیے Flow Design۔',
+        "Flow Holding (فلو القابضة) ریاض میں Flow Tech اور Flow Design کی بنیادی کمپنی ہے: Flow Tech سہولتوں کے انتظام، دیکھ بھال، ٹھیکے اور اسپیئر پارٹس کے لیے، اور Flow Design اندرونی ڈیزائن، اگواڑے، کچن، پول اور لینڈ اسکیپ ڈیزائن و تعمیر کے لیے۔",
       ogImageAlt: 'ریاض میں Flow Tech اور Flow Design کی نمائندگی کرتی جدید عمارت',
     },
     tech: {
-      title: 'Flow Tech — ریاض میں مینٹیننس، آپریشنز، کنٹریکٹنگ اور اسپیئر پارٹس',
+      title: "Flow Tech — ریاض میں مینٹیننس، آپریشنز، کنٹریکٹنگ اور اسپیئر پارٹس · Flow Holding کی ایک کمپنی",
       description:
         'ریاض میں Flow Tech: سہولتوں کا انتظام، حفاظتی اور ہنگامی مرمت، اسمارٹ آپریشنز، کنٹریکٹنگ، اور نایاب اسپیئر پارٹس کی فراہمی۔',
       ogImageAlt: 'ریاض میں Flow Tech مینٹیننس اور کنٹریکٹنگ خدمات',
     },
     design: {
-      title: 'Flow Design — ریاض میں انٹیریئر، فساڈز، کچن اور پول ڈیزائن',
+      title: "Flow Design — ریاض میں انٹیریئر، فساڈز، کچن اور پول ڈیزائن · Flow Holding کی ایک کمپنی",
       description:
         'ریاض میں Flow Design: انٹیریئر اور ایکسٹیریئر ڈیزائن، لینڈ اسکیپ، ہارڈ اسکیپ، کچن، پول، باغات اور فوارے، قابلِ دیکھ بھال ڈیزائن کے اصول کے ساتھ۔',
       ogImageAlt: 'ریاض میں Flow Design انٹیریئر اور فساڈ ڈیزائن',
@@ -42,7 +42,7 @@ export const dictionary: SiteDictionary = {
     },
   },
   header: {
-    brandGateway: 'Flow | فلو',
+    brandGateway: "Flow Holding",
     brandTech: 'Flow Tech | فلو ٹیک',
     brandDesign: 'Flow Design | فلو ڈیزائن',
     navAriaLabel: 'مرکزی نیویگیشن',
@@ -50,8 +50,8 @@ export const dictionary: SiteDictionary = {
     openMenuAria: 'مینو کھولیں',
     closeMenuAria: 'مینو بند کریں',
     gatewayPortalLink: 'دونوں کمپنیوں کا گیٹ وے',
-    sisterToDesign: 'Flow Design',
-    sisterToTech: 'Flow Tech',
+    sisterToDesign: "Flow Design — Flow Holding کی ایک کمپنی",
+    sisterToTech: "Flow Tech — Flow Holding کی ایک کمپنی",
     techNav: {
       services: 'خدمات',
       workflow: 'طریقۂ کار',
@@ -78,8 +78,8 @@ export const dictionary: SiteDictionary = {
     gatewayCtaWhatsapp: 'السلام علیکم Flow ریاض، میں Flow Tech اور Flow Design کے بارے میں جاننا چاہتا ہوں۔',
   },
   gateway: {
-    eyebrow: 'ریاض · ایک نظام کے تحت دو خودمختار کمپنیاں',
-    heading: 'آج اپنے منصوبے کے لیے درست راستہ منتخب کریں',
+    eyebrow: "ریاض · Flow Holding کی کمپنیاں",
+    heading: "Flow Holding کے تحت دو کمپنیاں۔",
     subtitle:
       'ریاض میں Flow Tech اور Flow Design ایک ہی گروتھ ٹری میں مل کر کام کرتی ہیں: ہم ایسے انٹیریئر، فساڈز اور ہارڈ اسکیپ بناتے ہیں جو آسانی سے برقرار رکھے جا سکیں، اور مینٹیننس، آپریشنز و اسپیئر پارٹس سے عمارتوں کی قدر محفوظ رکھتے ہیں۔',
     techSlogan: 'Flow Tech — پائیدار مینٹیننس، مکمل اطمینان',
@@ -97,10 +97,10 @@ export const dictionary: SiteDictionary = {
     locationLine: 'ریاض — ہم ریاض میں منصوبوں کی خدمت کرتے ہیں؛ اپنے علاقے کی تصدیق کے لیے رابطہ کریں',
     emergencyNote: 'ہنگامی درخواستیں واٹس ایپ کے ذریعے',
     floatingCtaLabel: 'واٹس ایپ پر رابطہ',
-    floatingCtaAria: 'واٹس ایپ نمبر 0568514702 پر مینٹیننس کی درخواست کریں',
+    floatingCtaAria: 'واٹس ایپ نمبر 0592351040 پر مینٹیننس کی درخواست کریں',
     floatingCtaWhatsapp: 'السلام علیکم Flow Tech، مجھے ریاض میں مینٹیننس سروس درکار ہے۔',
     floatingDesignCtaLabel: 'واٹس ایپ پر ڈیزائن درخواست',
-    floatingDesignCtaAria: 'واٹس ایپ نمبر 0568514702 پر Flow Design سے ڈیزائن اور تکمیل کی درخواست کریں',
+    floatingDesignCtaAria: 'واٹس ایپ نمبر 0592351040 پر Flow Design سے ڈیزائن اور تکمیل کی درخواست کریں',
     floatingDesignCtaWhatsapp:
       'السلام علیکم Flow Design ٹیم ریاض، میں ڈیزائن اور تکمیل کی خدمت کے لیے درخواست دینا چاہتا ہوں۔',
     defaultWhatsappMessage:
@@ -306,7 +306,7 @@ export const dictionary: SiteDictionary = {
             id: 'int-1',
             title: 'گرم قدرتی مٹیریل کے ساتھ جدید استقبالیہ',
             style: 'انٹیریئر · پرسکون جدید',
-            description: 'لکڑی، پتھر اور متوازن روشنی کے ساتھ مینٹیننس تک آسان رسائی۔',
+            description: "Flow Holding (فلو القابضة) ریاض میں Flow Tech اور Flow Design کی بنیادی کمپنی ہے: Flow Tech سہولتوں کے انتظام، دیکھ بھال، ٹھیکے اور اسپیئر پارٹس کے لیے، اور Flow Design اندرونی ڈیزائن، اگواڑے، کچن، پول اور لینڈ اسکیپ ڈیزائن و تعمیر کے لیے۔",
           },
           {
             id: 'int-2',
@@ -442,7 +442,7 @@ export const dictionary: SiteDictionary = {
   previousWork: {
     eyebrow: 'کنٹریکٹنگ · مینٹیننس اور آپریشنز',
     title: 'سابقہ کام',
-    subtitle: 'کنٹریکٹنگ، مینٹیننس اور آپریشنز کے سابقہ کاموں میں شامل ادارے۔',
+    subtitle: "Flow Holding، Flow Tech اور Flow Design کی بنیادی کمپنی ہے۔ اپنی ضرورت کے مطابق کمپنی منتخب کریں: انتظام، دیکھ بھال اور ٹھیکے، یا ڈیزائن، تعمیر، اگواڑے اور بیرونی جگہیں۔",
     marqueeHint: 'ماؤس، ٹچ یا کی بورڈ فوکس پر پٹی خود بخود رک جاتی ہے۔',
     filterAria: 'زمرے کے لحاظ سے سابقہ کام فلٹر کریں',
     countLabel: '«{tab}» میں دکھائے گئے: {count}',
@@ -596,7 +596,7 @@ export const dictionary: SiteDictionary = {
           'ریاض میں Flow ایکوسسٹم کا نقطۂ آغاز: ذہین انجینئرنگ ڈیزائن اور طویل المدتی دیکھ بھال کا حسین امتزاج۔',
         highlights: [
           'یکجا سوچ: قابلِ دیکھ بھال ڈیزائن اور قدر محفوظ رکھنے والی مینٹیننس',
-          'واٹس ایپ 0568514702 کے ذریعے ریاض میں ایک ہی رابطہ مرکز',
+          'واٹس ایپ 0592351040 کے ذریعے ریاض میں ایک ہی رابطہ مرکز',
           'مستقبل کی مرمت اور تعطل میں نمایاں کمی',
         ],
         keywords: ['Flow', 'مینٹیننس', 'ڈیزائن', 'ریاض'],
@@ -882,7 +882,7 @@ export const dictionary: SiteDictionary = {
       {
         id: 'faq-how-to-start',
         question: 'کوٹیشن یا سائٹ معائنے کا آغاز کیسے کروں؟',
-        answer: 'سب سے تیز طریقہ واٹس ایپ 0568514702 پر علاقہ اور منصوبے کی قسم بتانا ہے۔ جائزے کے بعد باضابطہ پیشکش دی جائے گی۔',
+        answer: 'سب سے تیز طریقہ واٹس ایپ 0592351040 پر علاقہ اور منصوبے کی قسم بتانا ہے۔ جائزے کے بعد باضابطہ پیشکش دی جائے گی۔',
         relatedCompany: 'براہِ راست رابطہ',
       },
     ],
@@ -950,10 +950,10 @@ export const dictionary: SiteDictionary = {
     },
   },
   footer: {
-    brandGateway: 'Flow | فلو',
+    brandGateway: "Flow Holding",
     brandTech: 'Flow Tech',
     brandDesign: 'Flow Design',
-    sloganGateway: 'زندگی کے لیے ڈیزائن، دوام کے لیے دیکھ بھال',
+    sloganGateway: "Flow Holding — ریاض میں Flow Tech اور Flow Design کی بنیادی کمپنی۔",
     sloganTech: 'پائیدار مینٹیننس، مکمل اطمینان',
     sloganDesign: 'زندگی کے لیے ڈیزائن، دیکھ بھال کے لیے تعمیر',
     brandBlurb: 'ریاض کا ایک مربوط نظام جو Flow Tech اور Flow Design کو ایک ساتھ لاتا ہے۔',
@@ -1042,7 +1042,7 @@ export const dictionary: SiteDictionary = {
         },
         {
           heading: '6. رابطہ',
-          paragraphs: ['رازداری کے حوالے سے کسی بھی سوال کے لیے ریاض میں واٹس ایپ یا فون 0568514702 پر رابطہ کریں۔'],
+          paragraphs: ['رازداری کے حوالے سے کسی بھی سوال کے لیے ریاض میں واٹس ایپ یا فون 0592351040 پر رابطہ کریں۔'],
         },
       ],
     },

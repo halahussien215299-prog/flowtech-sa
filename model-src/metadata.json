@@ -1,6 +1,8 @@
 {
-  "name": "فلو | Flow — شجرة النمو التفاعلية",
-  "description": "منصة تفاعلية تستعرض منظومة فلو في الرياض: فلو تك للصيانة والتشغيل وإدارة المرافق وتوريد قطع الغيار، وفلو ديزاين للتصميم الداخلي والتنفيذ والواجهات والمساحات الخضراء.",
+  "name": "فلو القابضة | Flow Holding",
+  "description": "فلو القابضة هي الشركة الأم لفلو تك وفلو ديزاين في الرياض: فلو تك للصيانة والتشغيل والمقاولات وتوريد القطع، وفلو ديزاين للتصميم والتنفيذ والواجهات والمساحات الخارجية.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

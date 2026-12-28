@@ -2,7 +2,7 @@ import type { SiteDictionary } from '../types';
 
 export const dictionary: SiteDictionary = {
   meta: {
-    siteName: 'Flow | Flow Tech & Flow Design',
+    siteName: "Flow Holding | فلو القابضة",
     city: 'Riyad',
     country: 'Arabie saoudite',
     skipToContent: 'Aller au contenu principal',
@@ -11,19 +11,19 @@ export const dictionary: SiteDictionary = {
   },
   routes: {
     gateway: {
-      title: 'Flow — Portail Flow Tech & Flow Design à Riyad',
+      title: "Flow Holding — Flow Tech et Flow Design à Riyad",
       description:
-        'Choisissez votre parcours à Riyad : Flow Tech pour la maintenance, l’exploitation et les pièces détachées, ou Flow Design pour l’architecture intérieure et les façades.',
+        "Flow Holding (فلو القابضة) est la société mère de Flow Tech et Flow Design à Riyad : Flow Tech pour l’exploitation, la maintenance, les travaux et les pièces détachées, et Flow Design pour la conception et la réalisation d’intérieurs, façades, cuisines, piscines et espaces extérieurs.",
       ogImageAlt: 'Architecture contemporaine à Riyad représentant Flow Tech et Flow Design',
     },
     tech: {
-      title: 'Flow Tech — Maintenance, exploitation et pièces détachées à Riyad',
+      title: "Flow Tech — Maintenance, exploitation et pièces détachées à Riyad · une société de Flow Holding",
       description:
         'Flow Tech à Riyad : gestion technique, maintenance préventive et urgente, exploitation intelligente, travaux et approvisionnement en pièces rares via WhatsApp.',
       ogImageAlt: 'Flow Tech maintenance, exploitation et travaux techniques à Riyad',
     },
     design: {
-      title: 'Flow Design — Intérieurs, façades, cuisines et piscines à Riyad',
+      title: "Flow Design — Intérieurs, façades, cuisines et piscines à Riyad · une société de Flow Holding",
       description:
         'Flow Design à Riyad : architecture intérieure et extérieure, façades, paysage, minéral, cuisines, piscines, jardins et fontaines conçus pour durer.',
       ogImageAlt: 'Flow Design intérieurs, façades et aménagements extérieurs à Riyad',
@@ -42,7 +42,7 @@ export const dictionary: SiteDictionary = {
     },
   },
   header: {
-    brandGateway: 'Flow',
+    brandGateway: "Flow Holding",
     brandTech: 'Flow Tech',
     brandDesign: 'Flow Design',
     navAriaLabel: 'Navigation principale',
@@ -50,8 +50,8 @@ export const dictionary: SiteDictionary = {
     openMenuAria: 'Ouvrir le menu',
     closeMenuAria: 'Fermer le menu',
     gatewayPortalLink: 'Portail des deux sociétés',
-    sisterToDesign: 'Flow Design',
-    sisterToTech: 'Flow Tech',
+    sisterToDesign: "Flow Design — une société de Flow Holding",
+    sisterToTech: "Flow Tech — une société de Flow Holding",
     techNav: {
       services: 'Services',
       workflow: 'Processus',
@@ -78,8 +78,8 @@ export const dictionary: SiteDictionary = {
     gatewayCtaWhatsapp: 'Bonjour Flow Riyad, je souhaite des informations sur Flow Tech et Flow Design.',
   },
   gateway: {
-    eyebrow: 'Riyad · Deux sociétés indépendantes au sein d’un même écosystème',
-    heading: 'Choisissez le parcours adapté à votre projet',
+    eyebrow: "Riyad · Sociétés de Flow Holding",
+    heading: "Deux sociétés sous Flow Holding.",
     subtitle:
       'À Riyad, Flow Tech et Flow Design évoluent dans un même arbre de croissance : concevoir des espaces durables et faciles à entretenir tout en préservant les bâtiments par la maintenance et l’approvisionnement en pièces.',
     techSlogan: 'Flow Tech — une maintenance durable, l’esprit tranquille',
@@ -97,10 +97,10 @@ export const dictionary: SiteDictionary = {
     locationLine: 'Riyad — nous intervenons à Riyad ; écrivez-nous pour confirmer votre secteur',
     emergencyNote: 'Demandes urgentes via WhatsApp',
     floatingCtaLabel: 'Écrire sur WhatsApp',
-    floatingCtaAria: 'Demander une maintenance sur WhatsApp au 0568514702',
+    floatingCtaAria: 'Demander une maintenance sur WhatsApp au 0592351040',
     floatingCtaWhatsapp: 'Bonjour Flow Tech, je souhaite une intervention de maintenance à Riyad.',
     floatingDesignCtaLabel: 'Demander un design (WhatsApp)',
-    floatingDesignCtaAria: 'Demander un projet de design et d’exécution à Flow Design sur WhatsApp au 0568514702',
+    floatingDesignCtaAria: 'Demander un projet de design et d’exécution à Flow Design sur WhatsApp au 0592351040',
     floatingDesignCtaWhatsapp:
       'Bonjour l’équipe Flow Design à Riyad, je souhaite demander un service de design et d’exécution.',
     defaultWhatsappMessage:
@@ -218,7 +218,7 @@ export const dictionary: SiteDictionary = {
   previousWork: {
     eyebrow: 'Travaux · Maintenance & exploitation',
     title: 'Références',
-    subtitle: 'Organisations mentionnées dans le cadre de travaux antérieurs de contracting et maintenance.',
+    subtitle: "Flow Holding est la société mère de Flow Tech et Flow Design. Choisissez la société adaptée : exploitation, maintenance et travaux, ou conception, réalisation, façades et espaces extérieurs.",
     marqueeHint: 'Mise en pause automatique au survol, au toucher ou au focus clavier.',
     filterAria: 'Filtrer les références par catégorie',
     countLabel: 'Affiché dans « {tab} » : {count}',
@@ -295,7 +295,7 @@ export const dictionary: SiteDictionary = {
       { id: 'social', label: 'Réseaux' },
     ],
     nodes: [
-      { id: 'flow-root', title: 'Flow', subtitle: 'Conçu pour vivre, maintenu pour durer', categoryLabel: 'Noyau central', description: 'Écosystème intégré à Riyad unissant design réfléchi et maintenance durable.', highlights: ['Design maintenable + maintenance préservatrice', 'Contact unique WhatsApp 0568514702', 'Moins d’imprévus techniques'], keywords: ['Flow', 'maintenance', 'design', 'Riyad'], ctaLabel: 'Contacter Flow', whatsappMessage: 'Bonjour, je souhaite en savoir plus sur Flow Tech et Flow Design à Riyad.' },
+      { id: 'flow-root', title: 'Flow', subtitle: 'Conçu pour vivre, maintenu pour durer', categoryLabel: 'Noyau central', description: 'Écosystème intégré à Riyad unissant design réfléchi et maintenance durable.', highlights: ['Design maintenable + maintenance préservatrice', 'Contact unique WhatsApp 0592351040', 'Moins d’imprévus techniques'], keywords: ['Flow', 'maintenance', 'design', 'Riyad'], ctaLabel: 'Contacter Flow', whatsappMessage: 'Bonjour, je souhaite en savoir plus sur Flow Tech et Flow Design à Riyad.' },
       { id: 'flow-tech', title: 'Flow Tech', subtitle: 'Maintenance durable, esprit tranquille', categoryLabel: 'Société 01', description: 'Facility management, maintenance, exploitation intelligente et pièces rares.', highlights: ['Équipes techniques spécialisées', 'Rapports documentés', 'Approvisionnement vérifié'], keywords: ['maintenance', 'pièces détachées'], ctaLabel: 'Demander une maintenance', whatsappMessage: 'Bonjour Flow Tech, je souhaite des informations sur vos services.' },
       { id: 'flow-design', title: 'Flow Design', subtitle: 'Conçu pour vivre, réalisé pour être entretenu', categoryLabel: 'Société 02', description: 'Intérieurs, conseil, travaux, façades, paysage et minéral.', highlights: ['Matériaux adaptés à Riyad', 'Accès maintenance prévu', 'Suivi jusqu’à la livraison'], keywords: ['design', 'façades', 'paysage'], ctaLabel: 'Consultation design', whatsappMessage: 'Bonjour Flow Design, je souhaite une consultation à Riyad.' },
       { id: 'tech-fm', title: 'Facility Management', subtitle: 'Exploitation quotidienne et périodique', categoryLabel: 'Service · Flow Tech', description: 'Gestion planifiée de tous les systèmes du bâtiment.', highlights: ['CVC, électricité, plomberie', 'Rapports réguliers', 'Supervision terrain'], keywords: ['maintenance'], ctaLabel: 'Demander un devis', whatsappMessage: 'Bonjour Flow Tech, je souhaite un contrat FM.' },
@@ -363,7 +363,7 @@ export const dictionary: SiteDictionary = {
       { id: 'faq-design-maintainable', question: 'Que signifie « design maintenable » ?', answer: 'Chaque choix esthétique est testé pour le climat de Riyad, l’accessibilité technique et la disponibilité des composants.', relatedCompany: 'Flow Design' },
       { id: 'faq-rare-parts', question: 'Garantissez-vous la disponibilité des pièces rares ?', answer: 'Non avant contrôle. Nous vérifions le numéro de série puis confirmons officiellement disponibilité et délai auprès des fournisseurs.', relatedCompany: 'Flow Tech' },
       { id: 'faq-riyadh-coverage', question: 'Intervenez-vous dans mon quartier à Riyad ?', answer: 'Nous intervenons à Riyad via des équipes planifiées. Écrivez-nous sur WhatsApp avec votre quartier.', relatedCompany: 'Riyad' },
-      { id: 'faq-how-to-start', question: 'Comment demander un devis ou une visite ?', answer: 'Écrivez sur WhatsApp au 0568514702 avec le type de projet et votre quartier.', relatedCompany: 'Contact direct' },
+      { id: 'faq-how-to-start', question: 'Comment demander un devis ou une visite ?', answer: 'Écrivez sur WhatsApp au 0592351040 avec le type de projet et votre quartier.', relatedCompany: 'Contact direct' },
     ],
   },
   closingCta: {
@@ -415,10 +415,10 @@ export const dictionary: SiteDictionary = {
     },
   },
   footer: {
-    brandGateway: 'Flow',
+    brandGateway: "Flow Holding",
     brandTech: 'Flow Tech',
     brandDesign: 'Flow Design',
-    sloganGateway: 'Conçu pour vivre, maintenu pour durer',
+    sloganGateway: "Flow Holding — société mère de Flow Tech et Flow Design à Riyad.",
     sloganTech: 'Maintenance durable, esprit tranquille',
     sloganDesign: 'Conçu pour vivre, réalisé pour être entretenu',
     brandBlurb: 'Un écosystème basé à Riyad réunissant Flow Tech et Flow Design.',
@@ -477,7 +477,7 @@ export const dictionary: SiteDictionary = {
         { heading: '3. Aucune vente de données', paragraphs: ['Nous ne vendons ni ne louons aucune donnée personnelle.'] },
         { heading: '4. Stockage local & assistant', paragraphs: ['Seule votre langue préférée est enregistrée dans le navigateur (localStorage). Les conversations avec les assistants IA ne sont pas stockées.'] },
         { heading: '5. Vos droits', paragraphs: ['Accès, rectification ou suppression possibles sur simple demande.'] },
-        { heading: '6. Contact', paragraphs: ['WhatsApp ou téléphone à Riyad : 0568514702.'] },
+        { heading: '6. Contact', paragraphs: ['WhatsApp ou téléphone à Riyad : 0592351040.'] },
       ],
     },
     disclaimer: {
