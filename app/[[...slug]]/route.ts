@@ -5,12 +5,12 @@ export const dynamic = "force-dynamic";
 
 const serviceLinks = `
 <nav dir="rtl" aria-label="خدمات فلو القابضة" style="background:#173b3a;color:#f7efe2;padding:28px 20px;font-family:'Segoe UI',Tahoma,Arial,sans-serif;text-align:center">
-  <p style="margin:0 0 14px;font-weight:800;font-size:18px">خدمات فلو القابضة في الرياض</p>
+  <p style="margin:0 0 14px;font-weight:800;font-size:18px">خدمات فلو القابضة في المملكة العربية السعودية</p>
   <div style="display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center">
-    <a href="/services/facility-maintenance-riyadh" style="color:#f7efe2;font-weight:600">صيانة وتشغيل مرافق في الرياض</a>
-    <a href="/services/emergency-maintenance-riyadh" style="color:#f7efe2;font-weight:600">صيانة طارئة في الرياض</a>
+    <a href="/services/facility-maintenance-riyadh" style="color:#f7efe2;font-weight:600">صيانة وتشغيل مرافق في المملكة العربية السعودية</a>
+    <a href="/services/emergency-maintenance-riyadh" style="color:#f7efe2;font-weight:600">صيانة طارئة في المملكة العربية السعودية</a>
     <a href="/services/spare-parts-supply" style="color:#f7efe2;font-weight:600">توريد قطع غيار</a>
-    <a href="/services/interior-design-execution-riyadh" style="color:#f7efe2;font-weight:600">تصميم داخلي وتنفيذ في الرياض</a>
+    <a href="/services/interior-design-execution-riyadh" style="color:#f7efe2;font-weight:600">تصميم داخلي وتنفيذ في المملكة العربية السعودية</a>
   </div>
   <p style="margin:14px 0 0">الهاتف وواتساب: <a href="tel:+966592351040" style="color:#e0a458;font-weight:800">0592351040</a></p>
 </nav>`;

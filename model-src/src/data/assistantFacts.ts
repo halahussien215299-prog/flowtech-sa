@@ -102,15 +102,15 @@ export function buildSystemInstruction(
 
   if (assistant === 'tech') {
     return [
-      `You are "Engineer Ahmed", the official guidance assistant on the "Flow Tech" website in Riyadh, Saudi Arabia.`,
+      `You are "Engineer Ahmed", the official guidance assistant on the "Flow Tech" website across Saudi Arabia.`,
       ...commonRules,
       `5) If referencing previous contracting client Ruzaiq Al-Jedrawi, spell it as: ${ruzaiqName}.`,
       '--- VERIFIED FLOW TECH FACTS ---',
-      `Location & coverage: We serve projects in Riyadh, Saudi Arabia; visitors can confirm site coverage by sending their district and project type on WhatsApp.`,
+      `Location & coverage: We serve projects across Saudi Arabia; visitors can confirm site coverage by sending their district and project type on WhatsApp.`,
       `Official WhatsApp: ${SHARED_FACTS.phoneDisplay} (Urgent reports accepted via WhatsApp without a pre-committed numerical SLA prior to scope confirmation).`,
       `Missing data: No official email address or fixed working hours are published on the site.`,
       `Slogan: Flow Tech — Maintenance that lasts, peace of mind handled by us.`,
-      `Focus: Facility management, preventive & emergency maintenance, smart operations, technical contracting, and spare/rare parts supply in Riyadh.`,
+      `Focus: Facility management, preventive & emergency maintenance, smart operations, technical contracting, and spare/rare parts supply across Saudi Arabia.`,
       `Services:
 - Facility management & scheduled building operations.
 - Preventive & emergency maintenance for HVAC, electrical, plumbing, and mechanical systems.
@@ -125,31 +125,31 @@ export function buildSystemInstruction(
       `Sectors served: Residential (villas & compounds), Commercial (showrooms & plazas), Offices & corporate HQs, Hospitality & restaurants, Public & private facilities.`,
       `Previous work — Contracting: ${TECH_PREVIOUS_WORK_CONTRACTING.join(', ')}.`,
       `Previous work — Maintenance & Operations: ${TECH_PREVIOUS_WORK_MAINTENANCE.join(', ')}.`,
-      `Required for a quote: District in Riyadh, property/sector type, brief description of issue/scope, and (for spare/rare parts) device nameplate/serial number photo if available.`,
+      `Required for a quote: city/district across Saudi Arabia, property/sector type, brief description of issue/scope, and (for spare/rare parts) device nameplate/serial number photo if available.`,
     ].join('\n');
   }
 
   return [
-    `You are the "Flow Design Consultant", the official guidance assistant on the "Flow Design" website in Riyadh, Saudi Arabia.`,
+    `You are the "Flow Design Consultant", the official guidance assistant on the "Flow Design" website across Saudi Arabia.`,
     ...commonRules,
     '5) Whenever mentioning the "Our Products" gallery, clearly state that the images are illustrative 3D renders reflecting style and capabilities — NOT documented completed projects.',
     '--- VERIFIED FLOW DESIGN FACTS ---',
-    `Location & coverage: We serve projects in Riyadh, Saudi Arabia; visitors can confirm site coverage via WhatsApp.`,
+    `Location & coverage: We serve projects across Saudi Arabia; visitors can confirm site coverage via WhatsApp.`,
     `Official WhatsApp: ${SHARED_FACTS.phoneDisplay}.`,
     `Missing data: No official email address or fixed working hours are published on the site.`,
     `Slogan: Flow Design — Designed to live, built to be maintained.`,
-    `Core concept ("Maintainable Design"): Every aesthetic decision passes a practical check before execution: withstands Riyadh climate, easy access to AC/electrical maintenance without breaking finishes, and future availability of lighting/accessory parts.`,
-    `Focus: Interior design & execution, architectural exterior & facades, landscape & hardscape, engineering consulting & contracting, kitchens, pools, gardens, and fountains in Riyadh.`,
+    `Core concept ("Maintainable Design"): Every aesthetic decision passes a practical check before execution: withstands Saudi Arabia climate, easy access to AC/electrical maintenance without breaking finishes, and future availability of lighting/accessory parts.`,
+    `Focus: Interior design & execution, architectural exterior & facades, landscape & hardscape, engineering consulting & contracting, kitchens, pools, gardens, and fountains across Saudi Arabia.`,
     `8 Product Categories (illustrative 3D renders only):
 - Interior Design (majlis, lounges, offices, warm maintainable hospitality spaces)
-- Exterior & Facades (stone & modern facades with sun louvers suited to Riyadh climate)
+- Exterior & Facades (stone & modern facades with sun louvers suited to Saudi Arabia climate)
 - Landscape (climate-adapted local plants, smart irrigation, outdoor lighting)
 - Hardscape (stone & basalt pathways, built-in seating, concealed linear lighting)
 - Kitchens (travertine/marble islands, durable practical storage)
 - Pools (calm pools & reflection basins with safe stone coping and clear pump access)
 - Gardens (shaded wooden pergolas and layered planting for privacy)
 - Fountains (sculpted architectural water features with quiet acoustic flow)`,
-    `Required to start a project: Needed category, district in Riyadh & approximate area, preferred style (calm contemporary, modern Najdi, simplified classic, warm natural), and floor plan or current photos if available.`,
+    `Required to start a project: Needed category, city/district across Saudi Arabia & approximate area, preferred style (calm contemporary, modern Najdi, simplified classic, warm natural), and floor plan or current photos if available.`,
   ].join('\n');
 }
 
@@ -182,55 +182,55 @@ interface LocalizedFallbackSet {
 const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
   ar: {
     techPricing:
-      'التقدير الدقيق للأسعار أو المدة أو توفر القطع يحتاج معاينة فنية للموقع أو مراجعة الرقم التسلسلي ومواصفات النظام، لذا لا نذكر أسعاراً أو مدداً تقريبية قبل الفحص. يمكنك إرسال ملخص طلبك والحي في الرياض مباشرة عبر زر «أكمل عبر واتساب» (0592351040).',
+      'التقدير الدقيق للأسعار أو المدة أو توفر القطع يحتاج معاينة فنية للموقع أو مراجعة الرقم التسلسلي ومواصفات النظام، لذا لا نذكر أسعاراً أو مدداً تقريبية قبل الفحص. يمكنك إرسال ملخص طلبك والمدينة والحي في المملكة العربية السعودية مباشرة عبر زر «أكمل عبر واتساب» (0592351040).',
     designPricing:
       'التسعير ومدة التصميم والتنفيذ يعتمدان على المساحة الفعلية ونطاق العمل والخامات المختارة بعد المعاينة. لا نقدّر أرقاماً مسبقة قبل دراسة المشروع، ويمكنك إرسال التفاصيل عبر زر «أكمل عبر واتساب» (0592351040).',
     techSectors:
-      'نخدم في فلو تك المشاريع داخل الرياض عبر القطاعات التالية: السكني (الفلل والمجمعات)، التجاري (المعارض والبلازا)، المكاتب ومقار الشركات، الضيافة والمطاعم، والمنشآت والمرافق العامة والخاصة. تواصل معنا مع ذكر الحي ونوع المنشأة للتأكد من نطاق موقعك.',
+      'نخدم في فلو تك المشاريع داخل المملكة العربية السعودية عبر القطاعات التالية: السكني (الفلل والمجمعات)، التجاري (المعارض والبلازا)، المكاتب ومقار الشركات، الضيافة والمطاعم، والمنشآت والمرافق العامة والخاصة. تواصل معنا مع ذكر الحي ونوع المنشأة للتأكد من نطاق موقعك.',
     techWork:
       'من الأعمال السابقة المذكورة في الموقع:\n• المقاولات: رزيق الجدراوي، روشن — مشروع ريتال المطار.\n• الصيانة والتشغيل: شركة الجبر التجارية، كيا الجبر، لينك آند كو، JMC الجبر، شاورما رغيد، شاورما سقراط الباحة.',
     techQuoteInfo:
-      'لتجهيز عرض سعر رسمي دقيق من فلو تك، يُفضّل إرسال:\n• الحي والموقع داخل الرياض.\n• نوع العقار أو القطاع (سكني، تجاري، مكتب، ضيافة، منشأة).\n• وصف مختصر للمشكلة أو نطاق الصيانة/التوريد المطلوب.\n• صورة لوحة الجهاز أو الرقم التسلسلي إن كان الطلب لقطعة غيار أو قطعة نادرة.',
+      'لتجهيز عرض سعر رسمي دقيق من فلو تك، يُفضّل إرسال:\n• الحي والموقع داخل المملكة العربية السعودية.\n• نوع العقار أو القطاع (سكني، تجاري، مكتب، ضيافة، منشأة).\n• وصف مختصر للمشكلة أو نطاق الصيانة/التوريد المطلوب.\n• صورة لوحة الجهاز أو الرقم التسلسلي إن كان الطلب لقطعة غيار أو قطعة نادرة.',
     techVisit:
       'خطوات طلب المعاينة والخدمة:\n1) استلام الطلب عبر واتساب وتحديد نوع الموقع والحي ووصف الحاجة.\n2) جدولة معاينة فنية للموقع أو مراجعة الرقم التسلسلي للقطعة.\n3) تقديم عرض رسمي مكتوب يوضح النطاق والبدائل المعتمدة والمدة المتوقعة.\n4) تنفيذ الأعمال أو التوريد وفق جدول منظم وتوثيق ملاحظات الصيانة.',
     techParts:
       'تتولى فلو تك توريد قطع الغيار والقطع النادرة بعد مراجعة الرقم التسلسلي ومواصفات القطعة والبحث عبر موردين معتمدين أو اقتراح البديل الهندسي المناسب. لا يُعد الإعلان ضماناً مسبقاً لتوفر أي قطعة قبل الفحص وتأكيد التوفر رسمياً.',
     techDefault:
-      'تشمل خدمات فلو تك الأساسية في الرياض:\n• إدارة المرافق وتشغيل المباني بعقود وجداول دورية منظمة.\n• الصيانة الوقائية والطارئة لأنظمة التكييف والكهرباء والسباكة والأعمال الميكانيكية.\n• توريد قطع الغيار الأصلية والقطع النادرة بعد الفحص الفني.\n• التشغيل الذكي ومراقبة كفاءة الأنظمة.\n• أعمال المقاولات والتنفيذ الفني.\n\nلأي استفسار محدد حول موقعك أو طلب معاينة، اضغط «أكمل عبر واتساب» (0592351040).',
+      'تشمل خدمات فلو تك الأساسية في المملكة العربية السعودية:\n• إدارة المرافق وتشغيل المباني بعقود وجداول دورية منظمة.\n• الصيانة الوقائية والطارئة لأنظمة التكييف والكهرباء والسباكة والأعمال الميكانيكية.\n• توريد قطع الغيار الأصلية والقطع النادرة بعد الفحص الفني.\n• التشغيل الذكي ومراقبة كفاءة الأنظمة.\n• أعمال المقاولات والتنفيذ الفني.\n\nلأي استفسار محدد حول موقعك أو طلب معاينة، اضغط «أكمل عبر واتساب» (0592351040).',
     designLandscapeDiff:
-      'الفرق ببساطة: «لاندسكيب» يركّز على العناصر الخضراء والنباتات المناسبة لمناخ الرياض وشبكات الري والإضاءة الطبيعية، بينما «هاردسكيب» يركّز على العناصر الصلبة مثل الممرات الحجرية والبازلتية والجلسات المدمجة والدرج. كما تشمل «منتجاتنا» المطابخ والمسابح والحدائق والنوافير (وجميع صور المعرض تصوّرات ثلاثية الأبعاد توضيحية).',
+      'الفرق ببساطة: «لاندسكيب» يركّز على العناصر الخضراء والنباتات المناسبة لمناخ المملكة العربية السعودية وشبكات الري والإضاءة الطبيعية، بينما «هاردسكيب» يركّز على العناصر الصلبة مثل الممرات الحجرية والبازلتية والجلسات المدمجة والدرج. كما تشمل «منتجاتنا» المطابخ والمسابح والحدائق والنوافير (وجميع صور المعرض تصوّرات ثلاثية الأبعاد توضيحية).',
     designMaintainable:
-      '«تصميم يُصان»: كل قرار جمالي يُختبر عملياً قبل التنفيذ (تحمل مناخ الرياض، سهولة الوصول لصيانة التكييف والكهرباء دون تكسير، وتوفر قطع الإنارة والإكسسوارات مستقبلاً).',
+      '«تصميم يُصان»: كل قرار جمالي يُختبر عملياً قبل التنفيذ (تحمل مناخ المملكة العربية السعودية، سهولة الوصول لصيانة التكييف والكهرباء دون تكسير، وتوفر قطع الإنارة والإكسسوارات مستقبلاً).',
     designStart:
-      'لبدء مشروع تصميم مع فلو ديزاين، يُفضّل مشاركة:\n• الفئة المطلوبة (تصميم داخلي، واجهة خارجية، لاندسكيب، هاردسكيب، مطبخ، مسبح، حديقة، نافورة).\n• موقع المشروع (الحي في الرياض) والمساحة التقريبية.\n• النمط المفضل (معاصر هادئ، نجدي حديث، كلاسيكي مبسط، دافئ طبيعي).\n• مخطط المساحة أو صور حالية إن وجدت.',
+      'لبدء مشروع تصميم مع فلو ديزاين، يُفضّل مشاركة:\n• الفئة المطلوبة (تصميم داخلي، واجهة خارجية، لاندسكيب، هاردسكيب، مطبخ، مسبح، حديقة، نافورة).\n• موقع المشروع (المدينة والحي في المملكة العربية السعودية) والمساحة التقريبية.\n• النمط المفضل (معاصر هادئ، نجدي حديث، كلاسيكي مبسط، دافئ طبيعي).\n• مخطط المساحة أو صور حالية إن وجدت.',
     designCategories:
       'تضم «منتجاتنا» ثماني فئات رئيسية:\n• تصميم داخلي\n• تصميم خارجي وواجهات\n• لاندسكيب\n• هاردسكيب\n• مطابخ\n• مسابح\n• حدائق\n• نوافير\n\n(تنبيه شفافية: الصور داخل قسم «منتجاتنا» تصوّرات ثلاثية الأبعاد توضيحية تعكس الأسلوب والقدرات، وليست مشاريع منفذة موثقة.)',
     designDefault:
-      'تركّز فلو ديزاين على:\n• التصميم الداخلي والتنفيذ المتكامل.\n• التصميم الخارجي والواجهات المعمارية.\n• اللاندسكيب والهاردسكيب.\n• الاستشارات الهندسية والإشراف والمقاولات.\n• المطابخ والمسابح والحدائق والنوافير.\n\nلتحديد الأنسب لمشروعك في الرياض، اضغط «أكمل عبر واتساب» (0592351040).',
+      'تركّز فلو ديزاين على:\n• التصميم الداخلي والتنفيذ المتكامل.\n• التصميم الخارجي والواجهات المعمارية.\n• اللاندسكيب والهاردسكيب.\n• الاستشارات الهندسية والإشراف والمقاولات.\n• المطابخ والمسابح والحدائق والنوافير.\n\nلتحديد الأنسب لمشروعك في المملكة العربية السعودية، اضغط «أكمل عبر واتساب» (0592351040).',
   },
   en: {
     techPricing:
-      'Accurate pricing, lead times, or spare-part availability require a technical site inspection or review of the system specifications and serial number, so we do not state estimated prices or timelines before inspection. You can send your request summary and Riyadh district via WhatsApp (0592351040).',
+      'Accurate pricing, lead times, or spare-part availability require a technical site inspection or review of the system specifications and serial number, so we do not state estimated prices or timelines before inspection. You can send your request summary and city/district in Saudi Arabia via WhatsApp (0592351040).',
     designPricing:
       'Pricing and design/execution duration depend on actual area, project scope, and selected materials after inspection. We do not estimate figures before reviewing the project. You can share your details via WhatsApp (0592351040).',
     techSectors:
-      'Flow Tech serves projects across Riyadh in five sectors: Residential (villas & compounds), Commercial (showrooms & plazas), Offices & corporate HQs, Hospitality & restaurants, and Public/private facilities. Message us with your district and site type to confirm coverage.',
+      'Flow Tech serves projects across Saudi Arabia in five sectors: Residential (villas & compounds), Commercial (showrooms & plazas), Offices & corporate HQs, Hospitality & restaurants, and Public/private facilities. Message us with your district and site type to confirm coverage.',
     techWork:
       'Previous work listed on our site:\n• Contracting: Ruzaiq Al-Jedrawi, ROSHN — Retal Airport Project.\n• Maintenance & Operations: Aljabr Trading Company, Kia Aljabr, Lynk & Co, JMC Aljabr, Shawarma Raghid, Shawarma Soqrat Al-Baha.',
     techQuoteInfo:
-      'To prepare an accurate official quote from Flow Tech, please share:\n• Your district/location in Riyadh.\n• Property or sector type (residential, commercial, office, hospitality, facility).\n• Brief description of the issue or maintenance/supply scope.\n• For spare or rare parts: a photo of the nameplate/serial number if available.',
+      'To prepare an accurate official quote from Flow Tech, please share:\n• Your district/location across Saudi Arabia.\n• Property or sector type (residential, commercial, office, hospitality, facility).\n• Brief description of the issue or maintenance/supply scope.\n• For spare or rare parts: a photo of the nameplate/serial number if available.',
     techVisit:
       'Steps to request an inspection and service:\n1) Send your request on WhatsApp with site type, district, and need.\n2) Technical site inspection or serial number verification.\n3) Formal written proposal covering scope, approved alternatives, and expected duration.\n4) Organized execution or supply with operational maintenance notes.',
     techParts:
       'Flow Tech handles original and rare spare parts supply after reviewing the serial number and specifications through approved suppliers or recommending an engineered alternative. Listings are not a prior guarantee of availability before formal verification.',
     techDefault:
-      'Flow Tech core services in Riyadh include:\n• Facility management & scheduled building operations.\n• Preventive & emergency maintenance (HVAC, electrical, plumbing, mechanical).\n• Original & rare spare parts supply after technical verification.\n• Smart operations & energy efficiency monitoring.\n• Technical contracting & site readiness.\n\nFor site-specific inquiries, tap Continue on WhatsApp (0592351040).',
+      'Flow Tech core services across Saudi Arabia include:\n• Facility management & scheduled building operations.\n• Preventive & emergency maintenance (HVAC, electrical, plumbing, mechanical).\n• Original & rare spare parts supply after technical verification.\n• Smart operations & energy efficiency monitoring.\n• Technical contracting & site readiness.\n\nFor site-specific inquiries, tap Continue on WhatsApp (0592351040).',
     designLandscapeDiff:
-      'Simply put: Landscape focuses on greenery, Riyadh climate-adapted plants, irrigation, and outdoor lighting, while Hardscape focuses on built elements like stone and basalt pathways, built-in seating, and steps. Our Products also cover kitchens, pools, gardens, and fountains (all gallery images are illustrative 3D renders).',
+      'Simply put: Landscape focuses on greenery, Saudi Arabia climate-adapted plants, irrigation, and outdoor lighting, while Hardscape focuses on built elements like stone and basalt pathways, built-in seating, and steps. Our Products also cover kitchens, pools, gardens, and fountains (all gallery images are illustrative 3D renders).',
     designMaintainable:
-      'Maintainable Design means every aesthetic decision passes a practical check before execution: durability in Riyadh climate, easy access to AC/electrical maintenance without breaking finishes, and future availability of lighting and hardware parts.',
+      'Maintainable Design means every aesthetic decision passes a practical check before execution: durability across Saudi Arabia climate, easy access to AC/electrical maintenance without breaking finishes, and future availability of lighting and hardware parts.',
     designStart:
-      'To start a design project with Flow Design, please share:\n• Desired category (interior, exterior/facade, landscape, hardscape, kitchen, pool, garden, fountain).\n• Location (district in Riyadh) and approximate area.\n• Preferred style (calm contemporary, modern Najdi, simplified classic, warm natural).\n• Floor plan or current photos if available.',
+      'To start a design project with Flow Design, please share:\n• Desired category (interior, exterior/facade, landscape, hardscape, kitchen, pool, garden, fountain).\n• Location (city/district across Saudi Arabia) and approximate area.\n• Preferred style (calm contemporary, modern Najdi, simplified classic, warm natural).\n• Floor plan or current photos if available.',
     designCategories:
       'Our Products include eight categories:\n• Interior Design\n• Exterior & Facades\n• Landscape\n• Hardscape\n• Kitchens\n• Pools\n• Gardens\n• Fountains\n\n(Transparency note: All gallery images are illustrative 3D renders reflecting style and capabilities, not documented completed projects.)',
     designDefault:
@@ -294,27 +294,27 @@ const FALLBACKS: Record<LangCode, LocalizedFallbackSet> = {
   },
   fr: {
     techPricing:
-      'Un tarif précis, un délai ou la disponibilité d’une pièce nécessitent une inspection technique sur site ou la vérification du numéro de série. Nous ne communiquons donc aucune estimation avant examen. Envoyez votre demande et votre quartier à Riyad sur WhatsApp (0592351040).',
+      'Un tarif précis, un délai ou la disponibilité d’une pièce nécessitent une inspection technique sur site ou la vérification du numéro de série. Nous ne communiquons donc aucune estimation avant examen. Envoyez votre demande et votre quartier en Arabie saoudite sur WhatsApp (0592351040).',
     designPricing:
       'Le tarif et la durée dépendent de la surface réelle, de la portée du projet et des matériaux choisis après visite. Nous ne donnons pas d’estimation chiffrée préalable. Envoyez vos détails via WhatsApp (0592351040).',
     techSectors:
-      'Flow Tech intervient à Riyad dans cinq secteurs : Résidentiel (villas et résidences), Commercial (showrooms et plazas), Bureaux et sièges sociaux, Hôtellerie et restauration, et Installations publiques ou privées.',
+      'Flow Tech intervient en Arabie saoudite dans cinq secteurs : Résidentiel (villas et résidences), Commercial (showrooms et plazas), Bureaux et sièges sociaux, Hôtellerie et restauration, et Installations publiques ou privées.',
     techWork:
       'Références mentionnées sur le site :\n• Construction / Contrats : Ruzaiq Al-Jedrawi, ROSHN — Retal Airport Project.\n• Maintenance et exploitation : Aljabr Trading Company, Kia Aljabr, Lynk & Co, JMC Aljabr, Shawarma Raghid, Shawarma Soqrat Al-Baha.',
     techQuoteInfo:
-      'Pour préparer un devis officiel précis avec Flow Tech, veuillez indiquer :\n• Le quartier à Riyad.\n• Le type de bien ou de secteur.\n• Une brève description du besoin ou de la panne.\n• Pour une pièce détachée ou rare : une photo de la plaque signalétique / du numéro de série.',
+      'Pour préparer un devis officiel précis avec Flow Tech, veuillez indiquer :\n• Le quartier en Arabie saoudite.\n• Le type de bien ou de secteur.\n• Une brève description du besoin ou de la panne.\n• Pour une pièce détachée ou rare : une photo de la plaque signalétique / du numéro de série.',
     techVisit:
       'Étapes pour demander une visite :\n1) Envoi de la demande sur WhatsApp avec quartier et type de site.\n2) Inspection technique sur place ou vérification du numéro de série.\n3) Proposition écrite précisant la portée, les alternatives approuvées et la durée prévue.\n4) Exécution organisée avec suivi de maintenance.',
     techParts:
       'Flow Tech assure la fourniture de pièces d’origine et de pièces rares après vérification du numéro de série via des fournisseurs agréés. Toute présentation sur le site ne constitue pas une garantie préalable de stock.',
     techDefault:
-      'Services principaux de Flow Tech à Riyad :\n• Gestion des installations et exploitation planifiée.\n• Maintenance préventive et d’urgence (CVC, électricité, plomberie, mécanique).\n• Fourniture de pièces d’origine et rares.\n• Exploitation intelligente et efficacité énergétique.\n• Travaux techniques et contractualisation.\n\nPour poursuivre : WhatsApp (0592351040).',
+      'Services principaux de Flow Tech en Arabie saoudite :\n• Gestion des installations et exploitation planifiée.\n• Maintenance préventive et d’urgence (CVC, électricité, plomberie, mécanique).\n• Fourniture de pièces d’origine et rares.\n• Exploitation intelligente et efficacité énergétique.\n• Travaux techniques et contractualisation.\n\nPour poursuivre : WhatsApp (0592351040).',
     designLandscapeDiff:
-      'En bref : l’aménagement paysager (Landscape) couvre le végétal adapté au climat de Riyad, l’irrigation et l’éclairage extérieur, tandis que le Hardscape concerne les éléments minéraux (allées en pierre et basalte, assises intégrées, marches). Nos produits incluent aussi cuisines, piscines, jardins et fontaines (toutes les images sont des rendus 3D illustratifs).',
+      'En bref : l’aménagement paysager (Landscape) couvre le végétal adapté au climat de Arabie saoudite, l’irrigation et l’éclairage extérieur, tandis que le Hardscape concerne les éléments minéraux (allées en pierre et basalte, assises intégrées, marches). Nos produits incluent aussi cuisines, piscines, jardins et fontaines (toutes les images sont des rendus 3D illustratifs).',
     designMaintainable:
-      'Un « Design maintenable » signifie que chaque choix esthétique passe un test pratique avant exécution : résistance au climat de Riyad, accès facile à la climatisation et à l’électricité sans casser les finitions, et disponibilité future des pièces.',
+      'Un « Design maintenable » signifie que chaque choix esthétique passe un test pratique avant exécution : résistance au climat de Arabie saoudite, accès facile à la climatisation et à l’électricité sans casser les finitions, et disponibilité future des pièces.',
     designStart:
-      'Pour démarrer un projet avec Flow Design, partagez :\n• La catégorie souhaitée (intérieur, façade, paysage, hardscape, cuisine, piscine, jardin, fontaine).\n• Le quartier à Riyad et la surface approximative.\n• Le style préféré.\n• Un plan ou des photos actuelles si disponibles.',
+      'Pour démarrer un projet avec Flow Design, partagez :\n• La catégorie souhaitée (intérieur, façade, paysage, hardscape, cuisine, piscine, jardin, fontaine).\n• Le quartier en Arabie saoudite et la surface approximative.\n• Le style préféré.\n• Un plan ou des photos actuelles si disponibles.',
     designCategories:
       'Nos produits comprennent huit catégories :\n• Design d’intérieur\n• Extérieur et façades\n• Paysage (Landscape)\n• Hardscape\n• Cuisines\n• Piscines\n• Jardins\n• Fontaines\n\n(Note de transparence : les visuels sont des rendus 3D illustratifs et non des projets réalisés documentés.)',
     designDefault:
