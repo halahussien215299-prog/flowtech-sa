@@ -3,7 +3,7 @@ import type { SiteDictionary } from '../types';
 export const dictionary: SiteDictionary = {
   meta: {
     siteName: "فلو القابضة | Flow Holding",
-    city: 'الرياض',
+    city: 'المملكة العربية السعودية',
     country: 'المملكة العربية السعودية',
     skipToContent: 'تخطَّ إلى المحتوى الرئيسي',
     langSwitcherLabel: 'اللغة',

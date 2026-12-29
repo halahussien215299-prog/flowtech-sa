@@ -17,7 +17,7 @@ export interface AssistantMessage {
 }
 
 export const SHARED_FACTS = {
-  city: 'الرياض',
+  city: 'المملكة العربية السعودية',
   country: 'المملكة العربية السعودية',
   phoneDisplay: '0592351040',
   phoneIntl: '+966592351040',
