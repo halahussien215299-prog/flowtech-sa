@@ -15,7 +15,7 @@ interface HeroSectionProps {
 
 /**
  * بطل بملء الشاشة تقريباً (Full-bleed architectural hero)
- * بصورة الرياض المضغوطة WebP، بارالاكس فائق الهدوء لسطح المكتب فقط،
+ * بصورة المملكة العربية السعودية المضغوطة WebP، بارالاكس فائق الهدوء لسطح المكتب فقط،
  * وأسطح شبه معتمة نظيفة بدون backdrop-blur لتحقيق سلاسة تامة.
  */
 export function HeroSection({ onFocusCompany }: HeroSectionProps) {

@@ -156,7 +156,7 @@ export default function App() {
               '@type': 'ContactPoint',
               telephone: CONTACT_INFO.phoneIntl,
               contactType: 'customer service',
-              areaServed: dict.meta.city,
+              areaServed: 'المملكة العربية السعودية',
               availableLanguage: [...SUPPORTED_LANGS],
             },
             subOrganization: [
@@ -170,7 +170,7 @@ export default function App() {
                 slogan: dict.gateway.techSlogan,
                 description: dict.gateway.techDesc,
                 telephone: CONTACT_INFO.phoneIntl,
-                areaServed: { '@type': 'City', name: dict.meta.city },
+                areaServed: { '@type': 'Country', name: 'المملكة العربية السعودية' },
               },
               {
                 '@type': 'Organization',
@@ -182,7 +182,7 @@ export default function App() {
                 slogan: dict.gateway.designSlogan,
                 description: dict.gateway.designDesc,
                 telephone: CONTACT_INFO.phoneIntl,
-                areaServed: { '@type': 'City', name: dict.meta.city },
+                areaServed: { '@type': 'Country', name: 'المملكة العربية السعودية' },
               },
             ],
           },
