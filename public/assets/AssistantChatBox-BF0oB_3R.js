@@ -77,26 +77,26 @@ For site-specific inquiries, tap Continue on WhatsApp (0592351040).`,designLands
 • Design consulting, supervision & contracting.
 • Kitchens, pools, gardens & fountains.
 
-Share your space and preferred style on WhatsApp (0592351040).`},hi:{techPricing:`सटीक कीमत, अवधि या स्पेयर पार्ट उपलब्धता के लिए साइट के तकनीकी निरीक्षण या सिस्टम के सीरियल नंबर की समीक्षा ज़रूरी है, इसलिए जांच से पहले हम कोई अनुमानित कीमत या समय नहीं बताते। कृपया अपना विवरण और रियाद का क्षेत्र WhatsApp (0592351040) पर भेजें।`,designPricing:`डिज़ाइन और निष्पादन की कीमत तथा समय वास्तविक क्षेत्रफल, कार्य के दायरे और चुनी गई सामग्री पर निर्भर करता है। परियोजना की समीक्षा से पहले हम अनुमानित आँकड़े नहीं देते। कृपया विवरण WhatsApp (0592351040) पर भेजें।`,techSectors:`फ़्लो टेक रियाद में इन पाँच क्षेत्रों में सेवा देता है: आवासीय (विला और कॉम्प्लेक्स), वाणिज्यिक (शोरूम और प्लाज़ा), कार्यालय और कॉर्पोरेट मुख्यालय, हॉस्पिटैलिटी और रेस्तरां, तथा सार्वजनिक और निजी सुविधाएँ।`,techWork:`साइट पर दर्ज पूर्व कार्य:
+Share your space and preferred style on WhatsApp (0592351040).`},hi:{techPricing:`सटीक कीमत, अवधि या स्पेयर पार्ट उपलब्धता के लिए साइट के तकनीकी निरीक्षण या सिस्टम के सीरियल नंबर की समीक्षा ज़रूरी है, इसलिए जांच से पहले हम कोई अनुमानित कीमत या समय नहीं बताते। कृपया अपना विवरण और सऊदी अरब का क्षेत्र WhatsApp (0592351040) पर भेजें।`,designPricing:`डिज़ाइन और निष्पादन की कीमत तथा समय वास्तविक क्षेत्रफल, कार्य के दायरे और चुनी गई सामग्री पर निर्भर करता है। परियोजना की समीक्षा से पहले हम अनुमानित आँकड़े नहीं देते। कृपया विवरण WhatsApp (0592351040) पर भेजें।`,techSectors:`फ़्लो टेक सऊदी अरब में इन पाँच क्षेत्रों में सेवा देता है: आवासीय (विला और कॉम्प्लेक्स), वाणिज्यिक (शोरूम और प्लाज़ा), कार्यालय और कॉर्पोरेट मुख्यालय, हॉस्पिटैलिटी और रेस्तरां, तथा सार्वजनिक और निजी सुविधाएँ।`,techWork:`साइट पर दर्ज पूर्व कार्य:
 • कॉन्ट्रैक्टिंग: रुज़ैक अल-जदरावी, रोशन — रिटाल एयरपोर्ट प्रोजेक्ट।
 • मेंटेनेंस और ऑपरेशन: अलजबर ट्रेडिंग कंपनी, किआ अलजबर, लिंक एंड को, JMC अलजबर, शावर्मा रघीद, शावर्मा सुक़रात अल-बाहा।`,techQuoteInfo:`फ़्लो टेक से सटीक आधिकारिक कोटेशन के लिए कृपया भेजें:
-• रियाद में जिला/स्थान।
+• सऊदी अरब में जिला/स्थान।
 • प्रॉपर्टी या सेक्टर का प्रकार।
 • समस्या या मेंटेनेंस/सप्लाई कार्य का संक्षिप्त विवरण।
 • स्पेयर या दुर्लभ पार्ट के लिए उपलब्ध हो तो नेमप्लेट/सीरियल नंबर की फोटो।`,techVisit:`निरीक्षण और सेवा के चरण:
 1) WhatsApp पर क्षेत्र, साइट प्रकार और आवश्यकता भेजें।
 2) साइट का तकनीकी निरीक्षण या सीरियल नंबर की जांच।
 3) कार्य के दायरे, स्वीकृत विकल्पों और अपेक्षित अवधि के साथ लिखित प्रस्ताव।
-4) व्यवस्थित निष्पादन और मेंटेनेंस नोट्स।`,techParts:`फ़्लो टेक सीरियल नंबर और स्पेसिफिकेशन जांचने के बाद स्वीकृत सप्लायरों के माध्यम से मूल और दुर्लभ स्पेयर पार्ट्स की आपूर्ति करता है। औपचारिक पुष्टि से पहले किसी भी पार्ट की उपलब्धता की पूर्व गारंटी नहीं दी जाती।`,techDefault:`रियाद में फ़्लो टेक की मुख्य सेवाएँ:
+4) व्यवस्थित निष्पादन और मेंटेनेंस नोट्स।`,techParts:`फ़्लो टेक सीरियल नंबर और स्पेसिफिकेशन जांचने के बाद स्वीकृत सप्लायरों के माध्यम से मूल और दुर्लभ स्पेयर पार्ट्स की आपूर्ति करता है। औपचारिक पुष्टि से पहले किसी भी पार्ट की उपलब्धता की पूर्व गारंटी नहीं दी जाती।`,techDefault:`सऊदी अरब में फ़्लो टेक की मुख्य सेवाएँ:
 • सुविधा प्रबंधन और नियमित भवन संचालन।
 • HVAC, इलेक्ट्रिकल, प्लंबिंग और मैकेनिकल सिस्टम का निवारक और आपातकालीन रखरखाव।
 • मूल और दुर्लभ स्पेयर पार्ट्स की आपूर्ति।
 • स्मार्ट ऑपरेशन और ऊर्जा दक्षता निगरानी।
 • तकनीकी कॉन्ट्रैक्टिंग।
 
-WhatsApp (0592351040) पर संपर्क करें।`,designLandscapeDiff:`आसान शब्दों में: लैंडस्केप हरियाली, रियाद की जलवायु के अनुकूल पौधों, सिंचाई और बाहरी लाइटिंग पर केंद्रित है, जबकि हार्डस्केप पत्थर व बेसाल्ट रास्तों, बिल्ट-इन सीटिंग और सीढ़ियों जैसे ठोस तत्वों पर। हमारे उत्पादों में किचन, पूल, गार्डन और फ़ाउंटेन भी शामिल हैं (गैलरी की सभी तस्वीरें केवल उदाहरणात्मक 3D रेंडर हैं)।`,designMaintainable:`रखरखाव-योग्य डिज़ाइन (Maintainable Design) का अर्थ है कि हर सौंदर्य निर्णय निष्पादन से पहले व्यावहारिक जांच से गुज़रता है: रियाद की जलवायु सहने की क्षमता, बिना तोड़-फोड़ AC और बिजली की मरम्मत तक पहुँच, और भविष्य में लाइटिंग व पार्ट्स की उपलब्धता।`,designStart:`फ़्लो डिज़ाइन के साथ प्रोजेक्ट शुरू करने के लिए कृपया साझा करें:
+WhatsApp (0592351040) पर संपर्क करें।`,designLandscapeDiff:`आसान शब्दों में: लैंडस्केप हरियाली, सऊदी अरब की जलवायु के अनुकूल पौधों, सिंचाई और बाहरी लाइटिंग पर केंद्रित है, जबकि हार्डस्केप पत्थर व बेसाल्ट रास्तों, बिल्ट-इन सीटिंग और सीढ़ियों जैसे ठोस तत्वों पर। हमारे उत्पादों में किचन, पूल, गार्डन और फ़ाउंटेन भी शामिल हैं (गैलरी की सभी तस्वीरें केवल उदाहरणात्मक 3D रेंडर हैं)।`,designMaintainable:`रखरखाव-योग्य डिज़ाइन (Maintainable Design) का अर्थ है कि हर सौंदर्य निर्णय निष्पादन से पहले व्यावहारिक जांच से गुज़रता है: सऊदी अरब की जलवायु सहने की क्षमता, बिना तोड़-फोड़ AC और बिजली की मरम्मत तक पहुँच, और भविष्य में लाइटिंग व पार्ट्स की उपलब्धता।`,designStart:`फ़्लो डिज़ाइन के साथ प्रोजेक्ट शुरू करने के लिए कृपया साझा करें:
 • वांछित श्रेणी (इंटीरियर, एक्सटीरियर/फ़साड, लैंडस्केप, हार्डस्केप, किचन, पूल, गार्डन, फ़ाउंटेन)।
-• रियाद में स्थान और अनुमानित क्षेत्रफल।
+• सऊदी अरब में स्थान और अनुमानित क्षेत्रफल।
 • पसंदीदा शैली।
 • उपलब्ध हो तो फ्लोर प्लान या वर्तमान फ़ोटो।`,designCategories:`हमारे उत्पादों में आठ श्रेणियाँ शामिल हैं:
 • इंटीरियर डिज़ाइन
@@ -115,26 +115,26 @@ WhatsApp (0592351040) पर संपर्क करें।`,designLandscape
 • डिज़ाइन परामर्श और कॉन्ट्रैक्टिंग।
 • किचन, पूल, गार्डन और फ़ाउंटेन।
 
-WhatsApp (0592351040) पर संपर्क करें।`},ur:{techPricing:`درست قیمت، مدت یا پُرزوں کی دستیابی کے لیے سائٹ کا تکنیکی معائنہ یا سسٹم کے سیریل نمبر کا جائزہ ضروری ہے، اس لیے معائنے سے پہلے ہم اندازاً قیمت یا وقت نہیں بتاتے۔ براہِ کرم اپنی درخواست کا خلاصہ اور ریاض کا علاقہ WhatsApp (0592351040) پر بھیجیں۔`,designPricing:`ڈیزائن اور تکمیل کی قیمت اور مدت حقیقی رقبے، کام کے دائرے اور منتخب مواد پر منحصر ہوتی ہے۔ منصوبے کا جائزہ لیے بغیر ہم کوئی اندازہ نہیں دیتے۔ تفصیلات WhatsApp (0592351040) پر شیئر کریں۔`,techSectors:`فلو ٹیک ریاض میں پانچ شعبوں میں خدمات فراہم کرتا ہے: رہائشی (ولاز اور کمپاؤنڈز)، تجارتی (شورومز اور پلازے)، دفاتر اور کارپوریٹ ہیڈکوارٹر، ہاسپٹلٹی اور ریسٹورنٹ، اور سرکاری/نجی سہولیات۔`,techWork:`سائٹ پر درج سابقہ کام:
+WhatsApp (0592351040) पर संपर्क करें।`},ur:{techPricing:`درست قیمت، مدت یا پُرزوں کی دستیابی کے لیے سائٹ کا تکنیکی معائنہ یا سسٹم کے سیریل نمبر کا جائزہ ضروری ہے، اس لیے معائنے سے پہلے ہم اندازاً قیمت یا وقت نہیں بتاتے۔ براہِ کرم اپنی درخواست کا خلاصہ اور سعودی عرب کا علاقہ WhatsApp (0592351040) پر بھیجیں۔`,designPricing:`ڈیزائن اور تکمیل کی قیمت اور مدت حقیقی رقبے، کام کے دائرے اور منتخب مواد پر منحصر ہوتی ہے۔ منصوبے کا جائزہ لیے بغیر ہم کوئی اندازہ نہیں دیتے۔ تفصیلات WhatsApp (0592351040) پر شیئر کریں۔`,techSectors:`فلو ٹیک سعودی عرب میں پانچ شعبوں میں خدمات فراہم کرتا ہے: رہائشی (ولاز اور کمپاؤنڈز)، تجارتی (شورومز اور پلازے)، دفاتر اور کارپوریٹ ہیڈکوارٹر، ہاسپٹلٹی اور ریسٹورنٹ، اور سرکاری/نجی سہولیات۔`,techWork:`سائٹ پر درج سابقہ کام:
 • کنٹریکٹنگ: رُزیق الجدراوی، روشن — ریٹال ایئرپورٹ پروجیکٹ۔
 • مینٹیننس اور آپریشنز: الجبر ٹریڈنگ کمپنی، کیا الجبر، لنک اینڈ کو، JMC الجبر، شاورما رغید، شاورما سقراط الباحہ۔`,techQuoteInfo:`فلو ٹیک سے درست سرکاری کوٹیشن کے لیے براہِ کرم ارسال کریں:
-• ریاض میں علاقہ/محلہ۔
+• سعودی عرب میں علاقہ/محلہ۔
 • جائیداد یا شعبے کی قسم۔
 • مسئلے یا مینٹیننس/سپلائی کے دائرے کی مختصر تفصیل۔
 • اسپیئر یا نایاب پرزے کے لیے نیم پلیٹ/سیریل نمبر کی تصویر (اگر دستیاب ہو)۔`,techVisit:`معائنے اور خدمت کے مراحل:
 1) WhatsApp پر علاقہ، سائٹ کی قسم اور ضرورت ارسال کریں۔
 2) سائٹ کا تکنیکی معائنہ یا سیریل نمبر کی تصدیق۔
 3) کام کے دائرے، منظور شدہ متبادل اور متوقع مدت کے ساتھ تحریری پیشکش۔
-4) منظم تکمیل اور مینٹیننس نوٹس۔`,techParts:`فلو ٹیک سیریل نمبر اور تصریحات کا جائزہ لینے کے بعد منظور شدہ سپلائرز کے ذریعے اصل اور نایاب اسپیئر پارٹس فراہم کرتا ہے۔ باضابطہ تصدیق سے پہلے دستیابی کی پیشگی ضمانت نہیں دی جاتی۔`,techDefault:`ریاض میں فلو ٹیک کی بنیادی خدمات:
+4) منظم تکمیل اور مینٹیننس نوٹس۔`,techParts:`فلو ٹیک سیریل نمبر اور تصریحات کا جائزہ لینے کے بعد منظور شدہ سپلائرز کے ذریعے اصل اور نایاب اسپیئر پارٹس فراہم کرتا ہے۔ باضابطہ تصدیق سے پہلے دستیابی کی پیشگی ضمانت نہیں دی جاتی۔`,techDefault:`سعودی عرب میں فلو ٹیک کی بنیادی خدمات:
 • سہولیات کا انتظام اور باقاعدہ عمارتی آپریشنز۔
 • HVAC، بجلی، پلمبنگ اور مکینیکل سسٹمز کی حفاظتی و ہنگامی مینٹیننس۔
 • اصل اور نایاب اسپیئر پارٹس کی فراہمی۔
 • اسمارٹ آپریشنز اور توانائی کی بچت کی نگرانی۔
 • تکنیکی کنٹریکٹنگ۔
 
-WhatsApp (0592351040) پر رابطہ کریں۔`,designLandscapeDiff:`سادہ لفظوں میں: لینڈ اسکیپ سبزے، ریاض کی آب و ہوا کے مطابق پودوں، آبپاشی اور بیرونی لائٹنگ پر مرکوز ہے، جبکہ ہارڈ اسکیپ پتھر و بیسالٹ راستوں، بلٹ اِن بیٹھک اور سیڑھیوں جیسے پختہ عناصر پر۔ ہماری مصنوعات میں کچن، پول، باغات اور فوارے بھی شامل ہیں (گیلری کی تمام تصاویر صرف وضاحتی 3D رینڈرز ہیں)۔`,designMaintainable:`قابلِ دیکھ بھال ڈیزائن کا مطلب ہے کہ ہر جمالیاتی فیصلہ تکمیل سے پہلے عملی جانچ سے گزرتا ہے: ریاض کی آب و ہوا کی برداشت، توڑ پھوڑ کے بغیر AC اور بجلی کی مرمت تک رسائی، اور مستقبل میں لائٹنگ و پرزوں کی دستیابی۔`,designStart:`فلو ڈیزائن کے ساتھ منصوبہ شروع کرنے کے لیے براہِ کرم شیئر کریں:
+WhatsApp (0592351040) پر رابطہ کریں۔`,designLandscapeDiff:`سادہ لفظوں میں: لینڈ اسکیپ سبزے، سعودی عرب کی آب و ہوا کے مطابق پودوں، آبپاشی اور بیرونی لائٹنگ پر مرکوز ہے، جبکہ ہارڈ اسکیپ پتھر و بیسالٹ راستوں، بلٹ اِن بیٹھک اور سیڑھیوں جیسے پختہ عناصر پر۔ ہماری مصنوعات میں کچن، پول، باغات اور فوارے بھی شامل ہیں (گیلری کی تمام تصاویر صرف وضاحتی 3D رینڈرز ہیں)۔`,designMaintainable:`قابلِ دیکھ بھال ڈیزائن کا مطلب ہے کہ ہر جمالیاتی فیصلہ تکمیل سے پہلے عملی جانچ سے گزرتا ہے: سعودی عرب کی آب و ہوا کی برداشت، توڑ پھوڑ کے بغیر AC اور بجلی کی مرمت تک رسائی، اور مستقبل میں لائٹنگ و پرزوں کی دستیابی۔`,designStart:`فلو ڈیزائن کے ساتھ منصوبہ شروع کرنے کے لیے براہِ کرم شیئر کریں:
 • مطلوبہ زمرہ (انٹیریئر، ایکسٹیریئر/فیساد، لینڈ اسکیپ، ہارڈ اسکیپ، کچن، پول، باغ، فوارہ)۔
-• ریاض میں مقام اور اندازاً رقبہ۔
+• سعودی عرب میں مقام اور اندازاً رقبہ۔
 • پسندیدہ انداز۔
 • دستیاب ہو تو فلور پلان یا موجودہ تصاویر۔`,designCategories:`ہماری مصنوعات میں آٹھ زمرے شامل ہیں:
 • انٹیریئر ڈیزائن
@@ -191,26 +191,26 @@ Pour poursuivre : WhatsApp (0592351040).`,designLandscapeDiff:`En bref : l’am�
 • Conseil, supervision et travaux.
 • Cuisines, piscines, jardins et fontaines.
 
-Continuez sur WhatsApp (0592351040).`},es:{techPricing:`Un precio exacto, plazo o disponibilidad de repuestos requiere inspección técnica en sitio o revisión del número de serie, por lo que no ofrecemos estimaciones previas. Envía tu solicitud y barrio en Riad por WhatsApp (0592351040).`,designPricing:`El presupuesto y la duración dependen del área real, el alcance y los materiales seleccionados tras la visita. No estimamos cifras antes de revisar el proyecto. Comparte los detalles por WhatsApp (0592351040).`,techSectors:`Flow Tech atiende proyectos en Riad en cinco sectores: Residencial (villas y complejos), Comercial (salas de exposición y plazas), Oficinas y sedes corporativas, Hospitalidad y restaurantes, e Instalaciones públicas y privadas.`,techWork:`Trabajos previos indicados en el sitio:
+Continuez sur WhatsApp (0592351040).`},es:{techPricing:`Un precio exacto, plazo o disponibilidad de repuestos requiere inspección técnica en sitio o revisión del número de serie, por lo que no ofrecemos estimaciones previas. Envía tu solicitud y barrio en Arabia Saudita por WhatsApp (0592351040).`,designPricing:`El presupuesto y la duración dependen del área real, el alcance y los materiales seleccionados tras la visita. No estimamos cifras antes de revisar el proyecto. Comparte los detalles por WhatsApp (0592351040).`,techSectors:`Flow Tech atiende proyectos en Arabia Saudita en cinco sectores: Residencial (villas y complejos), Comercial (salas de exposición y plazas), Oficinas y sedes corporativas, Hospitalidad y restaurantes, e Instalaciones públicas y privadas.`,techWork:`Trabajos previos indicados en el sitio:
 • Contratación: Ruzaiq Al-Jedrawi, ROSHN — Retal Airport Project.
 • Mantenimiento y operación: Aljabr Trading Company, Kia Aljabr, Lynk & Co, JMC Aljabr, Shawarma Raghid, Shawarma Soqrat Al-Baha.`,techQuoteInfo:`Para preparar una cotización oficial con Flow Tech, envía:
-• El barrio/ubicación en Riad.
+• El barrio/ubicación en Arabia Saudita.
 • Tipo de propiedad o sector.
 • Breve descripción del problema o alcance.
 • Para repuestos o piezas raras: foto de la placa o número de serie si está disponible.`,techVisit:`Pasos para solicitar inspección:
 1) Enviar solicitud por WhatsApp con tipo de sitio, barrio y necesidad.
 2) Inspección técnica o revisión del número de serie.
 3) Propuesta formal escrita con alcance, alternativas y duración prevista.
-4) Ejecución organizada y registro técnico.`,techParts:`Flow Tech gestiona el suministro de repuestos originales y piezas raras tras verificar el número de serie mediante proveedores aprobados. La mención en la web no garantiza stock previo.`,techDefault:`Servicios principales de Flow Tech en Riad:
+4) Ejecución organizada y registro técnico.`,techParts:`Flow Tech gestiona el suministro de repuestos originales y piezas raras tras verificar el número de serie mediante proveedores aprobados. La mención en la web no garantiza stock previo.`,techDefault:`Servicios principales de Flow Tech en Arabia Saudita:
 • Gestión de instalaciones y operación programada.
 • Mantenimiento preventivo y de emergencia (HVAC, electricidad, fontanería, mecánica).
 • Suministro de repuestos originales y piezas raras.
 • Operación inteligente y eficiencia energética.
 • Contratación técnica.
 
-Continúa por WhatsApp (0592351040).`,designLandscapeDiff:`De forma simple: Landscape se enfoca en vegetación adaptada al clima de Riad, riego e iluminación exterior; Hardscape en elementos sólidos como caminos de piedra y basalto, asientos integrados y escalones. También diseñamos cocinas, piscinas, jardines y fuentes (todas las imágenes son renders 3D ilustrativos).`,designMaintainable:`Diseño Mantenible significa validar cada decisión estética antes de ejecutar: resistencia al clima de Riad, acceso sencillo al aire acondicionado y la electricidad sin demoler acabados, y disponibilidad futura de luminarias y accesorios.`,designStart:`Para iniciar un proyecto con Flow Design, comparte:
+Continúa por WhatsApp (0592351040).`,designLandscapeDiff:`De forma simple: Landscape se enfoca en vegetación adaptada al clima de Arabia Saudita, riego e iluminación exterior; Hardscape en elementos sólidos como caminos de piedra y basalto, asientos integrados y escalones. También diseñamos cocinas, piscinas, jardines y fuentes (todas las imágenes son renders 3D ilustrativos).`,designMaintainable:`Diseño Mantenible significa validar cada decisión estética antes de ejecutar: resistencia al clima de Arabia Saudita, acceso sencillo al aire acondicionado y la electricidad sin demoler acabados, y disponibilidad futura de luminarias y accesorios.`,designStart:`Para iniciar un proyecto con Flow Design, comparte:
 • Categoría deseada (interior, fachada, paisaje, hardscape, cocina, piscina, jardín, fuente).
-• Ubicación en Riad y superficie aproximada.
+• Ubicación en Arabia Saudita y superficie aproximada.
 • Estilo preferido.
 • Plano o fotos actuales si están disponibles.`,designCategories:`Nuestros productos abarcan ocho categorías:
 • Diseño interior
@@ -229,26 +229,26 @@ Continúa por WhatsApp (0592351040).`,designLandscapeDiff:`De forma simple: Land
 • Consultoría y contratación.
 • Cocinas, piscinas, jardines y fuentes.
 
-Escríbenos por WhatsApp (0592351040).`},it:{techPricing:`Un preventivo accurato, i tempi o la disponibilità dei ricambi richiedono un sopralluogo tecnico o la verifica del numero di serie, quindi non forniamo stime anticipate. Invia la richiesta e il quartiere di Riad su WhatsApp (0592351040).`,designPricing:`Prezzi e durata dipendono dalla superficie reale, dall’ambito del lavoro e dai materiali scelti dopo il sopralluogo. Non indichiamo cifre prima della valutazione. Condividi i dettagli su WhatsApp (0592351040).`,techSectors:`Flow Tech opera a Riad in cinque settori: Residenziale (ville e complessi), Commerciale (showroom e piazze), Uffici e sedi aziendali, Ospitalità e ristorazione, e Strutture pubbliche e private.`,techWork:`Collaborazioni precedenti indicate sul sito:
+Escríbenos por WhatsApp (0592351040).`},it:{techPricing:`Un preventivo accurato, i tempi o la disponibilità dei ricambi richiedono un sopralluogo tecnico o la verifica del numero di serie, quindi non forniamo stime anticipate. Invia la richiesta e il quartiere di Arabia Saudita su WhatsApp (0592351040).`,designPricing:`Prezzi e durata dipendono dalla superficie reale, dall’ambito del lavoro e dai materiali scelti dopo il sopralluogo. Non indichiamo cifre prima della valutazione. Condividi i dettagli su WhatsApp (0592351040).`,techSectors:`Flow Tech opera a Arabia Saudita in cinque settori: Residenziale (ville e complessi), Commerciale (showroom e piazze), Uffici e sedi aziendali, Ospitalità e ristorazione, e Strutture pubbliche e private.`,techWork:`Collaborazioni precedenti indicate sul sito:
 • Appalti / Costruzioni: Ruzaiq Al-Jedrawi, ROSHN — Retal Airport Project.
 • Manutenzione e gestione: Aljabr Trading Company, Kia Aljabr, Lynk & Co, JMC Aljabr, Shawarma Raghid, Shawarma Soqrat Al-Baha.`,techQuoteInfo:`Per un preventivo ufficiale da Flow Tech, invia:
-• Il quartiere a Riad.
+• Il quartiere a Arabia Saudita.
 • Tipo di immobile o settore.
 • Breve descrizione del problema o del servizio richiesto.
 • Per ricambi o pezzi rari: foto della targhetta/numero di serie se disponibile.`,techVisit:`Passaggi per richiedere un sopralluogo:
 1) Invio richiesta su WhatsApp con tipo di sito e quartiere.
 2) Sopralluogo tecnico o verifica del numero di serie.
 3) Proposta scritta formale con ambito, alternative approvate e durata prevista.
-4) Esecuzione organizzata con note operative.`,techParts:`Flow Tech fornisce ricambi originali e pezzi rari dopo la verifica del numero di serie tramite fornitori approvati. La presenza sul sito non costituisce garanzia preventiva di disponibilità.`,techDefault:`Servizi principali di Flow Tech a Riad:
+4) Esecuzione organizzata con note operative.`,techParts:`Flow Tech fornisce ricambi originali e pezzi rari dopo la verifica del numero di serie tramite fornitori approvati. La presenza sul sito non costituisce garanzia preventiva di disponibilità.`,techDefault:`Servizi principali di Flow Tech a Arabia Saudita:
 • Gestione strutture e conduzione programmata.
 • Manutenzione preventiva e di emergenza (HVAC, impianti elettrici, idraulica, meccanica).
 • Fornitura di ricambi originali e rari.
 • Gestione intelligente ed efficienza energetica.
 • Appalti tecnici.
 
-Prosegui su WhatsApp (0592351040).`,designLandscapeDiff:`In sintesi: Landscape riguarda verde, piante adatte al clima di Riad, irrigazione e illuminazione esterna; Hardscape riguarda elementi costruttivi come percorsi in pietra e basalto, sedute integrate e gradini. Includiamo anche cucine, piscine, giardini e fontane (tutte le immagini sono render 3D illustrativi).`,designMaintainable:`Design Mantenibile significa che ogni scelta estetica supera un controllo pratico prima dell’esecuzione: resistenza al clima di Riad, facile accesso a impianti AC ed elettrici senza demolizioni e reperibilità futura dei ricambi.`,designStart:`Per iniziare un progetto con Flow Design, condividi:
+Prosegui su WhatsApp (0592351040).`,designLandscapeDiff:`In sintesi: Landscape riguarda verde, piante adatte al clima di Arabia Saudita, irrigazione e illuminazione esterna; Hardscape riguarda elementi costruttivi come percorsi in pietra e basalto, sedute integrate e gradini. Includiamo anche cucine, piscine, giardini e fontane (tutte le immagini sono render 3D illustrativi).`,designMaintainable:`Design Mantenibile significa che ogni scelta estetica supera un controllo pratico prima dell’esecuzione: resistenza al clima di Arabia Saudita, facile accesso a impianti AC ed elettrici senza demolizioni e reperibilità futura dei ricambi.`,designStart:`Per iniziare un progetto con Flow Design, condividi:
 • Categoria desiderata (interni, facciata, landscape, hardscape, cucina, piscina, giardino, fontana).
-• Quartiere a Riad e superficie indicativa.
+• Quartiere a Arabia Saudita e superficie indicativa.
 • Stile preferito.
 • Planimetria o foto attuali se disponibili.`,designCategories:`I nostri prodotti comprendono otto categorie:
 • Design d’interni
