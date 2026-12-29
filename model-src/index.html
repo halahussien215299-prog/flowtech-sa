@@ -221,5 +221,14 @@
   <body class="bg-[#FBECE0] text-[#2B1B2E] antialiased selection:bg-[#B64324]/20 selection:text-[#22102B]">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <style>
+.flow-hero{position:relative;isolation:isolate;overflow:hidden}
+.flow-hero>*{position:relative;z-index:1}
+.flow-hero::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(460px circle at var(--mx,50%) var(--my,28%),rgba(45,212,191,.30),rgba(249,115,22,.14) 42%,transparent 68%);mix-blend-mode:soft-light}
+body.flow-home .flow-hero::before{content:"";position:absolute;inset:-7%;z-index:-1;pointer-events:none;background:linear-gradient(rgba(250,240,226,.86),rgba(250,240,226,.95)),url('/og-flow.jpg') center/cover no-repeat;transform:translate(calc(var(--px,0)*12px),calc(var(--py,0)*10px)) scale(1.04);transition:transform .7s ease-out;will-change:transform}
+@media(max-width:767px){html{scroll-padding-top:calc(72px + env(safe-area-inset-top))}header{padding-top:env(safe-area-inset-top)}main>section:first-of-type{margin-top:0!important;padding-top:1.75rem!important}body.flow-home .flow-hero::before{background-position:center top}}
+@media(prefers-reduced-motion:reduce){body.flow-home .flow-hero::before{transition:none;transform:none}.flow-hero::after{background:radial-gradient(460px circle at 50% 28%,rgba(45,212,191,.22),transparent 68%)}}
+</style>
+<script>(function(){var p=location.pathname;if(p==='/'||p==='/flow-tech'||p==='/flow-design'){document.body.classList.toggle('flow-home',p==='/');var n=0,t=setInterval(function(){var s=document.querySelector('main>section');if(s){clearInterval(t);s.classList.add('flow-hero');if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var q=false;s.addEventListener('pointermove',function(e){if(q)return;q=true;requestAnimationFrame(function(){var r=s.getBoundingClientRect();s.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');s.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');s.style.setProperty('--px',(((e.clientX-r.left)/r.width)-.5).toFixed(3));s.style.setProperty('--py',(((e.clientY-r.top)/r.height)-.5).toFixed(3));q=false})},{passive:true})}}if(++n>50)clearInterval(t)},100)}})();</script>
+</body>
 </html>
