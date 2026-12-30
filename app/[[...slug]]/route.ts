@@ -19,7 +19,7 @@ export async function GET() {
   const rawHtml = await readFile(path.join(process.cwd(), "public", "model-index.html"), "utf8");
   const seoVerificationMeta = '<meta name="google-site-verification" content="zArzE0JWz5FeBXwvE32qHZtZK0AZcm-8cJ5c7R_2rU" />';
   let html = rawHtml.includes("google-site-verification") ? rawHtml : rawHtml.replace("</head>", seoVerificationMeta + "</head>");
-  if (!html.includes("/services/facility-maintenance-riyadh")) {
+  const gaTag = '<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q97YGVE4R7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\'js\',new Date());gtag(\'config\',\'G-Q97YGVE4R7\');</script>'; if (!html.includes("googletagmanager.com/gtag/js")) { html = html.includes("</head>") ? html.replace("</head>", gaTag + "</head>") : gaTag + html; } if (!html.includes("/services/facility-maintenance-riyadh")) {
     html = html.includes("</body>") ? html.replace("</body>", serviceLinks + "</body>") : html + serviceLinks;
   }
   return new Response(html, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=0, must-revalidate" } });

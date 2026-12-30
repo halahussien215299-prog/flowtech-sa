@@ -1230,7 +1230,7 @@ export const dictionary: SiteDictionary = {
         {
           heading: '4. Storage, Cookies & Advisory Assistant',
           paragraphs: [
-            'This site only stores your chosen language preference in your browser (localStorage). It does not run advertising trackers. Conversations with the advisory AI assistants are not stored and are not used to build personal profiles.',
+            'This site only stores your chosen language preference in your browser (localStorage). It runs Google Analytics cookies for private visitor counting (statistics are visible only to us in our private analytics dashboard and are not shown publicly on this site), and does not run advertising trackers. Conversations with the advisory AI assistants are not stored and are not used to build personal profiles.',
             'Following external links (such as WhatsApp or social media platforms) takes you to third-party services governed by their own privacy policies.',
           ],
         },
